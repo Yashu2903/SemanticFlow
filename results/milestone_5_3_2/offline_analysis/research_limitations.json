@@ -1,0 +1,15 @@
+{
+  "historical_false_negative_events": 2,
+  "human_reviews_completed": 0,
+  "limitations": [
+    "separate Jev is not human ground truth",
+    "all eight M5.3.1 cases await human adjudication",
+    "one provider observation per frozen M5.3.1 action cannot measure repeatability",
+    "two historical false negatives are insufficient to calibrate a risk model",
+    "replay seeds are not independent provider observations",
+    "targeted and representative samples are not exchangeable",
+    "future cost values are token-priced forecasts, not provider invoices"
+  ],
+  "m531_false_negative_events": 0,
+  "provider_repetitions_completed": 0
+}

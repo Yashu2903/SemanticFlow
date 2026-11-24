@@ -1,0 +1,1622 @@
+[
+  {
+    "batched_decisions": {
+      "beauty_hard_to_use": false,
+      "beauty_malfunction": false
+    },
+    "batched_probabilities": {
+      "beauty_hard_to_use": 0.08,
+      "beauty_malfunction": 0.47
+    },
+    "batched_query_positive": false,
+    "batching_false_negative_relative_to_separate": false,
+    "batching_false_positive_relative_to_separate": false,
+    "complete_query_disagreement": false,
+    "dataset": "amazon_all_beauty",
+    "decision_margins": {
+      "beauty_hard_to_use": {
+        "batched": -0.42,
+        "separate": -0.41000000000000003
+      },
+      "beauty_malfunction": {
+        "batched": -0.030000000000000027,
+        "separate": 0.010000000000000009
+      }
+    },
+    "disagreeing_predicates": [
+      "beauty_malfunction"
+    ],
+    "m531_action_universe_fingerprint": "b1698eea0b72da520385dec80b1ed39e813bd1decafdf45868570cd325a5d242",
+    "m531_configuration_fingerprint": "8e827116357621e6cdeb02553481b35b9839beff7271ddc855f1a2fdcf405dd7",
+    "model": "jev-1.14.0",
+    "original_text": "It was super cute and mad my wedding dress pop. My theme was peacock feathers and i added peacock feathers to the flower",
+    "predicate_disagreement_count": 1,
+    "predicate_ids": [
+      "beauty_malfunction",
+      "beauty_hard_to_use"
+    ],
+    "predicate_instructions": {
+      "beauty_hard_to_use": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?",
+      "beauty_malfunction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+    },
+    "prompt_configuration_hash": "3453426b2df6044663de5e4d5815e1e3a3ca2890d292e1a5f587d0ac61cc4aca",
+    "record_id": "amazon_all_beauty:36654007cc388bb5985ed70f",
+    "requests": [
+      {
+        "action_id": "m522action_50d2622eb86086c2e71982fa",
+        "decisions": {
+          "beauty_hard_to_use": false
+        },
+        "input_tokens": 320,
+        "operator": "single",
+        "output_tokens": 31,
+        "predicate_ids": [
+          "beauty_hard_to_use"
+        ],
+        "probabilities": {
+          "beauty_hard_to_use": 0.09
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:44:01.709951+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_aacabf1abd806e2d": {
+              "noul": 0.09,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 320,
+            "output_tokens": 31
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_50d2622eb86086c2e71982fa",
+        "response_identity": "23f232204e5f9b2c9cdacf118680c47c4ac1e87f17b6ba74fcf06b28425cd62b",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.3440000000000002e-05
+      },
+      {
+        "action_id": "m522action_fd04045914912a8d9ea38b15",
+        "decisions": {
+          "beauty_malfunction": true
+        },
+        "input_tokens": 325,
+        "operator": "single",
+        "output_tokens": 33,
+        "predicate_ids": [
+          "beauty_malfunction"
+        ],
+        "probabilities": {
+          "beauty_malfunction": 0.51
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:44:01.829967+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_8ec118dea509fb59": {
+              "noul": 0.51,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 325,
+            "output_tokens": 33
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_fd04045914912a8d9ea38b15",
+        "response_identity": "1b04ad767bee7cadcd14c5e011acf9f2c042560e88f627f61dab7b92302e0eb7",
+        "role": "screen",
+        "token_priced_cost_usd": 1.365e-05
+      },
+      {
+        "action_id": "m522action_d211de97a27e69d1ad306dfd",
+        "decisions": {
+          "beauty_hard_to_use": false,
+          "beauty_malfunction": false
+        },
+        "input_tokens": 358,
+        "operator": "multi_decision",
+        "output_tokens": 48,
+        "predicate_ids": [
+          "beauty_malfunction",
+          "beauty_hard_to_use"
+        ],
+        "probabilities": {
+          "beauty_hard_to_use": 0.08,
+          "beauty_malfunction": 0.47
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:44:01.927598+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "beauty_hard_to_use": {
+              "noul": 0.08,
+              "type": "noul"
+            },
+            "beauty_malfunction": {
+              "noul": 0.47,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 358,
+            "output_tokens": 48
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_d211de97a27e69d1ad306dfd",
+        "response_identity": "40d4c0fdf04b1277d79d4d09b15f0ff830d4b37e233c2db3f8c0ac3331501196",
+        "role": "complete_multi_predicate",
+        "token_priced_cost_usd": 1.5036e-05
+      }
+    ],
+    "schema_version": "m5.3.2-reconstructed-disagreement-v1",
+    "separate_decisions": {
+      "beauty_hard_to_use": false,
+      "beauty_malfunction": true
+    },
+    "separate_probabilities": {
+      "beauty_hard_to_use": 0.09,
+      "beauty_malfunction": 0.51
+    },
+    "separate_query_positive": false,
+    "source_stratum": "representative_random",
+    "source_text_sha256": "f10d1b98a538b1e833a2fc8315892301d2c933f1a00c3e52178cf8f687fe8bd8",
+    "threshold": 0.5,
+    "workload_id": "m51_beauty_failure_usability"
+  },
+  {
+    "batched_decisions": {
+      "beauty_hard_to_use": false,
+      "beauty_malfunction": false
+    },
+    "batched_probabilities": {
+      "beauty_hard_to_use": 0.41,
+      "beauty_malfunction": 0.49
+    },
+    "batched_query_positive": false,
+    "batching_false_negative_relative_to_separate": false,
+    "batching_false_positive_relative_to_separate": false,
+    "complete_query_disagreement": false,
+    "dataset": "amazon_all_beauty",
+    "decision_margins": {
+      "beauty_hard_to_use": {
+        "batched": -0.09000000000000002,
+        "separate": -0.13
+      },
+      "beauty_malfunction": {
+        "batched": -0.010000000000000009,
+        "separate": 0.0
+      }
+    },
+    "disagreeing_predicates": [
+      "beauty_malfunction"
+    ],
+    "m531_action_universe_fingerprint": "b1698eea0b72da520385dec80b1ed39e813bd1decafdf45868570cd325a5d242",
+    "m531_configuration_fingerprint": "8e827116357621e6cdeb02553481b35b9839beff7271ddc855f1a2fdcf405dd7",
+    "model": "jev-1.14.0",
+    "original_text": "Unless I was using the magnet wrong,  this is the result I came out with.  Maybe I need two magnets but I only got one hand to use at a time like I seen on a video. (Don't think so) It's not terribly bad but it is also not the ideal product image I was expecting. There is way much more color over the nail than what I wanted when is the magnet. I was looking for it to be more black undertones with just the blue streak running in between. Over all it's not a bad purchase price.<br /><br />One more thing, I just tried to return because I'm not happy with the results. This item is not returnable because of flammable liquids or gases.",
+    "predicate_disagreement_count": 1,
+    "predicate_ids": [
+      "beauty_malfunction",
+      "beauty_hard_to_use"
+    ],
+    "predicate_instructions": {
+      "beauty_hard_to_use": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?",
+      "beauty_malfunction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+    },
+    "prompt_configuration_hash": "3453426b2df6044663de5e4d5815e1e3a3ca2890d292e1a5f587d0ac61cc4aca",
+    "record_id": "amazon_all_beauty:c5077e3e056f112e0758ef94",
+    "requests": [
+      {
+        "action_id": "m522action_89e95d42a401591090d037d3",
+        "decisions": {
+          "beauty_hard_to_use": false
+        },
+        "input_tokens": 444,
+        "operator": "single",
+        "output_tokens": 31,
+        "predicate_ids": [
+          "beauty_hard_to_use"
+        ],
+        "probabilities": {
+          "beauty_hard_to_use": 0.37
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:44:18.981147+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_aacabf1abd806e2d": {
+              "noul": 0.37,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 444,
+            "output_tokens": 31
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_89e95d42a401591090d037d3",
+        "response_identity": "67ca9eb50b6ca5b79cfce19036f7aeb7c85176b45d13ef2f11cab151258ea023",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.8648000000000002e-05
+      },
+      {
+        "action_id": "m522action_b9d02b9456ea24950365b4cc",
+        "decisions": {
+          "beauty_malfunction": true
+        },
+        "input_tokens": 449,
+        "operator": "single",
+        "output_tokens": 33,
+        "predicate_ids": [
+          "beauty_malfunction"
+        ],
+        "probabilities": {
+          "beauty_malfunction": 0.5
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:44:19.140373+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_8ec118dea509fb59": {
+              "noul": 0.5,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 449,
+            "output_tokens": 33
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_b9d02b9456ea24950365b4cc",
+        "response_identity": "ae08733b5edf7a98a7e50ac470a67a5a946d8f7d778154a26f4d7f85cf63b3af",
+        "role": "screen",
+        "token_priced_cost_usd": 1.8858e-05
+      },
+      {
+        "action_id": "m522action_010e570b940926b2c09dfe1f",
+        "decisions": {
+          "beauty_hard_to_use": false,
+          "beauty_malfunction": false
+        },
+        "input_tokens": 482,
+        "operator": "multi_decision",
+        "output_tokens": 48,
+        "predicate_ids": [
+          "beauty_malfunction",
+          "beauty_hard_to_use"
+        ],
+        "probabilities": {
+          "beauty_hard_to_use": 0.41,
+          "beauty_malfunction": 0.49
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:44:19.232966+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "beauty_hard_to_use": {
+              "noul": 0.41,
+              "type": "noul"
+            },
+            "beauty_malfunction": {
+              "noul": 0.49,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 482,
+            "output_tokens": 48
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_010e570b940926b2c09dfe1f",
+        "response_identity": "df6e56e7235456f9aa87a943e3531e25c52eabd743facfa819a6e0ba6ed64ba3",
+        "role": "complete_multi_predicate",
+        "token_priced_cost_usd": 2.0244e-05
+      }
+    ],
+    "schema_version": "m5.3.2-reconstructed-disagreement-v1",
+    "separate_decisions": {
+      "beauty_hard_to_use": false,
+      "beauty_malfunction": true
+    },
+    "separate_probabilities": {
+      "beauty_hard_to_use": 0.37,
+      "beauty_malfunction": 0.5
+    },
+    "separate_query_positive": false,
+    "source_stratum": "representative_random",
+    "source_text_sha256": "78cff9b98c4ca66f82419fa75d9f2c43faf79372374c8eb516606ed5d40db3ce",
+    "threshold": 0.5,
+    "workload_id": "m51_beauty_failure_usability"
+  },
+  {
+    "batched_decisions": {
+      "banking_card_related": false,
+      "banking_refund_or_reversal": false,
+      "banking_unauthorized_activity": false
+    },
+    "batched_probabilities": {
+      "banking_card_related": 0.45,
+      "banking_refund_or_reversal": 0.04,
+      "banking_unauthorized_activity": 0.06
+    },
+    "batched_query_positive": false,
+    "batching_false_negative_relative_to_separate": false,
+    "batching_false_positive_relative_to_separate": false,
+    "complete_query_disagreement": false,
+    "dataset": "banking77_queries",
+    "decision_margins": {
+      "banking_card_related": {
+        "batched": -0.04999999999999999,
+        "separate": 0.030000000000000027
+      },
+      "banking_refund_or_reversal": {
+        "batched": -0.46,
+        "separate": -0.46
+      },
+      "banking_unauthorized_activity": {
+        "batched": -0.44,
+        "separate": -0.44
+      }
+    },
+    "disagreeing_predicates": [
+      "banking_card_related"
+    ],
+    "m531_action_universe_fingerprint": "b1698eea0b72da520385dec80b1ed39e813bd1decafdf45868570cd325a5d242",
+    "m531_configuration_fingerprint": "8e827116357621e6cdeb02553481b35b9839beff7271ddc855f1a2fdcf405dd7",
+    "model": "jev-1.14.0",
+    "original_text": "Hey, I attempted to top up my card today and for some reason it didn't work. When I did it the other way it worked just fine. Could you help me figure out why this is happening please?",
+    "predicate_disagreement_count": 1,
+    "predicate_ids": [
+      "banking_card_related",
+      "banking_unauthorized_activity",
+      "banking_refund_or_reversal"
+    ],
+    "predicate_instructions": {
+      "banking_card_related": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?",
+      "banking_refund_or_reversal": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?",
+      "banking_unauthorized_activity": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+    },
+    "prompt_configuration_hash": "d2505e876d3dbf51c3c2e0233de5fab0376d61278d47e0e642fa89609982228e",
+    "record_id": "banking77_queries:640cecf29635262a418984ba",
+    "requests": [
+      {
+        "action_id": "m522action_40df134ec81a26b3cb827d05",
+        "decisions": {
+          "banking_card_related": true
+        },
+        "input_tokens": 343,
+        "operator": "single",
+        "output_tokens": 36,
+        "predicate_ids": [
+          "banking_card_related"
+        ],
+        "probabilities": {
+          "banking_card_related": 0.53
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:30.021473+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_41883a26b65ef52a": {
+              "noul": 0.53,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 343,
+            "output_tokens": 36
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_40df134ec81a26b3cb827d05",
+        "response_identity": "e2c18d7ba1cf3b2ed3db722fa754d43b8d22642e843f0f8aa952d6fd6809972f",
+        "role": "screen",
+        "token_priced_cost_usd": 1.4406e-05
+      },
+      {
+        "action_id": "m522action_e7bfcd8e437c4bbbff1a17cb",
+        "decisions": {
+          "banking_refund_or_reversal": false
+        },
+        "input_tokens": 341,
+        "operator": "single",
+        "output_tokens": 36,
+        "predicate_ids": [
+          "banking_refund_or_reversal"
+        ],
+        "probabilities": {
+          "banking_refund_or_reversal": 0.04
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:30.131096+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_f9b70e5f0e90e392": {
+              "noul": 0.04,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 341,
+            "output_tokens": 36
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_e7bfcd8e437c4bbbff1a17cb",
+        "response_identity": "0b6f6d1b3abba4846116596997a2df618efc1121488df7fa4a7c2b1d3d1be7b9",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.4322000000000001e-05
+      },
+      {
+        "action_id": "m522action_77a4a231bfc908bb57a3cbe7",
+        "decisions": {
+          "banking_unauthorized_activity": false
+        },
+        "input_tokens": 341,
+        "operator": "single",
+        "output_tokens": 33,
+        "predicate_ids": [
+          "banking_unauthorized_activity"
+        ],
+        "probabilities": {
+          "banking_unauthorized_activity": 0.06
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:30.225833+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_90a28cccc412ea36": {
+              "noul": 0.06,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 341,
+            "output_tokens": 33
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_77a4a231bfc908bb57a3cbe7",
+        "response_identity": "53c978e1142b67f67e0ca474cdf204fa0be3e013cd131c81cb00c614f1a75d30",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.4322000000000001e-05
+      },
+      {
+        "action_id": "m522action_619679cf9cc1b35e30e2c296",
+        "decisions": {
+          "banking_card_related": false,
+          "banking_refund_or_reversal": false,
+          "banking_unauthorized_activity": false
+        },
+        "input_tokens": 421,
+        "operator": "multi_decision",
+        "output_tokens": 69,
+        "predicate_ids": [
+          "banking_card_related",
+          "banking_unauthorized_activity",
+          "banking_refund_or_reversal"
+        ],
+        "probabilities": {
+          "banking_card_related": 0.45,
+          "banking_refund_or_reversal": 0.04,
+          "banking_unauthorized_activity": 0.06
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:30.312621+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "banking_card_related": {
+              "noul": 0.45,
+              "type": "noul"
+            },
+            "banking_refund_or_reversal": {
+              "noul": 0.04,
+              "type": "noul"
+            },
+            "banking_unauthorized_activity": {
+              "noul": 0.06,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 421,
+            "output_tokens": 69
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_619679cf9cc1b35e30e2c296",
+        "response_identity": "64010579ab47a6cce682e4477bd3a6c600c1f7ac8d82ed904b5dc3bf53980f28",
+        "role": "complete_multi_predicate",
+        "token_priced_cost_usd": 1.7682e-05
+      }
+    ],
+    "schema_version": "m5.3.2-reconstructed-disagreement-v1",
+    "separate_decisions": {
+      "banking_card_related": true,
+      "banking_refund_or_reversal": false,
+      "banking_unauthorized_activity": false
+    },
+    "separate_probabilities": {
+      "banking_card_related": 0.53,
+      "banking_refund_or_reversal": 0.04,
+      "banking_unauthorized_activity": 0.06
+    },
+    "separate_query_positive": false,
+    "source_stratum": "lexical_enrichment",
+    "source_text_sha256": "67af4608e006c47c00c8974579cdff238a229184bcabf4c3ef73ba9ae3390b42",
+    "threshold": 0.5,
+    "workload_id": "m51_banking_card_unauthorized_refund"
+  },
+  {
+    "batched_decisions": {
+      "banking_card_related": false,
+      "banking_refund_or_reversal": false,
+      "banking_unauthorized_activity": false
+    },
+    "batched_probabilities": {
+      "banking_card_related": 0.48,
+      "banking_refund_or_reversal": 0.04,
+      "banking_unauthorized_activity": 0.05
+    },
+    "batched_query_positive": false,
+    "batching_false_negative_relative_to_separate": false,
+    "batching_false_positive_relative_to_separate": false,
+    "complete_query_disagreement": false,
+    "dataset": "banking77_queries",
+    "decision_margins": {
+      "banking_card_related": {
+        "batched": -0.020000000000000018,
+        "separate": 0.0
+      },
+      "banking_refund_or_reversal": {
+        "batched": -0.46,
+        "separate": -0.46
+      },
+      "banking_unauthorized_activity": {
+        "batched": -0.45,
+        "separate": -0.45
+      }
+    },
+    "disagreeing_predicates": [
+      "banking_card_related"
+    ],
+    "m531_action_universe_fingerprint": "b1698eea0b72da520385dec80b1ed39e813bd1decafdf45868570cd325a5d242",
+    "m531_configuration_fingerprint": "8e827116357621e6cdeb02553481b35b9839beff7271ddc855f1a2fdcf405dd7",
+    "model": "jev-1.14.0",
+    "original_text": "Are there charges for using a bank card to top up",
+    "predicate_disagreement_count": 1,
+    "predicate_ids": [
+      "banking_card_related",
+      "banking_unauthorized_activity",
+      "banking_refund_or_reversal"
+    ],
+    "predicate_instructions": {
+      "banking_card_related": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?",
+      "banking_refund_or_reversal": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?",
+      "banking_unauthorized_activity": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+    },
+    "prompt_configuration_hash": "d2505e876d3dbf51c3c2e0233de5fab0376d61278d47e0e642fa89609982228e",
+    "record_id": "banking77_queries:7eee21f4acd4bf565f5e338d",
+    "requests": [
+      {
+        "action_id": "m522action_ef2aa8e62e6727b282783c23",
+        "decisions": {
+          "banking_card_related": true
+        },
+        "input_tokens": 311,
+        "operator": "single",
+        "output_tokens": 36,
+        "predicate_ids": [
+          "banking_card_related"
+        ],
+        "probabilities": {
+          "banking_card_related": 0.5
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:34.394768+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_41883a26b65ef52a": {
+              "noul": 0.5,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 311,
+            "output_tokens": 36
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_ef2aa8e62e6727b282783c23",
+        "response_identity": "e3b6fbe3ecb18432adc37b06e611c40f1335dc05d7bffac6ffd72979a0f76f57",
+        "role": "screen",
+        "token_priced_cost_usd": 1.3062000000000001e-05
+      },
+      {
+        "action_id": "m522action_8c4e5db3f3787a8571460ecb",
+        "decisions": {
+          "banking_refund_or_reversal": false
+        },
+        "input_tokens": 309,
+        "operator": "single",
+        "output_tokens": 36,
+        "predicate_ids": [
+          "banking_refund_or_reversal"
+        ],
+        "probabilities": {
+          "banking_refund_or_reversal": 0.04
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:34.475515+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_f9b70e5f0e90e392": {
+              "noul": 0.04,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 309,
+            "output_tokens": 36
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_8c4e5db3f3787a8571460ecb",
+        "response_identity": "59c2fa4a31de7a7b215ed67e98da06f16e267240257eeecade8610e7065c1414",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.2978e-05
+      },
+      {
+        "action_id": "m522action_67faa1c1c6914f96cfc503e4",
+        "decisions": {
+          "banking_unauthorized_activity": false
+        },
+        "input_tokens": 309,
+        "operator": "single",
+        "output_tokens": 33,
+        "predicate_ids": [
+          "banking_unauthorized_activity"
+        ],
+        "probabilities": {
+          "banking_unauthorized_activity": 0.05
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:34.581099+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_90a28cccc412ea36": {
+              "noul": 0.05,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 309,
+            "output_tokens": 33
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_67faa1c1c6914f96cfc503e4",
+        "response_identity": "21489286b288b0e888a198ce06e2917ee444c039d81709436841b7b86b6812d6",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.2978e-05
+      },
+      {
+        "action_id": "m522action_41c74ac4e9c6d327e1c87ad1",
+        "decisions": {
+          "banking_card_related": false,
+          "banking_refund_or_reversal": false,
+          "banking_unauthorized_activity": false
+        },
+        "input_tokens": 389,
+        "operator": "multi_decision",
+        "output_tokens": 69,
+        "predicate_ids": [
+          "banking_card_related",
+          "banking_unauthorized_activity",
+          "banking_refund_or_reversal"
+        ],
+        "probabilities": {
+          "banking_card_related": 0.48,
+          "banking_refund_or_reversal": 0.04,
+          "banking_unauthorized_activity": 0.05
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:34.660091+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "banking_card_related": {
+              "noul": 0.48,
+              "type": "noul"
+            },
+            "banking_refund_or_reversal": {
+              "noul": 0.04,
+              "type": "noul"
+            },
+            "banking_unauthorized_activity": {
+              "noul": 0.05,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 389,
+            "output_tokens": 69
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_41c74ac4e9c6d327e1c87ad1",
+        "response_identity": "1ac946c66bfdb8ff1824e811525b430d4369c6b103a22c3c2009e1d6a3a9c8d4",
+        "role": "complete_multi_predicate",
+        "token_priced_cost_usd": 1.6338000000000002e-05
+      }
+    ],
+    "schema_version": "m5.3.2-reconstructed-disagreement-v1",
+    "separate_decisions": {
+      "banking_card_related": true,
+      "banking_refund_or_reversal": false,
+      "banking_unauthorized_activity": false
+    },
+    "separate_probabilities": {
+      "banking_card_related": 0.5,
+      "banking_refund_or_reversal": 0.04,
+      "banking_unauthorized_activity": 0.05
+    },
+    "separate_query_positive": false,
+    "source_stratum": "representative_random",
+    "source_text_sha256": "84a1f8a73b716cc85b256c0d45888ad34628213d686d05215e415e75863b8470",
+    "threshold": 0.5,
+    "workload_id": "m51_banking_card_unauthorized_refund"
+  },
+  {
+    "batched_decisions": {
+      "banking_card_related": true,
+      "banking_refund_or_reversal": true,
+      "banking_unauthorized_activity": true
+    },
+    "batched_probabilities": {
+      "banking_card_related": 0.5,
+      "banking_refund_or_reversal": 0.54,
+      "banking_unauthorized_activity": 0.98
+    },
+    "batched_query_positive": true,
+    "batching_false_negative_relative_to_separate": false,
+    "batching_false_positive_relative_to_separate": true,
+    "complete_query_disagreement": true,
+    "dataset": "banking77_queries",
+    "decision_margins": {
+      "banking_card_related": {
+        "batched": 0.0,
+        "separate": -0.010000000000000009
+      },
+      "banking_refund_or_reversal": {
+        "batched": 0.040000000000000036,
+        "separate": 0.06000000000000005
+      },
+      "banking_unauthorized_activity": {
+        "batched": 0.48,
+        "separate": 0.48
+      }
+    },
+    "disagreeing_predicates": [
+      "banking_card_related"
+    ],
+    "m531_action_universe_fingerprint": "b1698eea0b72da520385dec80b1ed39e813bd1decafdf45868570cd325a5d242",
+    "m531_configuration_fingerprint": "8e827116357621e6cdeb02553481b35b9839beff7271ddc855f1a2fdcf405dd7",
+    "model": "jev-1.14.0",
+    "original_text": "on my statement there is a payment that I don't recognise",
+    "predicate_disagreement_count": 1,
+    "predicate_ids": [
+      "banking_card_related",
+      "banking_unauthorized_activity",
+      "banking_refund_or_reversal"
+    ],
+    "predicate_instructions": {
+      "banking_card_related": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?",
+      "banking_refund_or_reversal": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?",
+      "banking_unauthorized_activity": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+    },
+    "prompt_configuration_hash": "d2505e876d3dbf51c3c2e0233de5fab0376d61278d47e0e642fa89609982228e",
+    "record_id": "banking77_queries:844d512f74d95220db6b6a43",
+    "requests": [
+      {
+        "action_id": "m522action_4d2f8dd80c8346f644c10d2d",
+        "decisions": {
+          "banking_card_related": false
+        },
+        "input_tokens": 312,
+        "operator": "single",
+        "output_tokens": 36,
+        "predicate_ids": [
+          "banking_card_related"
+        ],
+        "probabilities": {
+          "banking_card_related": 0.49
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:35.104196+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_41883a26b65ef52a": {
+              "noul": 0.49,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 312,
+            "output_tokens": 36
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_4d2f8dd80c8346f644c10d2d",
+        "response_identity": "128159738d052448fb4daf8a91e35f19688a105a87fbe163698176010dbdded0",
+        "role": "screen",
+        "token_priced_cost_usd": 1.3104e-05
+      },
+      {
+        "action_id": "m522action_6abbbfa289027f1b5b97c20a",
+        "decisions": {
+          "banking_refund_or_reversal": true
+        },
+        "input_tokens": 310,
+        "operator": "single",
+        "output_tokens": 36,
+        "predicate_ids": [
+          "banking_refund_or_reversal"
+        ],
+        "probabilities": {
+          "banking_refund_or_reversal": 0.56
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:35.193095+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_f9b70e5f0e90e392": {
+              "noul": 0.56,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 310,
+            "output_tokens": 36
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_6abbbfa289027f1b5b97c20a",
+        "response_identity": "97d0f74549df6f30a9337cbde7b9e32e009a9c844c2ec0be1c65fb698ee24857",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.302e-05
+      },
+      {
+        "action_id": "m522action_dc479b9af026fdb1cc16ed02",
+        "decisions": {
+          "banking_unauthorized_activity": true
+        },
+        "input_tokens": 310,
+        "operator": "single",
+        "output_tokens": 33,
+        "predicate_ids": [
+          "banking_unauthorized_activity"
+        ],
+        "probabilities": {
+          "banking_unauthorized_activity": 0.98
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:35.300299+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_90a28cccc412ea36": {
+              "noul": 0.98,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 310,
+            "output_tokens": 33
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_dc479b9af026fdb1cc16ed02",
+        "response_identity": "3ac3c5185b79dd151005b53d2624e78958e16ade62010b9e2b07df7c9071d52f",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.302e-05
+      },
+      {
+        "action_id": "m522action_bdb456badf1ce378c7dcf98b",
+        "decisions": {
+          "banking_card_related": true,
+          "banking_refund_or_reversal": true,
+          "banking_unauthorized_activity": true
+        },
+        "input_tokens": 390,
+        "operator": "multi_decision",
+        "output_tokens": 69,
+        "predicate_ids": [
+          "banking_card_related",
+          "banking_unauthorized_activity",
+          "banking_refund_or_reversal"
+        ],
+        "probabilities": {
+          "banking_card_related": 0.5,
+          "banking_refund_or_reversal": 0.54,
+          "banking_unauthorized_activity": 0.98
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:35.402473+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "banking_card_related": {
+              "noul": 0.5,
+              "type": "noul"
+            },
+            "banking_refund_or_reversal": {
+              "noul": 0.54,
+              "type": "noul"
+            },
+            "banking_unauthorized_activity": {
+              "noul": 0.98,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 390,
+            "output_tokens": 69
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_bdb456badf1ce378c7dcf98b",
+        "response_identity": "cc68c617ec2d7a827d2b0ed602f384bff27e094a9ada74c3425dad11d1ea7b5c",
+        "role": "complete_multi_predicate",
+        "token_priced_cost_usd": 1.6380000000000002e-05
+      }
+    ],
+    "schema_version": "m5.3.2-reconstructed-disagreement-v1",
+    "separate_decisions": {
+      "banking_card_related": false,
+      "banking_refund_or_reversal": true,
+      "banking_unauthorized_activity": true
+    },
+    "separate_probabilities": {
+      "banking_card_related": 0.49,
+      "banking_refund_or_reversal": 0.56,
+      "banking_unauthorized_activity": 0.98
+    },
+    "separate_query_positive": false,
+    "source_stratum": "lexical_enrichment",
+    "source_text_sha256": "16d98d661a43a7e7a440285331530ca35b022153bb3185d150d44d624bf93009",
+    "threshold": 0.5,
+    "workload_id": "m51_banking_card_unauthorized_refund"
+  },
+  {
+    "batched_decisions": {
+      "banking_card_related": true,
+      "banking_refund_or_reversal": true,
+      "banking_unauthorized_activity": true
+    },
+    "batched_probabilities": {
+      "banking_card_related": 0.68,
+      "banking_refund_or_reversal": 0.51,
+      "banking_unauthorized_activity": 0.61
+    },
+    "batched_query_positive": true,
+    "batching_false_negative_relative_to_separate": false,
+    "batching_false_positive_relative_to_separate": true,
+    "complete_query_disagreement": true,
+    "dataset": "banking77_queries",
+    "decision_margins": {
+      "banking_card_related": {
+        "batched": 0.18000000000000005,
+        "separate": 0.18999999999999995
+      },
+      "banking_refund_or_reversal": {
+        "batched": 0.010000000000000009,
+        "separate": -0.09000000000000002
+      },
+      "banking_unauthorized_activity": {
+        "batched": 0.10999999999999999,
+        "separate": 0.08999999999999997
+      }
+    },
+    "disagreeing_predicates": [
+      "banking_refund_or_reversal"
+    ],
+    "m531_action_universe_fingerprint": "b1698eea0b72da520385dec80b1ed39e813bd1decafdf45868570cd325a5d242",
+    "m531_configuration_fingerprint": "8e827116357621e6cdeb02553481b35b9839beff7271ddc855f1a2fdcf405dd7",
+    "model": "jev-1.14.0",
+    "original_text": "I've got a problem - I bought something with my card one or two weeks ago, but now exact same amount of the purchase is showing up in my account. I like more money in my account, but this is too good to be true. Can you tell me what's happening?",
+    "predicate_disagreement_count": 1,
+    "predicate_ids": [
+      "banking_card_related",
+      "banking_unauthorized_activity",
+      "banking_refund_or_reversal"
+    ],
+    "predicate_instructions": {
+      "banking_card_related": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?",
+      "banking_refund_or_reversal": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?",
+      "banking_unauthorized_activity": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+    },
+    "prompt_configuration_hash": "d2505e876d3dbf51c3c2e0233de5fab0376d61278d47e0e642fa89609982228e",
+    "record_id": "banking77_queries:b9fd85c3074e70e2db58e0ac",
+    "requests": [
+      {
+        "action_id": "m522action_a56b194b79b3a055c3c4a4c6",
+        "decisions": {
+          "banking_card_related": true
+        },
+        "input_tokens": 358,
+        "operator": "single",
+        "output_tokens": 36,
+        "predicate_ids": [
+          "banking_card_related"
+        ],
+        "probabilities": {
+          "banking_card_related": 0.69
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:40.086053+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_41883a26b65ef52a": {
+              "noul": 0.69,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 358,
+            "output_tokens": 36
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_a56b194b79b3a055c3c4a4c6",
+        "response_identity": "8aedfb8ebad4b5242f0e10139be33dc6f78381f1eb8a76584326a31d4afc2216",
+        "role": "screen",
+        "token_priced_cost_usd": 1.5036e-05
+      },
+      {
+        "action_id": "m522action_7e8a86b86a3dee1df4814d42",
+        "decisions": {
+          "banking_refund_or_reversal": false
+        },
+        "input_tokens": 356,
+        "operator": "single",
+        "output_tokens": 36,
+        "predicate_ids": [
+          "banking_refund_or_reversal"
+        ],
+        "probabilities": {
+          "banking_refund_or_reversal": 0.41
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:40.188814+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_f9b70e5f0e90e392": {
+              "noul": 0.41,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 356,
+            "output_tokens": 36
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_7e8a86b86a3dee1df4814d42",
+        "response_identity": "308eb347ca2ce7ec1f7eb1e091cd4b2f852c488913c592a85f3916af7f597361",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.4952e-05
+      },
+      {
+        "action_id": "m522action_43a88924535d441514929afa",
+        "decisions": {
+          "banking_unauthorized_activity": true
+        },
+        "input_tokens": 356,
+        "operator": "single",
+        "output_tokens": 33,
+        "predicate_ids": [
+          "banking_unauthorized_activity"
+        ],
+        "probabilities": {
+          "banking_unauthorized_activity": 0.59
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:40.277010+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_90a28cccc412ea36": {
+              "noul": 0.59,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 356,
+            "output_tokens": 33
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_43a88924535d441514929afa",
+        "response_identity": "7adcb3b494413dc2c1198966249909323c421586e5dec96b2c6eb3df843de060",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.4952e-05
+      },
+      {
+        "action_id": "m522action_e07291a097607254321968c8",
+        "decisions": {
+          "banking_card_related": true,
+          "banking_refund_or_reversal": true,
+          "banking_unauthorized_activity": true
+        },
+        "input_tokens": 436,
+        "operator": "multi_decision",
+        "output_tokens": 69,
+        "predicate_ids": [
+          "banking_card_related",
+          "banking_unauthorized_activity",
+          "banking_refund_or_reversal"
+        ],
+        "probabilities": {
+          "banking_card_related": 0.68,
+          "banking_refund_or_reversal": 0.51,
+          "banking_unauthorized_activity": 0.61
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:40.351713+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "banking_card_related": {
+              "noul": 0.68,
+              "type": "noul"
+            },
+            "banking_refund_or_reversal": {
+              "noul": 0.51,
+              "type": "noul"
+            },
+            "banking_unauthorized_activity": {
+              "noul": 0.61,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 436,
+            "output_tokens": 69
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_e07291a097607254321968c8",
+        "response_identity": "759d4ef77d1f89f5ca1e1420acac9cb1477f298934817ed9fecf5e0b5b0aff94",
+        "role": "complete_multi_predicate",
+        "token_priced_cost_usd": 1.8312000000000004e-05
+      }
+    ],
+    "schema_version": "m5.3.2-reconstructed-disagreement-v1",
+    "separate_decisions": {
+      "banking_card_related": true,
+      "banking_refund_or_reversal": false,
+      "banking_unauthorized_activity": true
+    },
+    "separate_probabilities": {
+      "banking_card_related": 0.69,
+      "banking_refund_or_reversal": 0.41,
+      "banking_unauthorized_activity": 0.59
+    },
+    "separate_query_positive": false,
+    "source_stratum": "lexical_enrichment",
+    "source_text_sha256": "f1144b90517b9183893f4159ae755bdb30302c067f66786a8c8f6e2eb5a77259",
+    "threshold": 0.5,
+    "workload_id": "m51_banking_card_unauthorized_refund"
+  },
+  {
+    "batched_decisions": {
+      "banking_card_related": false,
+      "banking_refund_or_reversal": false,
+      "banking_unauthorized_activity": false
+    },
+    "batched_probabilities": {
+      "banking_card_related": 0.47,
+      "banking_refund_or_reversal": 0.05,
+      "banking_unauthorized_activity": 0.06
+    },
+    "batched_query_positive": false,
+    "batching_false_negative_relative_to_separate": false,
+    "batching_false_positive_relative_to_separate": false,
+    "complete_query_disagreement": false,
+    "dataset": "banking77_queries",
+    "decision_margins": {
+      "banking_card_related": {
+        "batched": -0.030000000000000027,
+        "separate": 0.010000000000000009
+      },
+      "banking_refund_or_reversal": {
+        "batched": -0.45,
+        "separate": -0.45
+      },
+      "banking_unauthorized_activity": {
+        "batched": -0.44,
+        "separate": -0.45
+      }
+    },
+    "disagreeing_predicates": [
+      "banking_card_related"
+    ],
+    "m531_action_universe_fingerprint": "b1698eea0b72da520385dec80b1ed39e813bd1decafdf45868570cd325a5d242",
+    "m531_configuration_fingerprint": "8e827116357621e6cdeb02553481b35b9839beff7271ddc855f1a2fdcf405dd7",
+    "model": "jev-1.14.0",
+    "original_text": "Will I be charged if I add more cards to the account?",
+    "predicate_disagreement_count": 1,
+    "predicate_ids": [
+      "banking_card_related",
+      "banking_unauthorized_activity",
+      "banking_refund_or_reversal"
+    ],
+    "predicate_instructions": {
+      "banking_card_related": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?",
+      "banking_refund_or_reversal": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?",
+      "banking_unauthorized_activity": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+    },
+    "prompt_configuration_hash": "d2505e876d3dbf51c3c2e0233de5fab0376d61278d47e0e642fa89609982228e",
+    "record_id": "banking77_queries:dc101edc21a0559404908f10",
+    "requests": [
+      {
+        "action_id": "m522action_ff645c7f1670f34554898521",
+        "decisions": {
+          "banking_card_related": true
+        },
+        "input_tokens": 313,
+        "operator": "single",
+        "output_tokens": 36,
+        "predicate_ids": [
+          "banking_card_related"
+        ],
+        "probabilities": {
+          "banking_card_related": 0.51
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:45.718747+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_41883a26b65ef52a": {
+              "noul": 0.51,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 313,
+            "output_tokens": 36
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_ff645c7f1670f34554898521",
+        "response_identity": "3c8cf6608408d5b4a5ef4a3573227891b32173e794b96c2f7c398d25f0ac9fa5",
+        "role": "screen",
+        "token_priced_cost_usd": 1.3146000000000001e-05
+      },
+      {
+        "action_id": "m522action_97ece0b78848cb55943faf10",
+        "decisions": {
+          "banking_refund_or_reversal": false
+        },
+        "input_tokens": 311,
+        "operator": "single",
+        "output_tokens": 36,
+        "predicate_ids": [
+          "banking_refund_or_reversal"
+        ],
+        "probabilities": {
+          "banking_refund_or_reversal": 0.05
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:45.797799+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_f9b70e5f0e90e392": {
+              "noul": 0.05,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 311,
+            "output_tokens": 36
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_97ece0b78848cb55943faf10",
+        "response_identity": "271f9e787a84fa7c764d66bbee5dc2934211b48c4754d437b19b3fa2c9c5f422",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.3062000000000001e-05
+      },
+      {
+        "action_id": "m522action_42cea03f06da33affdbd375b",
+        "decisions": {
+          "banking_unauthorized_activity": false
+        },
+        "input_tokens": 311,
+        "operator": "single",
+        "output_tokens": 33,
+        "predicate_ids": [
+          "banking_unauthorized_activity"
+        ],
+        "probabilities": {
+          "banking_unauthorized_activity": 0.05
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:45.899217+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_90a28cccc412ea36": {
+              "noul": 0.05,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 311,
+            "output_tokens": 33
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_42cea03f06da33affdbd375b",
+        "response_identity": "a131fb98b1f6eb2c4491d3f636c404a03fab26ed349c13acae8f3625b7287f02",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.3062000000000001e-05
+      },
+      {
+        "action_id": "m522action_81d3f0b979719c2505030847",
+        "decisions": {
+          "banking_card_related": false,
+          "banking_refund_or_reversal": false,
+          "banking_unauthorized_activity": false
+        },
+        "input_tokens": 391,
+        "operator": "multi_decision",
+        "output_tokens": 69,
+        "predicate_ids": [
+          "banking_card_related",
+          "banking_unauthorized_activity",
+          "banking_refund_or_reversal"
+        ],
+        "probabilities": {
+          "banking_card_related": 0.47,
+          "banking_refund_or_reversal": 0.05,
+          "banking_unauthorized_activity": 0.06
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:43:45.976584+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "banking_card_related": {
+              "noul": 0.47,
+              "type": "noul"
+            },
+            "banking_refund_or_reversal": {
+              "noul": 0.05,
+              "type": "noul"
+            },
+            "banking_unauthorized_activity": {
+              "noul": 0.06,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 391,
+            "output_tokens": 69
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_81d3f0b979719c2505030847",
+        "response_identity": "d34e4cb3e91821ed91296052908d70465e2eee6038b5ee894a6e0b31aafae87f",
+        "role": "complete_multi_predicate",
+        "token_priced_cost_usd": 1.6422000000000003e-05
+      }
+    ],
+    "schema_version": "m5.3.2-reconstructed-disagreement-v1",
+    "separate_decisions": {
+      "banking_card_related": true,
+      "banking_refund_or_reversal": false,
+      "banking_unauthorized_activity": false
+    },
+    "separate_probabilities": {
+      "banking_card_related": 0.51,
+      "banking_refund_or_reversal": 0.05,
+      "banking_unauthorized_activity": 0.05
+    },
+    "separate_query_positive": false,
+    "source_stratum": "lexical_enrichment",
+    "source_text_sha256": "db1a7cba29262fd48dcdd4f890a99d4b4b16c26fa1c39bbd70c4b121f5ddc72c",
+    "threshold": 0.5,
+    "workload_id": "m51_banking_card_unauthorized_refund"
+  },
+  {
+    "batched_decisions": {
+      "sms_contact_action": true,
+      "sms_prize_or_reward": false,
+      "sms_urgency_pressure": false
+    },
+    "batched_probabilities": {
+      "sms_contact_action": 0.68,
+      "sms_prize_or_reward": 0.03,
+      "sms_urgency_pressure": 0.46
+    },
+    "batched_query_positive": false,
+    "batching_false_negative_relative_to_separate": false,
+    "batching_false_positive_relative_to_separate": false,
+    "complete_query_disagreement": false,
+    "dataset": "sms_spam",
+    "decision_margins": {
+      "sms_contact_action": {
+        "batched": 0.18000000000000005,
+        "separate": 0.21999999999999997
+      },
+      "sms_prize_or_reward": {
+        "batched": -0.47,
+        "separate": -0.48
+      },
+      "sms_urgency_pressure": {
+        "batched": -0.03999999999999998,
+        "separate": 0.010000000000000009
+      }
+    },
+    "disagreeing_predicates": [
+      "sms_urgency_pressure"
+    ],
+    "m531_action_universe_fingerprint": "b1698eea0b72da520385dec80b1ed39e813bd1decafdf45868570cd325a5d242",
+    "m531_configuration_fingerprint": "8e827116357621e6cdeb02553481b35b9839beff7271ddc855f1a2fdcf405dd7",
+    "model": "jev-1.14.0",
+    "original_text": "Ranjith cal drpd Deeraj and deepak 5min hold",
+    "predicate_disagreement_count": 1,
+    "predicate_ids": [
+      "sms_prize_or_reward",
+      "sms_urgency_pressure",
+      "sms_contact_action"
+    ],
+    "predicate_instructions": {
+      "sms_contact_action": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?",
+      "sms_prize_or_reward": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?",
+      "sms_urgency_pressure": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+    },
+    "prompt_configuration_hash": "2812c9cfbf0e88c8a2651be017a547e1b73d59ab5c29414b7f0028a4f84dec5b",
+    "record_id": "sms_spam:edd2e7d3f20c1da5bcf22c05",
+    "requests": [
+      {
+        "action_id": "m522action_4f18e17165b7208508ae2cc9",
+        "decisions": {
+          "sms_contact_action": true
+        },
+        "input_tokens": 304,
+        "operator": "single",
+        "output_tokens": 35,
+        "predicate_ids": [
+          "sms_contact_action"
+        ],
+        "probabilities": {
+          "sms_contact_action": 0.72
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:45:09.964165+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_1ee25f11a4ff50b7": {
+              "noul": 0.72,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 304,
+            "output_tokens": 35
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_4f18e17165b7208508ae2cc9",
+        "response_identity": "c85050a7058600f093312e3347218bf7ab42e7004945c060cdf9e47b0b1ac012",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.2768000000000002e-05
+      },
+      {
+        "action_id": "m522action_1dd2a48a53d848581f858d3c",
+        "decisions": {
+          "sms_prize_or_reward": false
+        },
+        "input_tokens": 308,
+        "operator": "single",
+        "output_tokens": 36,
+        "predicate_ids": [
+          "sms_prize_or_reward"
+        ],
+        "probabilities": {
+          "sms_prize_or_reward": 0.02
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:45:10.047426+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_eb694e96e28a402b": {
+              "noul": 0.02,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 308,
+            "output_tokens": 36
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_1dd2a48a53d848581f858d3c",
+        "response_identity": "33c683c77e66dfcf335d7b3bdfa2c63095cdef1eeb382bb94548dae2ffa4bf4c",
+        "role": "screen",
+        "token_priced_cost_usd": 1.2936000000000001e-05
+      },
+      {
+        "action_id": "m522action_b4c390150af3cce6229473a0",
+        "decisions": {
+          "sms_urgency_pressure": true
+        },
+        "input_tokens": 302,
+        "operator": "single",
+        "output_tokens": 37,
+        "predicate_ids": [
+          "sms_urgency_pressure"
+        ],
+        "probabilities": {
+          "sms_urgency_pressure": 0.51
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:45:10.139535+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "fusion_7e7997e62429e776": {
+              "noul": 0.51,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 302,
+            "output_tokens": 37
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_b4c390150af3cce6229473a0",
+        "response_identity": "13b8862c5d84c99e1eb6b080347d53dff48bbcd311c9269f1aec9c5fb8f8581b",
+        "role": "separate_predicate",
+        "token_priced_cost_usd": 1.2684000000000003e-05
+      },
+      {
+        "action_id": "m522action_f2d29ecc049223546a683e1a",
+        "decisions": {
+          "sms_contact_action": true,
+          "sms_prize_or_reward": false,
+          "sms_urgency_pressure": false
+        },
+        "input_tokens": 364,
+        "operator": "multi_decision",
+        "output_tokens": 62,
+        "predicate_ids": [
+          "sms_prize_or_reward",
+          "sms_urgency_pressure",
+          "sms_contact_action"
+        ],
+        "probabilities": {
+          "sms_contact_action": 0.68,
+          "sms_prize_or_reward": 0.03,
+          "sms_urgency_pressure": 0.46
+        },
+        "provider_response_timestamp_utc": "2026-11-23T21:45:10.339308+00:00",
+        "raw_provider_response": {
+          "answers": {
+            "sms_contact_action": {
+              "noul": 0.68,
+              "type": "noul"
+            },
+            "sms_prize_or_reward": {
+              "noul": 0.03,
+              "type": "noul"
+            },
+            "sms_urgency_pressure": {
+              "noul": 0.46,
+              "type": "noul"
+            }
+          },
+          "model": "jev-1.14.0",
+          "usage": {
+            "input_tokens": 364,
+            "output_tokens": 62
+          }
+        },
+        "raw_response_reference": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl#action_id=m522action_f2d29ecc049223546a683e1a",
+        "response_identity": "f2fa9177623c3201381b326974864024f2908795f12d4a89b2eb4381794b4bf6",
+        "role": "complete_multi_predicate",
+        "token_priced_cost_usd": 1.5288e-05
+      }
+    ],
+    "schema_version": "m5.3.2-reconstructed-disagreement-v1",
+    "separate_decisions": {
+      "sms_contact_action": true,
+      "sms_prize_or_reward": false,
+      "sms_urgency_pressure": true
+    },
+    "separate_probabilities": {
+      "sms_contact_action": 0.72,
+      "sms_prize_or_reward": 0.02,
+      "sms_urgency_pressure": 0.51
+    },
+    "separate_query_positive": false,
+    "source_stratum": "representative_random",
+    "source_text_sha256": "a303b68c2302db5698bf41c4d4c9792eea34a5dca066e7188029a14654d3a866",
+    "threshold": 0.5,
+    "workload_id": "m51_sms_prize_urgency_contact"
+  }
+]

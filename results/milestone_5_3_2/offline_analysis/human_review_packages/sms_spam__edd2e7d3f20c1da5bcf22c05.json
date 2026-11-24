@@ -1,0 +1,32 @@
+{
+  "blind_conflicting_alternatives": {
+    "sms_contact_action": {
+      "alternative_A": true,
+      "alternative_B": true
+    },
+    "sms_prize_or_reward": {
+      "alternative_A": false,
+      "alternative_B": false
+    },
+    "sms_urgency_pressure": {
+      "alternative_A": false,
+      "alternative_B": true
+    }
+  },
+  "disagreeing_predicates": [
+    "sms_urgency_pressure"
+  ],
+  "operator_identity_included": false,
+  "original_text": "Ranjith cal drpd Deeraj and deepak 5min hold",
+  "predicate_instructions": {
+    "sms_contact_action": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?",
+    "sms_prize_or_reward": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?",
+    "sms_urgency_pressure": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+  },
+  "record_id": "sms_spam:edd2e7d3f20c1da5bcf22c05",
+  "schema_version": "m5.3.2-blind-review-package-v1",
+  "semantic_query": "sms_prize_or_reward AND sms_urgency_pressure AND sms_contact_action",
+  "source_stratum": "representative_random",
+  "task_instructions": "Judge every predicate from the text and rubric before opening the separately stored operator reveal. TRUE requires probability semantics at or above the frozen 0.50 threshold.",
+  "workload_id": "m51_sms_prize_urgency_contact"
+}

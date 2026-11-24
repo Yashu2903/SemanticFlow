@@ -1,0 +1,14 @@
+{
+  "action_universe_fingerprint": "b25707eed1a005f1450f38420c52140e5ef57f897e2af325e24e7bd53a888d6e",
+  "authorization_status": "NOT_AUTHORIZED_DRY_RUN",
+  "configuration_fingerprint": "f58a91b89306cdbc707b67df992b482a2072aa6c85dce855b0bf7b18781250a4",
+  "forecast_token_priced_cost_usd": 0.005203016279999995,
+  "hard_token_priced_cost_usd": 0.008402607,
+  "maximum_http_attempts": 1071,
+  "maximum_retries_per_request": 2,
+  "paid_provider_initialized": false,
+  "planned_requests": 357,
+  "provider_requests_made": 0,
+  "schema_version": "m5.3.2-repeatability-dry-run-v1",
+  "selected_records": 32
+}

@@ -66,3 +66,9 @@ results/milestone_5_3_1/*
 !results/milestone_5_3_1/preflight/**
 !results/milestone_5_3_1/live_validation_session_01/
 !results/milestone_5_3_1/live_validation_session_01/**
+!results/milestone_5_3_2/
+results/milestone_5_3_2/*
+!results/milestone_5_3_2/offline_analysis/
+!results/milestone_5_3_2/offline_analysis/**
+!results/milestone_5_3_2/repeatability_preflight/
+!results/milestone_5_3_2/repeatability_preflight/**

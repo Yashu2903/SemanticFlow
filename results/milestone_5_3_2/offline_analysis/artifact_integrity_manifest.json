@@ -1,0 +1,39 @@
+{
+  "generated_artifact_count": 26,
+  "generated_artifact_hashes": {
+    "disagreement_characteristics.csv": "55213ed623a43c2d5b28c97d48156135bf40b8b836829ef1618fdbf2b7ad42c6",
+    "false_negative_acquisition_policy_comparison.csv": "d57425695545bcb0a31e16c91943a1e6cca8ebdbcff1c4f0ece6260f72664c80",
+    "false_negative_policy_seed_results.csv": "c508cfe3e4726ef2aebcee0dd010ce8262455c511691ab89f31a834686efc223",
+    "frozen_repeatability_action_universe.json": "f3255b2cd57fd4c9d43af433f71ce68b16af90020ed966cca006e0ace0d1bce1",
+    "frozen_repeatability_config.json": "fc76021831eaa1747c3dd2e67c07d97cf53cfae04716266b50ca74cb74232ba4",
+    "frozen_repeatability_request_plan.csv": "14036567caf2eef2378ca1286e5dc19cc5234da14bee122b229e22c21fd7a002",
+    "historical_false_negative_inventory.json": "2414407005689a6d70019cd169c14195b83864b8f7be997aa287d1b4694e554d",
+    "human_review_decision_ledger.json": "79cc16b7771aa8080ea0e55de44bd29007e2672c7f7485386ca631b114da09b5",
+    "human_review_decision_template.json": "79cc16b7771aa8080ea0e55de44bd29007e2672c7f7485386ca631b114da09b5",
+    "human_review_operator_reveal.json": "2ef5d0160a08cd320a57ad89e9cabb451fc5d4d927715af1f32605568ae025a1",
+    "human_review_package_index.json": "5cb6260aefe04286a6edfd9ec0fc26fafd34cdee39e8e7fe18ccb3fb762c019c",
+    "human_review_packages/amazon_all_beauty__36654007cc388bb5985ed70f.json": "8bed7dcaa1c0aaa169001d4acb937f7bcd67ffc9fd77dbb4d07dfa210ddb51f9",
+    "human_review_packages/amazon_all_beauty__c5077e3e056f112e0758ef94.json": "867da6c8f37540ade72b49d5309bb9e77d21ddf4b7ab27b63dba0711cf504e89",
+    "human_review_packages/banking77_queries__640cecf29635262a418984ba.json": "fd54d10b0af2510aee8d700eb0574b56be66a49dc863dcfab32db7dae28aa705",
+    "human_review_packages/banking77_queries__7eee21f4acd4bf565f5e338d.json": "720f15a161da8e0698ffda7676800803eb360de36b990e5f03de9ee3b9ebd974",
+    "human_review_packages/banking77_queries__844d512f74d95220db6b6a43.json": "0089d4271be70f539cac0339d877cbb37b347d3c68ce0ad74eb9051a87146147",
+    "human_review_packages/banking77_queries__b9fd85c3074e70e2db58e0ac.json": "99568adac70841439d87905116d127565bf765a9bc61e3aa9381fb0961043395",
+    "human_review_packages/banking77_queries__dc101edc21a0559404908f10.json": "d58bafdf316eb55df78bb98652d33c019117b5de4c14c22224ee908dff32a0b2",
+    "human_review_packages/sms_spam__edd2e7d3f20c1da5bcf22c05.json": "fec691e118fe07b883f1c79fe42f5d85a4a7e0c270c7bd7c3f446e2f18cd1487",
+    "independent_candidate_selection_manifest.csv": "573365fdd94ee3308018c6d51d78b99f609dfd7537c3a167eea6241303b090c9",
+    "independent_candidate_selection_summary.json": "edf4d8d8b0365037265a7cb0cfb6700071a0a46d5e4886e6888712791bdaeb0b",
+    "reconstructed_disagreement_records.json": "739aefbca3f111b18e948d2880aecf1b165491f91695c64718643e2ceb7d8589",
+    "repeatability_cost_forecast.json": "4763bd99df86994a0303bad4184dad6dc6b33af8236691d0316d33d9ed83941a",
+    "repeatability_sample_manifest.csv": "88c870e42303a01026c3b053030b14471f32c0ea1c80bb4d99e9059f585b5c28",
+    "research_limitations.json": "efe5c2670c9819a3b3703fa5a3eb7c70e786aa2a4fcb41c31e78e17a97ec6953",
+    "sample_size_and_budget_feasibility.json": "d1d4dd408ad67f96d647bb3763f4f88fe47aefd2526a003dcb923edc263415e6"
+  },
+  "manifest_fingerprint": "b9453bb7f5b52192ad517d19e0984e4e0584b92fc1ee038d546dddc31d569aed",
+  "schema_version": "m5.3.2-artifact-integrity-v1",
+  "source_artifact_hashes": {
+    "results/milestone_5_3_1/live_validation_session_01/analysis/human_disagreement_review.csv": "1cb9a20ee735cf7c789cab2285f19733743ece3c6cee9cc516c76fd0cc47b953",
+    "results/milestone_5_3_1/live_validation_session_01/authorized_action_universe.json": "5d968bb4c6124edacc87543eba66b846f3d4c2a458b46efd564a0899b7eb785d",
+    "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl": "41aa7f2a88a89fa498183e0069d9e286893dadb7770c54fad28b101a496e454b",
+    "results/milestone_5_3_1/live_validation_session_01/frozen_experiment_config.json": "f7c0b194cfddf1397bf1cdaaf6df8cbec2826c69f0d4d8f950dbd203ef0824c8"
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "batched_decisions": {
+      "banking_card_related": true,
+      "banking_refund_or_reversal": true,
+      "banking_unauthorized_activity": false
+    },
+    "batched_probabilities": {
+      "banking_card_related": 0.72,
+      "banking_refund_or_reversal": 0.67,
+      "banking_unauthorized_activity": 0.49
+    },
+    "batched_query_positive": false,
+    "causal_predicates": [
+      "banking_unauthorized_activity"
+    ],
+    "dataset": "banking77_queries",
+    "evidence_category": "historical_m5.1_evaluation",
+    "m531_configuration_compatibility": "compatible model, threshold, predicate group, and prompt template",
+    "model": "jev-1.14.0",
+    "original_text": "When I tried to top up using my card, all of the money disappeared.",
+    "predicate_ids": [
+      "banking_card_related",
+      "banking_unauthorized_activity",
+      "banking_refund_or_reversal"
+    ],
+    "prompt_template_version": "m5-conjunction-v1",
+    "record_id": "banking77_queries:79b1defb8d3744eecffa7361",
+    "request_ids": [
+      "m51dreq_4a5f8c05a2860bea0a2642f1",
+      "m51dreq_9402bb389e4cb5b2cbd0837b",
+      "m51dreq_9800581d009671dc377eb3c6",
+      "m51dreq_dc2d93c1cdbe688546383656"
+    ],
+    "schema_version": "m5.3.2-historical-false-negative-v1",
+    "separate_decisions": {
+      "banking_card_related": true,
+      "banking_refund_or_reversal": true,
+      "banking_unauthorized_activity": true
+    },
+    "separate_probabilities": {
+      "banking_card_related": 0.72,
+      "banking_refund_or_reversal": 0.69,
+      "banking_unauthorized_activity": 0.5
+    },
+    "separate_query_positive": true,
+    "threshold": 0.5,
+    "workload_id": "m51_banking_card_unauthorized_refund"
+  },
+  {
+    "batched_decisions": {
+      "beauty_hard_to_use": false,
+      "beauty_malfunction": true
+    },
+    "batched_probabilities": {
+      "beauty_hard_to_use": 0.49,
+      "beauty_malfunction": 0.96
+    },
+    "batched_query_positive": false,
+    "causal_predicates": [
+      "beauty_hard_to_use"
+    ],
+    "dataset": "amazon_all_beauty",
+    "evidence_category": "historical_m5.1_evaluation",
+    "m531_configuration_compatibility": "compatible model, threshold, predicate group, and prompt template",
+    "model": "jev-1.14.0",
+    "original_text": "Its so bad it does not hold my lashes",
+    "predicate_ids": [
+      "beauty_malfunction",
+      "beauty_hard_to_use"
+    ],
+    "prompt_template_version": "m5-conjunction-v1",
+    "record_id": "amazon_all_beauty:7fa2c31390599947ed9fad27",
+    "request_ids": [
+      "m51dreq_264746daf58a9c058c27c78d",
+      "m51dreq_56331dcfd56f8a9b46077a23",
+      "m51dreq_3add9cb03b42712319d445cc"
+    ],
+    "schema_version": "m5.3.2-historical-false-negative-v1",
+    "separate_decisions": {
+      "beauty_hard_to_use": true,
+      "beauty_malfunction": true
+    },
+    "separate_probabilities": {
+      "beauty_hard_to_use": 0.54,
+      "beauty_malfunction": 0.96
+    },
+    "separate_query_positive": true,
+    "threshold": 0.5,
+    "workload_id": "m51_beauty_failure_usability"
+  }
+]

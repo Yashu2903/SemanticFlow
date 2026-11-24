@@ -1,0 +1,27 @@
+{
+  "blind_conflicting_alternatives": {
+    "beauty_hard_to_use": {
+      "alternative_A": false,
+      "alternative_B": false
+    },
+    "beauty_malfunction": {
+      "alternative_A": true,
+      "alternative_B": false
+    }
+  },
+  "disagreeing_predicates": [
+    "beauty_malfunction"
+  ],
+  "operator_identity_included": false,
+  "original_text": "Unless I was using the magnet wrong,  this is the result I came out with.  Maybe I need two magnets but I only got one hand to use at a time like I seen on a video. (Don't think so) It's not terribly bad but it is also not the ideal product image I was expecting. There is way much more color over the nail than what I wanted when is the magnet. I was looking for it to be more black undertones with just the blue streak running in between. Over all it's not a bad purchase price.<br /><br />One more thing, I just tried to return because I'm not happy with the results. This item is not returnable because of flammable liquids or gases.",
+  "predicate_instructions": {
+    "beauty_hard_to_use": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?",
+    "beauty_malfunction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+  },
+  "record_id": "amazon_all_beauty:c5077e3e056f112e0758ef94",
+  "schema_version": "m5.3.2-blind-review-package-v1",
+  "semantic_query": "beauty_malfunction AND beauty_hard_to_use",
+  "source_stratum": "representative_random",
+  "task_instructions": "Judge every predicate from the text and rubric before opening the separately stored operator reveal. TRUE requires probability semantics at or above the frozen 0.50 threshold.",
+  "workload_id": "m51_beauty_failure_usability"
+}

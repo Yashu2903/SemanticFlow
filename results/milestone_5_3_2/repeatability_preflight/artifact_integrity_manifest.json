@@ -1,0 +1,26 @@
+{
+  "artifacts": {
+    "authorized_action_universe.json": {
+      "bytes": 415113,
+      "sha256": "f3255b2cd57fd4c9d43af433f71ce68b16af90020ed966cca006e0ace0d1bce1"
+    },
+    "dry_run_report.json": {
+      "bytes": 618,
+      "sha256": "4847483fdacda30550c3d9a22daf8dd292cbfe1863a46f60ec21a66284d14123"
+    },
+    "frozen_experiment_config.json": {
+      "bytes": 1669,
+      "sha256": "fc76021831eaa1747c3dd2e67c07d97cf53cfae04716266b50ca74cb74232ba4"
+    },
+    "repeatability_sample_manifest.csv": {
+      "bytes": 6757,
+      "sha256": "88c870e42303a01026c3b053030b14471f32c0ea1c80bb4d99e9059f585b5c28"
+    },
+    "request_plan.csv": {
+      "bytes": 126964,
+      "sha256": "14036567caf2eef2378ca1286e5dc19cc5234da14bee122b229e22c21fd7a002"
+    }
+  },
+  "configuration_fingerprint": "f58a91b89306cdbc707b67df992b482a2072aa6c85dce855b0bf7b18781250a4",
+  "schema_version": "m5.3.1-artifact-integrity-v1"
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "complete_query_judgment": null,
+    "confidence": null,
+    "explanation": "",
+    "predicate_judgments": {},
+    "record_id": "amazon_all_beauty:36654007cc388bb5985ed70f",
+    "review_status": "PENDING_REVIEW",
+    "reviewer_id": "",
+    "rubric_sufficient": null,
+    "schema_version": "m5.3.2-human-review-v1",
+    "timestamp_utc": null
+  },
+  {
+    "complete_query_judgment": null,
+    "confidence": null,
+    "explanation": "",
+    "predicate_judgments": {},
+    "record_id": "amazon_all_beauty:c5077e3e056f112e0758ef94",
+    "review_status": "PENDING_REVIEW",
+    "reviewer_id": "",
+    "rubric_sufficient": null,
+    "schema_version": "m5.3.2-human-review-v1",
+    "timestamp_utc": null
+  },
+  {
+    "complete_query_judgment": null,
+    "confidence": null,
+    "explanation": "",
+    "predicate_judgments": {},
+    "record_id": "banking77_queries:640cecf29635262a418984ba",
+    "review_status": "PENDING_REVIEW",
+    "reviewer_id": "",
+    "rubric_sufficient": null,
+    "schema_version": "m5.3.2-human-review-v1",
+    "timestamp_utc": null
+  },
+  {
+    "complete_query_judgment": null,
+    "confidence": null,
+    "explanation": "",
+    "predicate_judgments": {},
+    "record_id": "banking77_queries:7eee21f4acd4bf565f5e338d",
+    "review_status": "PENDING_REVIEW",
+    "reviewer_id": "",
+    "rubric_sufficient": null,
+    "schema_version": "m5.3.2-human-review-v1",
+    "timestamp_utc": null
+  },
+  {
+    "complete_query_judgment": null,
+    "confidence": null,
+    "explanation": "",
+    "predicate_judgments": {},
+    "record_id": "banking77_queries:844d512f74d95220db6b6a43",
+    "review_status": "PENDING_REVIEW",
+    "reviewer_id": "",
+    "rubric_sufficient": null,
+    "schema_version": "m5.3.2-human-review-v1",
+    "timestamp_utc": null
+  },
+  {
+    "complete_query_judgment": null,
+    "confidence": null,
+    "explanation": "",
+    "predicate_judgments": {},
+    "record_id": "banking77_queries:b9fd85c3074e70e2db58e0ac",
+    "review_status": "PENDING_REVIEW",
+    "reviewer_id": "",
+    "rubric_sufficient": null,
+    "schema_version": "m5.3.2-human-review-v1",
+    "timestamp_utc": null
+  },
+  {
+    "complete_query_judgment": null,
+    "confidence": null,
+    "explanation": "",
+    "predicate_judgments": {},
+    "record_id": "banking77_queries:dc101edc21a0559404908f10",
+    "review_status": "PENDING_REVIEW",
+    "reviewer_id": "",
+    "rubric_sufficient": null,
+    "schema_version": "m5.3.2-human-review-v1",
+    "timestamp_utc": null
+  },
+  {
+    "complete_query_judgment": null,
+    "confidence": null,
+    "explanation": "",
+    "predicate_judgments": {},
+    "record_id": "sms_spam:edd2e7d3f20c1da5bcf22c05",
+    "review_status": "PENDING_REVIEW",
+    "reviewer_id": "",
+    "rubric_sufficient": null,
+    "schema_version": "m5.3.2-human-review-v1",
+    "timestamp_utc": null
+  }
+]

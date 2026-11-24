@@ -1,0 +1,27 @@
+{
+  "blind_conflicting_alternatives": {
+    "beauty_hard_to_use": {
+      "alternative_A": false,
+      "alternative_B": false
+    },
+    "beauty_malfunction": {
+      "alternative_A": false,
+      "alternative_B": true
+    }
+  },
+  "disagreeing_predicates": [
+    "beauty_malfunction"
+  ],
+  "operator_identity_included": false,
+  "original_text": "It was super cute and mad my wedding dress pop. My theme was peacock feathers and i added peacock feathers to the flower",
+  "predicate_instructions": {
+    "beauty_hard_to_use": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?",
+    "beauty_malfunction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+  },
+  "record_id": "amazon_all_beauty:36654007cc388bb5985ed70f",
+  "schema_version": "m5.3.2-blind-review-package-v1",
+  "semantic_query": "beauty_malfunction AND beauty_hard_to_use",
+  "source_stratum": "representative_random",
+  "task_instructions": "Judge every predicate from the text and rubric before opening the separately stored operator reveal. TRUE requires probability semantics at or above the frozen 0.50 threshold.",
+  "workload_id": "m51_beauty_failure_usability"
+}

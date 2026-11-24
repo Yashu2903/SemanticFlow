@@ -1,0 +1,32 @@
+{
+  "blind_conflicting_alternatives": {
+    "banking_card_related": {
+      "alternative_A": true,
+      "alternative_B": true
+    },
+    "banking_refund_or_reversal": {
+      "alternative_A": true,
+      "alternative_B": false
+    },
+    "banking_unauthorized_activity": {
+      "alternative_A": true,
+      "alternative_B": true
+    }
+  },
+  "disagreeing_predicates": [
+    "banking_refund_or_reversal"
+  ],
+  "operator_identity_included": false,
+  "original_text": "I've got a problem - I bought something with my card one or two weeks ago, but now exact same amount of the purchase is showing up in my account. I like more money in my account, but this is too good to be true. Can you tell me what's happening?",
+  "predicate_instructions": {
+    "banking_card_related": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?",
+    "banking_refund_or_reversal": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?",
+    "banking_unauthorized_activity": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+  },
+  "record_id": "banking77_queries:b9fd85c3074e70e2db58e0ac",
+  "schema_version": "m5.3.2-blind-review-package-v1",
+  "semantic_query": "banking_card_related AND banking_unauthorized_activity AND banking_refund_or_reversal",
+  "source_stratum": "lexical_enrichment",
+  "task_instructions": "Judge every predicate from the text and rubric before opening the separately stored operator reveal. TRUE requires probability semantics at or above the frozen 0.50 threshold.",
+  "workload_id": "m51_banking_card_unauthorized_refund"
+}

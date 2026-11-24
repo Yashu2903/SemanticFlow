@@ -1,0 +1,14 @@
+{
+  "blind_until_initial_judgment": true,
+  "package_count": 8,
+  "records": [
+    "amazon_all_beauty:36654007cc388bb5985ed70f",
+    "amazon_all_beauty:c5077e3e056f112e0758ef94",
+    "banking77_queries:640cecf29635262a418984ba",
+    "banking77_queries:7eee21f4acd4bf565f5e338d",
+    "banking77_queries:844d512f74d95220db6b6a43",
+    "banking77_queries:b9fd85c3074e70e2db58e0ac",
+    "banking77_queries:dc101edc21a0559404908f10",
+    "sms_spam:edd2e7d3f20c1da5bcf22c05"
+  ]
+}

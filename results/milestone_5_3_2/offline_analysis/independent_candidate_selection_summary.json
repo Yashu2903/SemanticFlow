@@ -1,0 +1,13 @@
+{
+  "eligible_by_workload": {
+    "m51_banking_card_unauthorized_refund": 489,
+    "m51_beauty_failure_usability": 486,
+    "m51_sms_prize_urgency_contact": 488
+  },
+  "excluded_content_hashes": 1996,
+  "excluded_stable_ids": 1996,
+  "representative_records": 150,
+  "risk_targeted_records": 150,
+  "selected_records": 300,
+  "selection_seed": 53202
+}

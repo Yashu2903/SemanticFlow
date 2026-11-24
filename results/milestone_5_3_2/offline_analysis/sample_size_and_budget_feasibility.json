@@ -1,0 +1,89 @@
+{
+  "candidate_experiment_sizes": [
+    {
+      "chance_at_least_one_if_rate_0_001": 0.09520785288629108,
+      "chance_at_least_one_if_rate_0_002": 0.18143319531157232,
+      "chance_at_least_one_if_rate_historical_2_of_1200": 0.15363596462686013,
+      "estimated_requests": 367,
+      "estimated_token_priced_cost_usd": 0.005377204000000005,
+      "records": 100
+    },
+    {
+      "chance_at_least_one_if_rate_0_001": 0.25929296784390077,
+      "chance_at_least_one_if_rate_0_002": 0.4515179915663061,
+      "chance_at_least_one_if_rate_historical_2_of_1200": 0.3937222897881819,
+      "estimated_requests": 1100,
+      "estimated_token_priced_cost_usd": 0.016131612000000017,
+      "records": 300
+    },
+    {
+      "chance_at_least_one_if_rate_0_001": 0.4513530925145033,
+      "chance_at_least_one_if_rate_0_002": 0.6991674864245413,
+      "chance_at_least_one_if_rate_historical_2_of_1200": 0.6324273381003147,
+      "estimated_requests": 2200,
+      "estimated_token_priced_cost_usd": 0.032263224000000035,
+      "records": 600
+    },
+    {
+      "chance_at_least_one_if_rate_0_001": 0.6989865709066009,
+      "chance_at_least_one_if_rate_0_002": 0.9094997987758715,
+      "chance_at_least_one_if_rate_historical_2_of_1200": 0.8648903382239796,
+      "estimated_requests": 4400,
+      "estimated_token_priced_cost_usd": 0.06452644800000007,
+      "records": 1200
+    }
+  ],
+  "detection_scenarios": [
+    {
+      "assumed_record_false_negative_rate": 0.001,
+      "estimated_requests": 10982,
+      "estimated_token_priced_cost_usd": 0.16104725980000018,
+      "records_for_95pct_chance_of_at_least_one": 2995
+    },
+    {
+      "assumed_record_false_negative_rate": 0.002,
+      "estimated_requests": 5489,
+      "estimated_token_priced_cost_usd": 0.08049674388000008,
+      "records_for_95pct_chance_of_at_least_one": 1497
+    },
+    {
+      "assumed_record_false_negative_rate": 0.0016666666666666668,
+      "estimated_requests": 6586,
+      "estimated_token_priced_cost_usd": 0.0965745838400001,
+      "records_for_95pct_chance_of_at_least_one": 1796
+    },
+    {
+      "assumed_record_false_negative_rate": 0.005,
+      "estimated_requests": 2193,
+      "estimated_token_priced_cost_usd": 0.032155679920000034,
+      "records_for_95pct_chance_of_at_least_one": 598
+    },
+    {
+      "assumed_record_false_negative_rate": 0.01,
+      "estimated_requests": 1097,
+      "estimated_token_priced_cost_usd": 0.016077839960000017,
+      "records_for_95pct_chance_of_at_least_one": 299
+    }
+  ],
+  "historical_m51_false_negatives": {
+    "events": 2,
+    "not_pooled_with_m531": true,
+    "records": 1200,
+    "wilson_95pct_interval": [
+      0.00045717916470629574,
+      0.006056518102686179
+    ]
+  },
+  "interpretation": "Targeted samples estimate discovery yield, not population prevalence. Representative records are required for population-risk inference; none of these sizes provides formal quality certification by itself.",
+  "m531_zero_false_negatives": {
+    "events": 0,
+    "exact_one_sided_95pct_upper": 0.00993608194445772,
+    "records": 300,
+    "wilson_95pct_interval": [
+      0.0,
+      0.012642971224546034
+    ]
+  },
+  "observed_m531_mean_fully_paired_record_cost_usd": 5.3772040000000056e-05,
+  "observed_m531_mean_requests_per_record": 3.6666666666666665
+}

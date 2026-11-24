@@ -13,6 +13,7 @@ from semanticflow.optimizer.m532_protocol import (
     M531_SESSION,
     ROOT,
     build_repeatability_experiment,
+    build_targeted_validation_experiment,
     compare_false_negative_policies,
     disagreement_characteristics,
     feasibility_analysis,
@@ -261,6 +262,7 @@ def generate(output: Path, docs: Path | None = None) -> dict[str, Any]:
     historical = historical_false_negatives()
     config, sample, universe, plan = build_repeatability_experiment()
     candidate_rows, candidate_summary = select_independent_targeted_candidates()
+    targeted_config, targeted_universe, targeted_plan = build_targeted_validation_experiment()
     comparison_seed_rows = compare_false_negative_policies()
     comparison = _risk_comparison_summary(comparison_seed_rows)
     feasibility = feasibility_analysis()
@@ -326,6 +328,33 @@ def generate(output: Path, docs: Path | None = None) -> dict[str, Any]:
     write_csv(output / "false_negative_acquisition_policy_comparison.csv", comparison)
     write_csv(output / "independent_candidate_selection_manifest.csv", candidate_rows)
     _write_json(output / "independent_candidate_selection_summary.json", candidate_summary)
+    _write_json(output / "frozen_targeted_validation_config.json", targeted_config)
+    _write_json(
+        output / "frozen_targeted_validation_action_universe.json",
+        targeted_universe.model_dump(mode="json"),
+    )
+    write_csv(output / "frozen_targeted_validation_request_plan.csv", targeted_plan)
+    _write_json(
+        output / "targeted_validation_cost_forecast.json",
+        {
+            key: targeted_config[key]
+            for key in (
+                "selected_records",
+                "strata",
+                "request_count",
+                "maximum_unique_requests",
+                "maximum_http_attempts",
+                "maximum_retries_per_request",
+                "forecast_input_tokens",
+                "forecast_output_tokens",
+                "forecast_token_priced_cost_usd",
+                "maximum_reserved_cost_usd",
+                "proposed_hard_cost_usd",
+                "configuration_fingerprint",
+                "action_universe_fingerprint",
+            )
+        },
+    )
     _write_json(output / "sample_size_and_budget_feasibility.json", feasibility)
     limitations = {
         "human_reviews_completed": 0,
@@ -377,5 +406,7 @@ def generate(output: Path, docs: Path | None = None) -> dict[str, Any]:
         "configuration_fingerprint": config["configuration_fingerprint"],
         "action_universe_fingerprint": config["action_universe_fingerprint"],
         "independent_targeted_candidates": len(candidate_rows),
+        "targeted_validation_requests": targeted_config["request_count"],
+        "targeted_validation_forecast_cost_usd": targeted_config["forecast_token_priced_cost_usd"],
         "artifact_manifest_fingerprint": manifest["manifest_fingerprint"],
     }

@@ -1,0 +1,18 @@
+{
+  "action_universe_fingerprint": "b083523affc6e32876e04b70c03901e91215443c1245a0a6846a4da55fafc2dd",
+  "configuration_fingerprint": "e3d29f4b8dd532b48288e1f5e68cbbf4dbbab9c64d5c4915dc490668651e7837",
+  "forecast_input_tokens": 384800,
+  "forecast_output_tokens": 45600,
+  "forecast_token_priced_cost_usd": 0.016131611999999965,
+  "maximum_http_attempts": 3300,
+  "maximum_reserved_cost_usd": 0.027149429999999867,
+  "maximum_retries_per_request": 2,
+  "maximum_unique_requests": 1100,
+  "proposed_hard_cost_usd": 0.02714943,
+  "request_count": 1100,
+  "selected_records": 300,
+  "strata": {
+    "representative_random": 150,
+    "risk_targeted": 150
+  }
+}

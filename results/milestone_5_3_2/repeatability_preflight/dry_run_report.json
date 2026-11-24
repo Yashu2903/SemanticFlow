@@ -1,7 +1,7 @@
 {
   "action_universe_fingerprint": "b25707eed1a005f1450f38420c52140e5ef57f897e2af325e24e7bd53a888d6e",
   "authorization_status": "NOT_AUTHORIZED_DRY_RUN",
-  "configuration_fingerprint": "f58a91b89306cdbc707b67df992b482a2072aa6c85dce855b0bf7b18781250a4",
+  "configuration_fingerprint": "055476d8ae133d557d0a41f03bd03f0753d9d28d023de96554b89e51f7c9918f",
   "forecast_token_priced_cost_usd": 0.005203016279999995,
   "hard_token_priced_cost_usd": 0.008402607,
   "maximum_http_attempts": 1071,

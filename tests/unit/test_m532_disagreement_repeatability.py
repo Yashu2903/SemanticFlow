@@ -13,6 +13,7 @@ from semanticflow.optimizer.m532_protocol import (
     M531_SESSION,
     HumanReviewDecision,
     build_repeatability_experiment,
+    build_targeted_validation_experiment,
     compare_false_negative_policies,
     derive_human_classifications,
     disagreement_characteristics,
@@ -275,6 +276,22 @@ def test_independent_candidates_exclude_all_m531_identities() -> None:
         "representative_random": 150,
         "risk_targeted": 150,
     }
+
+
+def test_targeted_validation_scope_is_frozen_and_separates_tracks() -> None:
+    config, universe, plan = build_targeted_validation_experiment()
+    assert config["selected_records"] == 300
+    assert config["maximum_unique_requests"] == len(universe.actions) == len(plan) == 1100
+    assert config["maximum_http_attempts"] == 3300
+    assert config["maximum_retries_per_request"] == 2
+    tracks = defaultdict(set)
+    for action in universe.actions:
+        tracks[action.source_partition].add(action.track.value)
+    assert tracks == {
+        "representative_random": {"certification"},
+        "risk_targeted": {"discovery"},
+    }
+    assert config["forecast_token_priced_cost_usd"] < config["proposed_hard_cost_usd"]
 
 
 def test_zero_event_interval_does_not_claim_zero_risk() -> None:

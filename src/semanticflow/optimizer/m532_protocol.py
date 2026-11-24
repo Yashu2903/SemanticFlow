@@ -44,6 +44,7 @@ from semanticflow.optimizer.m531_protocol import (
 ROOT = Path(__file__).resolve().parents[3]
 M531_SESSION = ROOT / "results" / "milestone_5_3_1" / "live_validation_session_01"
 EXPERIMENT_ID = "semanticflow-m5.3.2-repeatability-v1"
+TARGETED_EXPERIMENT_ID = "semanticflow-m5.3.2-targeted-false-negative-validation-v1"
 REPEATABILITY_SEED = 53201
 REPETITIONS = 3
 MAX_RETRIES = 2
@@ -838,6 +839,179 @@ def select_independent_targeted_candidates() -> tuple[list[dict[str, Any]], dict
         "risk_targeted_records": 150,
         "selected_records": len(selected),
     }
+
+
+def build_targeted_validation_experiment() -> tuple[
+    dict[str, Any], AuthorizedActionUniverse, list[dict[str, Any]]
+]:
+    records, independence = select_independent_targeted_candidates()
+    instructions = _predicate_instructions()
+    workloads = {str(row["id"]): row for row in _workloads()}
+    historical_costs = _historical_action_costs()
+    actions: list[AuthorizedLiveAction] = []
+    roles: dict[str, dict[str, Any]] = {}
+    for record in records:
+        workload_id = str(record["workload_id"])
+        dataset = str(record["dataset"])
+        predicates = tuple(map(str, workloads[workload_id]["predicate_ids"]))
+        is_representative = record["sampling_stratum"] == "representative_random"
+        for index, predicate in enumerate(predicates):
+            role = "screen" if index == 0 else "separate_predicate"
+            identity = action_identity(
+                {
+                    "experiment": TARGETED_EXPERIMENT_ID,
+                    "record": record["record_id"],
+                    "role": role,
+                    "predicates": [predicate],
+                }
+            )
+            estimate = historical_costs[(workload_id, "single")]
+            action = AuthorizedLiveAction(
+                action_id=identity,
+                workload_id=workload_id,
+                dataset=dataset,
+                source_partition=str(record["sampling_stratum"]),
+                record_id=str(record["record_id"]),
+                record_text_sha256=str(record["text_sha256"]),
+                measurement_type=(
+                    LiveMeasurementType.REPRESENTATIVE_REFERENCE
+                    if is_representative
+                    else (
+                        LiveMeasurementType.DISCOVERY_SCREEN
+                        if index == 0
+                        else LiveMeasurementType.DISCOVERY_FOLLOWUP
+                    )
+                ),
+                physical_operator=PhysicalOperatorType.SINGLE,
+                track=EvidenceTrack.CERTIFICATION if is_representative else EvidenceTrack.DISCOVERY,
+                predicate_ids=(predicate,),
+                predicate_instructions=(instructions[dataset][predicate],),
+                threshold=THRESHOLD,
+                requested_model=MODEL,
+                maximum_attempts=MAX_RETRIES + 1,
+                predicted_input_tokens=math.ceil(estimate["input_tokens"]),
+                predicted_output_tokens=math.ceil(estimate["output_tokens"]),
+                predicted_cost_usd=float(estimate["cost_usd"]),
+            )
+            actions.append(action)
+            roles[identity] = {
+                "role": role,
+                "predicate_group": predicate,
+                "maximum_reserved_cost_usd": float(estimate["maximum_cost_usd"]) * 1.15,
+            }
+        identity = action_identity(
+            {
+                "experiment": TARGETED_EXPERIMENT_ID,
+                "record": record["record_id"],
+                "role": "complete_multi_predicate",
+                "predicates": predicates,
+            }
+        )
+        estimate = historical_costs[(workload_id, "batch")]
+        action = AuthorizedLiveAction(
+            action_id=identity,
+            workload_id=workload_id,
+            dataset=dataset,
+            source_partition=str(record["sampling_stratum"]),
+            record_id=str(record["record_id"]),
+            record_text_sha256=str(record["text_sha256"]),
+            measurement_type=(
+                LiveMeasurementType.REPRESENTATIVE_CANDIDATE
+                if is_representative
+                else LiveMeasurementType.DISCOVERY_FOLLOWUP
+            ),
+            physical_operator=PhysicalOperatorType.MULTI_DECISION,
+            track=EvidenceTrack.CERTIFICATION if is_representative else EvidenceTrack.DISCOVERY,
+            predicate_ids=predicates,
+            predicate_instructions=tuple(instructions[dataset][item] for item in predicates),
+            threshold=THRESHOLD,
+            requested_model=MODEL,
+            maximum_attempts=MAX_RETRIES + 1,
+            predicted_input_tokens=math.ceil(estimate["input_tokens"]),
+            predicted_output_tokens=math.ceil(estimate["output_tokens"]),
+            predicted_cost_usd=float(estimate["cost_usd"]),
+        )
+        actions.append(action)
+        roles[identity] = {
+            "role": "complete_multi_predicate",
+            "predicate_group": "|".join(predicates),
+            "maximum_reserved_cost_usd": float(estimate["maximum_cost_usd"]) * 1.15,
+        }
+    actions.sort(
+        key=lambda action: (
+            action.workload_id,
+            action.source_partition,
+            action.record_id,
+            len(action.predicate_ids),
+            action.predicate_ids,
+        )
+    )
+    universe = AuthorizedActionUniverse(
+        experiment_id=TARGETED_EXPERIMENT_ID,
+        actions=tuple(actions),
+        maximum_actions_per_record=4,
+        universe_fingerprint=universe_fingerprint(TARGETED_EXPERIMENT_ID, actions),
+    )
+    plan = [
+        {
+            "action_id": action.action_id,
+            "workload_id": action.workload_id,
+            "dataset": action.dataset,
+            "record_id": action.record_id,
+            "sampling_stratum": action.source_partition,
+            "record_text_sha256": action.record_text_sha256,
+            "physical_operator": action.physical_operator.value,
+            "track": action.track.value,
+            "predicted_input_tokens": action.predicted_input_tokens,
+            "predicted_output_tokens": action.predicted_output_tokens,
+            "predicted_cost_usd": action.predicted_cost_usd,
+            "maximum_attempts": action.maximum_attempts,
+            **roles[action.action_id],
+        }
+        for action in actions
+    ]
+    forecast = sum(action.predicted_cost_usd for action in actions)
+    reserved = sum(row["maximum_reserved_cost_usd"] for row in plan)
+    config: dict[str, Any] = {
+        "schema_version": "m5.3.2-frozen-targeted-validation-v1",
+        "experiment_id": TARGETED_EXPERIMENT_ID,
+        "model": MODEL,
+        "threshold": THRESHOLD,
+        "selection_seed": TARGETED_SELECTION_SEED,
+        "selected_records": len(records),
+        "strata": {"representative_random": 150, "risk_targeted": 150},
+        "selection_policy": {
+            "representative": "uniform_without_replacement_before_ranking",
+            "targeted_pre_screen": "frozen_lexical_partial_coverage_enrichment",
+            "post_screen_confirmation": (
+                "positive necessity times threshold vulnerability divided by follow-up cost"
+            ),
+            "fingerprint": canonical_hash(
+                {
+                    "seed": TARGETED_SELECTION_SEED,
+                    "score": "p*(0.35+0.65*(1-|p-0.5|/0.5))/cost",
+                    "representative": 150,
+                    "targeted": 150,
+                }
+            ),
+        },
+        "request_count": len(actions),
+        "maximum_unique_requests": len(actions),
+        "maximum_http_attempts": len(actions) * (MAX_RETRIES + 1),
+        "maximum_retries_per_request": MAX_RETRIES,
+        "forecast_input_tokens": sum(action.predicted_input_tokens for action in actions),
+        "forecast_output_tokens": sum(action.predicted_output_tokens for action in actions),
+        "forecast_token_priced_cost_usd": forecast,
+        "maximum_reserved_cost_usd": reserved,
+        "proposed_hard_cost_usd": math.ceil(max(forecast * 1.25, reserved) * 1e9) / 1e9,
+        "action_universe_fingerprint": universe.universe_fingerprint,
+        "independence": independence,
+        "population_interpretation": (
+            "representative and targeted strata remain separate; targeted yield is not prevalence"
+        ),
+    }
+    config["configuration_fingerprint"] = canonical_hash(config)
+    return config, universe, plan
 
 
 def wilson_interval(

@@ -1,6 +1,6 @@
 {
   "action_universe_fingerprint": "b25707eed1a005f1450f38420c52140e5ef57f897e2af325e24e7bd53a888d6e",
-  "configuration_fingerprint": "f58a91b89306cdbc707b67df992b482a2072aa6c85dce855b0bf7b18781250a4",
+  "configuration_fingerprint": "055476d8ae133d557d0a41f03bd03f0753d9d28d023de96554b89e51f7c9918f",
   "default_hard_cost_usd": 0.008402607,
   "execution_order": "deterministic counterbalanced separate-first/batch-first",
   "experiment_id": "semanticflow-m5.3.2-repeatability-v1",
@@ -28,7 +28,7 @@
   "source_code_sha256": {
     "configs/milestone_5_1/workloads.yaml": "548852e317048aece4e9139113c62ea99ded1eae2b2960e3078b132d16e330f9",
     "src/semanticflow/optimizer/m522_live_acquisition.py": "48086d022294d208fb52bcf8b4ad34d2dfeabbed8130090999cd9fe7b5d1e648",
-    "src/semanticflow/optimizer/m532_protocol.py": "803b38c2008e1e6200e16136a5b4aa21156fe096fc5ba41157f106f9285fad02"
+    "src/semanticflow/optimizer/m532_protocol.py": "b9c8fcc45cf363aedaead29898cf247e27930e6c0d6423dc01452ed7a942894f"
   },
   "threshold": 0.5
 }

@@ -30,7 +30,7 @@ Record is the sampling unit. Wilson and exact one-sided bounds describe sparse e
 
 ## Frozen repeatability fingerprints
 
-- Configuration: `f58a91b89306cdbc707b67df992b482a2072aa6c85dce855b0bf7b18781250a4`
+- Configuration: `055476d8ae133d557d0a41f03bd03f0753d9d28d023de96554b89e51f7c9918f`
 - Action universe: `b25707eed1a005f1450f38420c52140e5ef57f897e2af325e24e7bd53a888d6e`
 - Model: `jev-1.14.0`
 - Forecast cost: `$0.005203016`

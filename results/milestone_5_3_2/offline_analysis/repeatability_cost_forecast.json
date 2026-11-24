@@ -1,6 +1,6 @@
 {
   "action_universe_fingerprint": "b25707eed1a005f1450f38420c52140e5ef57f897e2af325e24e7bd53a888d6e",
-  "configuration_fingerprint": "f58a91b89306cdbc707b67df992b482a2072aa6c85dce855b0bf7b18781250a4",
+  "configuration_fingerprint": "055476d8ae133d557d0a41f03bd03f0753d9d28d023de96554b89e51f7c9918f",
   "default_hard_cost_usd": 0.008402607,
   "forecast_input_tokens": 124125,
   "forecast_output_tokens": 14958,

@@ -48,3 +48,9 @@ raw-byte SHA-256 values as provenance anchors. They are therefore declared `-tex
 normalized. During integration, each affected file was restored only when its CRLF candidate
 matched the already-recorded manifest hash exactly. No manifest, label value, or review content
 was changed. The pre-restoration Git representation remains available in the parent commit.
+
+M5.3.6 also records the M5.3.5 `artifact_integrity_manifest.json` as a raw-byte source anchor.
+That downstream pin is the CRLF representation of the same JSON text. The manifest is retained in
+that exact representation under the existing `results/milestone_5_3_5/** -text` rule; its parsed
+content and self-fingerprint are unchanged, and both the M5.3.5 verifier and the M5.3.6 source
+integrity check must pass.

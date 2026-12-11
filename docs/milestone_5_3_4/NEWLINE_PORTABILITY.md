@@ -73,3 +73,11 @@ and the later M5.4.2 preparation manifest pins the then-current `m536_adjudicati
 Those two implementation paths are therefore retained as `-text`. The M5.3.6 provisional output
 still reports `m536_adjudication.py` and `run_adjudication.py` as later approval-workflow drift;
 their older historical hashes are not rewritten or presented as matching.
+
+## M5.5.6 historical-source reconciliation
+
+The consolidated M5.5.6 report verifies five M5.1 YAML inputs, eight M5.3.1 session/analysis
+files, and three M5.1 implementation files against their historical SHA-256 values. Exact
+`text eol=lf` rules cover those sixteen paths after each LF candidate was shown to equal its
+already-recorded hash. This is a checkout contract only; the M5.1, M5.3.1, and M5.5.6 manifests
+and evidence remain unchanged.

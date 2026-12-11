@@ -1,0 +1,79 @@
+{
+  "evidence_inventory": [
+    {
+      "design": "pilot, 40 records per dataset (10 for multi-decision operators)",
+      "experiment": "M5 Stage B fusion pilot",
+      "reconstructed": true,
+      "supports": [
+        "conjunctive-binary fusion vs separate",
+        "multi-decision vs separate"
+      ]
+    },
+    {
+      "experiment": "M5.1 Stage B batching pilot and selection stage",
+      "reason": "superseded by the independent Stage D held-out matrix; selection data chose the frozen plans and are not reused as evaluation evidence",
+      "reconstructed": false
+    },
+    {
+      "design": "representative, 9 workloads, 400 records per dataset, one execution",
+      "experiment": "M5.1 Stage D held-out matrix",
+      "reconstructed": true,
+      "supports": [
+        "reordering (all separate orders)",
+        "full multi-decision batching",
+        "selective-first hybrids where measured (6 workloads)",
+        "frozen verification policies on 3 workloads"
+      ]
+    },
+    {
+      "experiment": "M5.2-M5.2.3 adaptive profiling and acquisition pilots",
+      "reason": "evaluate evidence-acquisition policies, not execution strategies on matched records; not comparable",
+      "reconstructed": false
+    },
+    {
+      "design": "150 representative-random + 150 lexically enriched records, one execution, every operator observed",
+      "experiment": "M5.3.1 fresh paired validation",
+      "reconstructed": true
+    },
+    {
+      "design": "32 diagnostically selected records x 3 repetitions",
+      "experiment": "M5.3.2 repeatability session",
+      "reconstructed": true
+    },
+    {
+      "design": "replayed offline; frozen development profile never refit",
+      "experiment": "M5.3.3 frozen verification policies",
+      "profile_fingerprint": "904d4e1ee673af710019f4f9b2c9671e20b247ca41274f7487b3d26e22a57a9a",
+      "reconstructed": true
+    },
+    {
+      "design": "16 diagnostically selected M5.3.2 records, 40 predicate items, two independent reviewers plus provisional adjudication; 0 approved labels",
+      "experiment": "M5.3.5/M5.3.6 human review",
+      "reconstructed": true
+    },
+    {
+      "experiment": "M5.4-M5.4.2 prospective preparation",
+      "reason": "no executions; preparation only",
+      "reconstructed": false
+    }
+  ],
+  "limitations": [
+    "Agreement with always-separate measures consistency with a reference, not semantic correctness.",
+    "Costs are token-priced proxies ($0.042 per million input tokens, $0 output).",
+    "Post-hoc oracles (best order, best hybrid) are chosen on held-out data and are not deployable results.",
+    "Workload-stratified designs are not weighted to real traffic.",
+    "Stage D records were used in development of later policies (exposed); M5.3.1 is the only fresh replication of the policy comparison.",
+    "Intervals are nominal, unadjusted for multiple comparisons; secondary comparisons share records and operators."
+  ],
+  "schema_version": "m5.5.6-coverage-limitations-v1",
+  "unsupported_or_partial_comparisons": [
+    "Latency: recorded for Stage D, M5.3.1, and the M5 pilot only (sequential sum of request latencies, not wall-clock under concurrency); not available in the M5.3.2 replay inputs.",
+    "Selective-first hybrids were measured in 6 of 9 Stage D workloads only.",
+    "Verification policies apply to the three M5.3 workloads only.",
+    "Reordering never changes decisions here because orders share identical single-predicate observations; real re-execution could differ.",
+    "Semantic correctness: no approved human ground truth exists; human-label results cover 16 diagnostically selected records and are provisional.",
+    "Repetition variability is measured on 32 targeted records; Stage D and M5.3.1 have one execution per record.",
+    "Cross-session comparisons (Stage D vs M5.3.1 vs M5.3.2) can include provider drift.",
+    "Sensitivity variants are non-frozen offline replays; reservations come from the frozen M5.3.2 profile, so some verifications are unavailable, never imputed."
+  ]
+}

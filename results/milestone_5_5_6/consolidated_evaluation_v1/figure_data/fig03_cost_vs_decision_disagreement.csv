@@ -1,0 +1,6 @@
+source,policy,cost_change_vs_separate_pct,query_discordance_pct,discordance_95ci_pct
+m51_stage_d_heldout,always_separate,0.0,0.0,"[0.0, 0.3069346108100284]"
+m51_stage_d_heldout,always_batch,-1.9466318118700698,0.25,"[0.05158571322381178, 0.7288522609490503]"
+m51_stage_d_heldout,fixed_margin_0_05,2.7862375062507994,0.0,"[0.0, 0.3069346108100284]"
+m51_stage_d_heldout,stability_aware,6.330396182061637,0.0,"[0.0, 0.3071902093846708]"
+m51_stage_d_heldout,cost_risk_aware,-1.5377747444376144,0.16666666666666669,"[0.020190483438775608, 0.6007480796117695]"

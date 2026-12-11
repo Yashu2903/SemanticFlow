@@ -50,3 +50,23 @@ src/semanticflow/optimizer/m536_evaluation.py -text whitespace=cr-at-eol
 # M5.4 snapshots and generated artifacts are covered by integrity manifests.
 results/milestone_5_4/** -text whitespace=cr-at-eol
 data/prospective_m5_4/** -text whitespace=cr-at-eol
+# Preserve the consolidated M5.5.6 report and its figure/table evidence exactly.
+results/milestone_5_5_6/** -text whitespace=cr-at-eol
+# M5.5.6 source reconciliation pins these M5.1/M5.3.1 inputs as LF bytes.
+configs/milestone_5_1/datasets.yaml text eol=lf
+configs/milestone_5_1/human_annotation_schema.yaml text eol=lf
+configs/milestone_5_1/pilot_schedule.yaml text eol=lf
+configs/milestone_5_1/protocol.yaml text eol=lf
+configs/milestone_5_1/selection_stage.yaml text eol=lf
+results/milestone_5_3_1/live_validation_session_01/analysis/paired_policy_comparisons.csv text eol=lf
+results/milestone_5_3_1/live_validation_session_01/analysis/policy_comparison_results.csv text eol=lf
+results/milestone_5_3_1/live_validation_session_01/analysis/seed_level_results.csv text eol=lf
+results/milestone_5_3_1/live_validation_session_01/analysis/sparse_event_intervals.csv text eol=lf
+results/milestone_5_3_1/live_validation_session_01/analysis/workload_specific_results.csv text eol=lf
+results/milestone_5_3_1/live_validation_session_01/fresh_record_selection_manifest.csv text eol=lf
+results/milestone_5_3_1/live_validation_session_01/per_request_execution_records.csv text eol=lf
+results/milestone_5_3_1/live_validation_session_01/request_plan.csv text eol=lf
+# The M5.5.6 manifest pins these M5.1 implementations in their LF form.
+src/semanticflow/optimizer/m51_final_audit.py text eol=lf
+src/semanticflow/optimizer/m51_selection_analysis.py text eol=lf
+src/semanticflow/optimizer/m51_stage_d_analysis.py text eol=lf

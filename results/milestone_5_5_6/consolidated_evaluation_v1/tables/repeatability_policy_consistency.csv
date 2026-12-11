@@ -1,0 +1,6 @@
+policy,records,records_complete,records_with_query_decision_varying_across_repetitions,mean_within_record_cost_cv,max_within_record_cost_cv
+always_separate,32,32,"{""count"": 2, ""denominator"": 32, ""exact_95ci"": [0.007660736346456476, 0.20806942989500693], ""rate"": 0.0625}",0.05388311237106294,0.35200498158337623
+always_batch,32,32,"{""count"": 1, ""denominator"": 32, ""exact_95ci"": [0.000790868597952521, 0.16217099418151143], ""rate"": 0.03125}",0.0,0.0
+fixed_margin_0_05,32,32,"{""count"": 1, ""denominator"": 32, ""exact_95ci"": [0.000790868597952521, 0.16217099418151143], ""rate"": 0.03125}",0.051624385887312614,0.3283177844874814
+stability_aware,32,32,"{""count"": 2, ""denominator"": 32, ""exact_95ci"": [0.007660736346456476, 0.20806942989500693], ""rate"": 0.0625}",0.020399017718561424,0.2957517463545914
+cost_risk_aware,32,32,"{""count"": 0, ""denominator"": 32, ""exact_95ci"": [0.0, 0.10888116067935288], ""rate"": 0.0}",0.01018228901725814,0.3258332485522605

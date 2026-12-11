@@ -1,0 +1,1610 @@
+{
+  "experiment_id": "semanticflow-m5.5-m5.6-consolidated-evaluation-v1",
+  "headline": {
+    "human_labels": {
+      "approved_ground_truth_labels": 0,
+      "reviewer_kappa_five_category": 0.409282700421941,
+      "reviewer_raw_agreement": 0.65,
+      "robustness_verdicts": {
+        "any_selective_policy_net_gain_vs_batch": "NOT_ROBUST_TO_LABEL_INTERPRETATION",
+        "any_selective_policy_net_loss_vs_batch": "NOT_ROBUST_TO_LABEL_INTERPRETATION",
+        "m532_separate_vs_batch_net": "NOT_ROBUST_TO_LABEL_INTERPRETATION",
+        "m533_always_separate_vs_batch_net": "NOT_ROBUST_TO_LABEL_INTERPRETATION",
+        "m533_cost_risk_aware_vs_batch_net": "NOT_ROBUST_TO_LABEL_INTERPRETATION",
+        "m533_fixed_margin_0_05_vs_batch_net": "NOT_ROBUST_TO_LABEL_INTERPRETATION",
+        "m533_stability_aware_vs_batch_net": "NOT_ROBUST_TO_LABEL_INTERPRETATION",
+        "predicate_separate_vs_batch": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+      }
+    },
+    "m5_fusion_pilot": {
+      "cost_usd": 0.018939564000000002,
+      "requests": 1230
+    },
+    "repeatability": {
+      "batch": {
+        "mean_cost_cv": 0.0,
+        "mean_probability_range": 0.013793103448275858,
+        "pairs_with_decision_change": 3,
+        "rate": 0.034482758620689655,
+        "record_cluster_95ci": [
+          0.0,
+          0.08333333333333333
+        ],
+        "record_predicate_pairs": 87
+      },
+      "separate": {
+        "mean_cost_cv": 0.0,
+        "mean_probability_range": 0.01344827586206897,
+        "pairs_with_decision_change": 7,
+        "rate": 0.08045977011494253,
+        "record_cluster_95ci": [
+          0.03125,
+          0.140625
+        ],
+        "record_predicate_pairs": 87
+      }
+    },
+    "stage_d_physical_plans": {
+      "best_separate_order_cost_change_post_hoc": -0.043665493430316005,
+      "existing_adaptive_cost_usd": 0.05413913399999999,
+      "frozen_order_is_cheapest": 4,
+      "frozen_selected_cost_change": -0.010411729156953098,
+      "full_batch_cheaper_workloads": 2,
+      "full_batch_cost_change": 0.1002011594792045,
+      "full_batch_cost_usd": 0.05956393800000001,
+      "full_batch_input_token_change": 0.10020115947920405,
+      "full_batch_query_discordant_records": 6,
+      "full_batch_request_change": -0.092741935483871,
+      "records_per_workload": 400,
+      "workloads": 9
+    },
+    "verification_policies": {
+      "m51_stage_d_heldout": {
+        "always_batch": {
+          "cost_usd_change_vs_separate": -0.0194663181187007,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.03954442931208136,
+            0.0004438558207692925
+          ],
+          "input_tokens_change_vs_separate": -0.019466318118699477,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.03951656228634743,
+            0.000702926665493098
+          ],
+          "mean_cost_usd_per_record": 1.5990205000000002e-05,
+          "mean_requests_per_trial": 1.0,
+          "physical_requests_change_vs_separate": -0.1643454038997214,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.1808873720136519,
+            -0.1471063702014214
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 3,
+            "denominator": 1200,
+            "exact_95ci": [
+              0.0005158571322381178,
+              0.007288522609490504
+            ],
+            "rate": 0.0025
+          },
+          "records": 1200,
+          "records_complete": 1200,
+          "verification_rate": 0.0
+        },
+        "always_separate": {
+          "mean_cost_usd_per_record": 1.6307655000000003e-05,
+          "mean_requests_per_trial": 1.1966666666666668,
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 1200,
+            "exact_95ci": [
+              0.0,
+              0.0030693461081002836
+            ],
+            "rate": 0.0
+          },
+          "records": 1200,
+          "records_complete": 1200,
+          "verification_rate": 0.0
+        },
+        "cost_risk_aware": {
+          "cost_usd_change_vs_separate": -0.015377747444376144,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.03520105660718775,
+            0.0053796933566190855
+          ],
+          "input_tokens_change_vs_separate": -0.015377747444375034,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.03537403603690082,
+            0.004556815596371348
+          ],
+          "mean_cost_usd_per_record": 1.605688e-05,
+          "mean_requests_per_trial": 1.005,
+          "physical_requests_change_vs_separate": -0.16016713091922008,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.17772801924140164,
+            -0.14183639098553566
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 2,
+            "denominator": 1200,
+            "exact_95ci": [
+              0.00020190483438775608,
+              0.006007480796117695
+            ],
+            "rate": 0.0016666666666666668
+          },
+          "records": 1200,
+          "records_complete": 1200,
+          "verification_rate": 0.005
+        },
+        "fixed_margin_0_05": {
+          "cost_usd_change_vs_separate": 0.027862375062507994,
+          "cost_usd_change_vs_separate_95ci": [
+            0.005002337693884857,
+            0.05017977128191866
+          ],
+          "input_tokens_change_vs_separate": 0.027862375062508882,
+          "input_tokens_change_vs_separate_95ci": [
+            0.0071253547125483315,
+            0.04968078977783701
+          ],
+          "mean_cost_usd_per_record": 1.6762025e-05,
+          "mean_requests_per_trial": 1.0575,
+          "physical_requests_change_vs_separate": -0.11629526462395545,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.13587021798812335,
+            -0.09540384721712603
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 1200,
+            "exact_95ci": [
+              0.0,
+              0.0030693461081002836
+            ],
+            "rate": 0.0
+          },
+          "records": 1200,
+          "records_complete": 1200,
+          "verification_rate": 0.056666666666666664
+        },
+        "stability_aware": {
+          "cost_usd_change_vs_separate": 0.06330396182061637,
+          "cost_usd_change_vs_separate_95ci": [
+            0.039487314469397614,
+            0.08594012726313298
+          ],
+          "input_tokens_change_vs_separate": 0.06330396182061793,
+          "input_tokens_change_vs_separate_95ci": [
+            0.04085065384362792,
+            0.08623002828880309
+          ],
+          "mean_cost_usd_per_record": 1.731832693911593e-05,
+          "mean_requests_per_trial": 1.1000834028356965,
+          "physical_requests_change_vs_separate": -0.08083623693379793,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.10219693220825832,
+            -0.05878185699635486
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 1199,
+            "exact_95ci": [
+              0.0,
+              0.003071902093846708
+            ],
+            "rate": 0.0
+          },
+          "records": 1200,
+          "records_complete": 1199,
+          "verification_rate": 0.09424520433694746
+        }
+      },
+      "m531_fresh_lexical_enrichment": {
+        "always_batch": {
+          "cost_usd_change_vs_separate": -0.22791492784956502,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.27607266735374403,
+            -0.1733416156228621
+          ],
+          "input_tokens_change_vs_separate": -0.22791492784956513,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.27859935735211866,
+            -0.17452203892645982
+          ],
+          "mean_cost_usd_per_record": 1.7198720000000003e-05,
+          "mean_requests_per_trial": 1.0,
+          "physical_requests_change_vs_separate": -0.3421052631578947,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.38524590163934425,
+            -0.2956916024448583
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 2,
+            "denominator": 150,
+            "exact_95ci": [
+              0.0016188270298396201,
+              0.04733301949633639
+            ],
+            "rate": 0.013333333333333334
+          },
+          "records": 150,
+          "records_complete": 150,
+          "verification_rate": 0.0
+        },
+        "always_separate": {
+          "mean_cost_usd_per_record": 2.227568e-05,
+          "mean_requests_per_trial": 1.52,
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 150,
+            "exact_95ci": [
+              0.0,
+              0.024292597166108536
+            ],
+            "rate": 0.0
+          },
+          "records": 150,
+          "records_complete": 150,
+          "verification_rate": 0.0
+        },
+        "cost_risk_aware": {
+          "cost_usd_change_vs_separate": -0.22399316204937392,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.27356382041774646,
+            -0.16761035512137815
+          ],
+          "input_tokens_change_vs_separate": -0.22399316204937403,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.2741164309743305,
+            -0.16968747642256074
+          ],
+          "mean_cost_usd_per_record": 1.7286080000000002e-05,
+          "mean_requests_per_trial": 1.0066666666666666,
+          "physical_requests_change_vs_separate": -0.3377192982456141,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.3862182677949229,
+            -0.2890995260663507
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 1,
+            "denominator": 150,
+            "exact_95ci": [
+              0.00016877114310998031,
+              0.036583167740580846
+            ],
+            "rate": 0.006666666666666667
+          },
+          "records": 150,
+          "records_complete": 150,
+          "verification_rate": 0.006666666666666667
+        },
+        "fixed_margin_0_05": {
+          "cost_usd_change_vs_separate": -0.1802252501382675,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.23818439137891778,
+            -0.11656255627565475
+          ],
+          "input_tokens_change_vs_separate": -0.1802252501382674,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.23632971196000294,
+            -0.11743242498669862
+          ],
+          "mean_cost_usd_per_record": 1.826104e-05,
+          "mean_requests_per_trial": 1.0733333333333333,
+          "physical_requests_change_vs_separate": -0.29385964912280704,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.3445589079005096,
+            -0.23147274633123696
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 150,
+            "exact_95ci": [
+              0.0,
+              0.024292597166108536
+            ],
+            "rate": 0.0
+          },
+          "records": 150,
+          "records_complete": 150,
+          "verification_rate": 0.06666666666666667
+        },
+        "stability_aware": {
+          "cost_usd_change_vs_separate": -0.14329528885313547,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.20459678111072535,
+            -0.07853417163702273
+          ],
+          "input_tokens_change_vs_separate": -0.14329528885313492,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.205243394779073,
+            -0.07718800303667518
+          ],
+          "mean_cost_usd_per_record": 1.908368e-05,
+          "mean_requests_per_trial": 1.1266666666666667,
+          "physical_requests_change_vs_separate": -0.25877192982456143,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.31489529234377617,
+            -0.1980915700190411
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 150,
+            "exact_95ci": [
+              0.0,
+              0.024292597166108536
+            ],
+            "rate": 0.0
+          },
+          "records": 150,
+          "records_complete": 150,
+          "verification_rate": 0.12
+        }
+      },
+      "m531_fresh_representative_random": {
+        "always_batch": {
+          "cost_usd_change_vs_separate": -0.04452958276621055,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.09364232446418079,
+            0.009913169703942539
+          ],
+          "input_tokens_change_vs_separate": -0.04452958276621133,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.09752936317244065,
+            0.01116189556396521
+          ],
+          "mean_cost_usd_per_record": 1.592108e-05,
+          "mean_requests_per_trial": 1.0,
+          "physical_requests_change_vs_separate": -0.18478260869565222,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.23076923076923073,
+            -0.13793103448275867
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 150,
+            "exact_95ci": [
+              0.0,
+              0.024292597166108536
+            ],
+            "rate": 0.0
+          },
+          "records": 150,
+          "records_complete": 150,
+          "verification_rate": 0.0
+        },
+        "always_separate": {
+          "mean_cost_usd_per_record": 1.6663080000000002e-05,
+          "mean_requests_per_trial": 1.2266666666666666,
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 150,
+            "exact_95ci": [
+              0.0,
+              0.024292597166108536
+            ],
+            "rate": 0.0
+          },
+          "records": 150,
+          "records_complete": 150,
+          "verification_rate": 0.0
+        },
+        "cost_risk_aware": {
+          "cost_usd_change_vs_separate": -0.03348960696341774,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.08605187042137807,
+            0.021952806592141563
+          ],
+          "input_tokens_change_vs_separate": -0.03348960696341852,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.08606288363026482,
+            0.02359901188354417
+          ],
+          "mean_cost_usd_per_record": 1.6105040000000002e-05,
+          "mean_requests_per_trial": 1.0133333333333334,
+          "physical_requests_change_vs_separate": -0.17391304347826086,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.21875,
+            -0.12643678160919536
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 150,
+            "exact_95ci": [
+              0.0,
+              0.024292597166108536
+            ],
+            "rate": 0.0
+          },
+          "records": 150,
+          "records_complete": 150,
+          "verification_rate": 0.013333333333333334
+        },
+        "fixed_margin_0_05": {
+          "cost_usd_change_vs_separate": 0.00016803616138227895,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.04970222984064626,
+            0.05618236613958533
+          ],
+          "input_tokens_change_vs_separate": 0.00016803616138183486,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.051834862533679076,
+            0.05712101614417945
+          ],
+          "mean_cost_usd_per_record": 1.666588e-05,
+          "mean_requests_per_trial": 1.0533333333333332,
+          "physical_requests_change_vs_separate": -0.14130434782608692,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.18556701030927836,
+            -0.09444444444444444
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 150,
+            "exact_95ci": [
+              0.0,
+              0.024292597166108536
+            ],
+            "rate": 0.0
+          },
+          "records": 150,
+          "records_complete": 150,
+          "verification_rate": 0.05333333333333334
+        },
+        "stability_aware": {
+          "cost_usd_change_vs_separate": 0.05422526927794924,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.006200963617081881,
+            0.11569967348392501
+          ],
+          "input_tokens_change_vs_separate": 0.05422526927794857,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.0022936768711333375,
+            0.11429209259722747
+          ],
+          "mean_cost_usd_per_record": 1.756664e-05,
+          "mean_requests_per_trial": 1.1133333333333333,
+          "physical_requests_change_vs_separate": -0.09239130434782605,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.14438502673796794,
+            -0.03845628415300547
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 150,
+            "exact_95ci": [
+              0.0,
+              0.024292597166108536
+            ],
+            "rate": 0.0
+          },
+          "records": 150,
+          "records_complete": 150,
+          "verification_rate": 0.10666666666666667
+        }
+      },
+      "m532_repeatability_targeted": {
+        "always_batch": {
+          "cost_usd_change_vs_separate": -0.3609739061018806,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.44172402396947064,
+            -0.2572135096572862
+          ],
+          "input_tokens_change_vs_separate": -0.36097390610188107,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.44182402252166797,
+            -0.2535125920552387
+          ],
+          "mean_cost_usd_per_record": 1.68105e-05,
+          "mean_requests_per_trial": 1.0,
+          "physical_requests_change_vs_separate": -0.4606741573033707,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.5224471700901433,
+            -0.37254901960784315
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 3,
+            "denominator": 32,
+            "exact_95ci": [
+              0.019767180173284826,
+              0.2502269506837945
+            ],
+            "rate": 0.09375
+          },
+          "records": 32,
+          "records_complete": 32,
+          "verification_rate": 0.0
+        },
+        "always_separate": {
+          "mean_cost_usd_per_record": 2.6306437500000002e-05,
+          "mean_requests_per_trial": 1.8541666666666667,
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 32,
+            "exact_95ci": [
+              0.0,
+              0.10888116067935288
+            ],
+            "rate": 0.0
+          },
+          "records": 32,
+          "records_complete": 32,
+          "verification_rate": 0.0
+        },
+        "cost_risk_aware": {
+          "cost_usd_change_vs_separate": -0.3237705599627466,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.4198335602720621,
+            -0.19829192379070124
+          ],
+          "input_tokens_change_vs_separate": -0.32377055996274684,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.4191522512030569,
+            -0.20598787590355827
+          ],
+          "mean_cost_usd_per_record": 1.77891875e-05,
+          "mean_requests_per_trial": 1.0729166666666667,
+          "physical_requests_change_vs_separate": -0.4213483146067416,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.5,
+            -0.3095038350910834
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 2,
+            "denominator": 32,
+            "exact_95ci": [
+              0.007660736346456476,
+              0.20806942989500693
+            ],
+            "rate": 0.0625
+          },
+          "records": 32,
+          "records_complete": 32,
+          "verification_rate": 0.07291666666666667
+        },
+        "fixed_margin_0_05": {
+          "cost_usd_change_vs_separate": -0.13500972908247244,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.26923689295037245,
+            0.03341641514951338
+          ],
+          "input_tokens_change_vs_separate": -0.13500972908247288,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.2792412688105712,
+            0.02170103698716847
+          ],
+          "mean_cost_usd_per_record": 2.2754812500000002e-05,
+          "mean_requests_per_trial": 1.4166666666666667,
+          "physical_requests_change_vs_separate": -0.2359550561797752,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.35922330097087385,
+            -0.08804500254971964
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 1,
+            "denominator": 32,
+            "exact_95ci": [
+              0.000790868597952521,
+              0.16217099418151143
+            ],
+            "rate": 0.03125
+          },
+          "records": 32,
+          "records_complete": 32,
+          "verification_rate": 0.4166666666666667
+        },
+        "stability_aware": {
+          "cost_usd_change_vs_separate": -0.03389379500740053,
+          "cost_usd_change_vs_separate_95ci": [
+            -0.19025508842045805,
+            0.15587950240164436
+          ],
+          "input_tokens_change_vs_separate": -0.033893795007401084,
+          "input_tokens_change_vs_separate_95ci": [
+            -0.18785221784268627,
+            0.16452311248930168
+          ],
+          "mean_cost_usd_per_record": 2.5414812500000004e-05,
+          "mean_requests_per_trial": 1.6041666666666667,
+          "physical_requests_change_vs_separate": -0.1348314606741572,
+          "physical_requests_change_vs_separate_95ci": [
+            -0.2843748407481019,
+            0.04938928289992116
+          ],
+          "record_query_discordance_vs_separate": {
+            "count": 0,
+            "denominator": 32,
+            "exact_95ci": [
+              0.0,
+              0.10888116067935288
+            ],
+            "rate": 0.0
+          },
+          "records": 32,
+          "records_complete": 32,
+          "verification_rate": 0.5416666666666666
+        }
+      }
+    }
+  },
+  "human_label_diagnostics": {
+    "approved_ground_truth_labels": 0,
+    "m535_reconciliation": {
+      "comparisons": 281,
+      "discrepancies": [],
+      "m535_artifact_verification": "PASS",
+      "m535_manifest_fingerprint": "1663228e62b4ed4979037c1abe2519617ef49e3c8f29d4edbb82eeab1f07cc0b",
+      "m535_output": "results/milestone_5_3_5/retrospective_diagnostic_v1",
+      "role": "Reviewer 1's sheet is byte-identical to the M5.3.5 input, so the reviewer_1 scenario must reproduce the frozen M5.3.5 results exactly.",
+      "status": "REPRODUCED"
+    },
+    "reviewer_agreement": {
+      "binary_items_both_reviewers": 32,
+      "by_dataset": {
+        "amazon_all_beauty": {
+          "agreements": 10,
+          "cohens_kappa": 0.4074074074074074,
+          "disagreements": 6,
+          "items": 16,
+          "raw_agreement": 0.625,
+          "records": 8
+        },
+        "banking77_queries": {
+          "agreements": 11,
+          "cohens_kappa": 0.3333333333333333,
+          "disagreements": 7,
+          "items": 18,
+          "raw_agreement": 0.6111111111111112,
+          "records": 6
+        },
+        "sms_spam": {
+          "agreements": 5,
+          "cohens_kappa": 0.7000000000000001,
+          "disagreements": 1,
+          "items": 6,
+          "raw_agreement": 0.8333333333333334,
+          "records": 2
+        }
+      },
+      "by_predicate": {
+        "banking_card_related": {
+          "agreements": 2,
+          "cohens_kappa": 0.07692307692307689,
+          "disagreements": 4,
+          "items": 6,
+          "raw_agreement": 0.3333333333333333,
+          "records": 6
+        },
+        "banking_refund_or_reversal": {
+          "agreements": 5,
+          "cohens_kappa": 0.6000000000000001,
+          "disagreements": 1,
+          "items": 6,
+          "raw_agreement": 0.8333333333333334,
+          "records": 6
+        },
+        "banking_unauthorized_activity": {
+          "agreements": 4,
+          "cohens_kappa": 0.36842105263157887,
+          "disagreements": 2,
+          "items": 6,
+          "raw_agreement": 0.6666666666666666,
+          "records": 6
+        },
+        "beauty_hard_to_use": {
+          "agreements": 4,
+          "cohens_kappa": 0.21951219512195122,
+          "disagreements": 4,
+          "items": 8,
+          "raw_agreement": 0.5,
+          "records": 8
+        },
+        "beauty_malfunction": {
+          "agreements": 6,
+          "cohens_kappa": 0.6097560975609756,
+          "disagreements": 2,
+          "items": 8,
+          "raw_agreement": 0.75,
+          "records": 8
+        },
+        "sms_contact_action": {
+          "agreements": 1,
+          "cohens_kappa": 0.3333333333333333,
+          "disagreements": 1,
+          "items": 2,
+          "raw_agreement": 0.5,
+          "records": 2
+        },
+        "sms_prize_or_reward": {
+          "agreements": 2,
+          "cohens_kappa": 1.0,
+          "disagreements": 0,
+          "items": 2,
+          "raw_agreement": 1.0,
+          "records": 2
+        },
+        "sms_urgency_pressure": {
+          "agreements": 2,
+          "cohens_kappa": null,
+          "disagreements": 0,
+          "items": 2,
+          "raw_agreement": 1.0,
+          "records": 2
+        }
+      },
+      "by_workload": {
+        "m51_banking_card_unauthorized_refund": {
+          "agreements": 11,
+          "cohens_kappa": 0.3333333333333333,
+          "disagreements": 7,
+          "items": 18,
+          "raw_agreement": 0.6111111111111112,
+          "records": 6
+        },
+        "m51_beauty_failure_usability": {
+          "agreements": 10,
+          "cohens_kappa": 0.4074074074074074,
+          "disagreements": 6,
+          "items": 16,
+          "raw_agreement": 0.625,
+          "records": 8
+        },
+        "m51_sms_prize_urgency_contact": {
+          "agreements": 5,
+          "cohens_kappa": 0.7000000000000001,
+          "disagreements": 1,
+          "items": 6,
+          "raw_agreement": 0.8333333333333334,
+          "records": 2
+        }
+      },
+      "cohens_kappa_five_category": 0.409282700421941,
+      "cohens_kappa_items_both_binary": 0.5409836065573771,
+      "confusion_matrix_rows_reviewer_1_columns_reviewer_2": {
+        "AMBIGUOUS": {
+          "AMBIGUOUS": 1,
+          "FALSE": 4,
+          "INSUFFICIENT_EVIDENCE": 1,
+          "INVALID_ITEM": 0,
+          "TRUE": 1
+        },
+        "FALSE": {
+          "AMBIGUOUS": 0,
+          "FALSE": 16,
+          "INSUFFICIENT_EVIDENCE": 0,
+          "INVALID_ITEM": 0,
+          "TRUE": 3
+        },
+        "INSUFFICIENT_EVIDENCE": {
+          "AMBIGUOUS": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 0,
+          "INVALID_ITEM": 0,
+          "TRUE": 0
+        },
+        "INVALID_ITEM": {
+          "AMBIGUOUS": 0,
+          "FALSE": 0,
+          "INSUFFICIENT_EVIDENCE": 0,
+          "INVALID_ITEM": 0,
+          "TRUE": 0
+        },
+        "TRUE": {
+          "AMBIGUOUS": 1,
+          "FALSE": 4,
+          "INSUFFICIENT_EVIDENCE": 0,
+          "INVALID_ITEM": 0,
+          "TRUE": 9
+        }
+      },
+      "direct_true_false_disagreements": 7,
+      "disagreement_kinds": {
+        "AGREE": 26,
+        "DIRECT_TRUE_FALSE": 7,
+        "INVOLVES_AMBIGUOUS_OR_INSUFFICIENT_EVIDENCE": 7
+      },
+      "disagreements": 14,
+      "disagreements_involving_ambiguous_or_insufficient_evidence": 7,
+      "exact_agreements": 26,
+      "judgment_counts": {
+        "reviewer_1": {
+          "AMBIGUOUS": 7,
+          "FALSE": 19,
+          "TRUE": 14
+        },
+        "reviewer_2": {
+          "AMBIGUOUS": 2,
+          "FALSE": 24,
+          "INSUFFICIENT_EVIDENCE": 1,
+          "TRUE": 13
+        }
+      },
+      "query_level": {
+        "different_query_truth": 7,
+        "records": 16,
+        "reviewer_1_query_truth_counts": {
+          "FALSE": 9,
+          "TRUE": 2,
+          "UNRESOLVED": 5
+        },
+        "reviewer_2_query_truth_counts": {
+          "FALSE": 15,
+          "TRUE": 1
+        },
+        "same_query_truth": 9
+      },
+      "raw_agreement": 0.65,
+      "record_cluster_bootstrap": {
+        "cohens_kappa_95pct_interval": [
+          0.24403470715835132,
+          0.5578947368421052
+        ],
+        "interpretation": "Describes resampling variability over these 16 diagnostically selected records only; it is not a population estimate.",
+        "iterations": 2000,
+        "raw_agreement_95pct_interval": [
+          0.5277777777777778,
+          0.7674418604651163
+        ],
+        "resampling_unit": "source record (items within a record are dependent)",
+        "seed": 53611
+      },
+      "records": 16,
+      "review_items": 40,
+      "sample_caveat": "40 predicate items are clustered in 16 records chosen for disagreement, instability, and a few controls. They are not 40 independent random queries.",
+      "unit_of_matching": "review_item_id (never spreadsheet row position)"
+    },
+    "robustness": {
+      "conclusions": {
+        "any_selective_policy_net_gain_vs_batch": {
+          "by_scenario": {
+            "card_broad_reading_true": true,
+            "card_rubric_ambiguity": true,
+            "combined_provisional": true,
+            "reviewer_1": false,
+            "reviewer_2": true
+          },
+          "robust_across_label_scenarios": false,
+          "robust_under_binary_completion_of_combined_labels": true,
+          "stable_within_group": {
+            "adjudication_and_card_interpretations": true,
+            "independent_reviewers": false
+          },
+          "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+        },
+        "any_selective_policy_net_loss_vs_batch": {
+          "by_scenario": {
+            "card_broad_reading_true": false,
+            "card_rubric_ambiguity": false,
+            "combined_provisional": false,
+            "reviewer_1": true,
+            "reviewer_2": false
+          },
+          "robust_across_label_scenarios": false,
+          "robust_under_binary_completion_of_combined_labels": true,
+          "stable_within_group": {
+            "adjudication_and_card_interpretations": true,
+            "independent_reviewers": false
+          },
+          "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+        },
+        "m532_separate_vs_batch_net": {
+          "by_scenario": {
+            "card_broad_reading_true": "POSITIVE",
+            "card_rubric_ambiguity": "POSITIVE",
+            "combined_provisional": "POSITIVE",
+            "reviewer_1": "ZERO",
+            "reviewer_2": "POSITIVE"
+          },
+          "robust_across_label_scenarios": false,
+          "robust_under_binary_completion_of_combined_labels": true,
+          "stable_within_group": {
+            "adjudication_and_card_interpretations": true,
+            "independent_reviewers": false
+          },
+          "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+        },
+        "m533_always_separate_vs_batch_net": {
+          "by_scenario": {
+            "card_broad_reading_true": "POSITIVE",
+            "card_rubric_ambiguity": "POSITIVE",
+            "combined_provisional": "POSITIVE",
+            "reviewer_1": "ZERO",
+            "reviewer_2": "POSITIVE"
+          },
+          "robust_across_label_scenarios": false,
+          "robust_under_binary_completion_of_combined_labels": true,
+          "stable_within_group": {
+            "adjudication_and_card_interpretations": true,
+            "independent_reviewers": false
+          },
+          "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+        },
+        "m533_cost_risk_aware_vs_batch_net": {
+          "by_scenario": {
+            "card_broad_reading_true": "POSITIVE",
+            "card_rubric_ambiguity": "POSITIVE",
+            "combined_provisional": "POSITIVE",
+            "reviewer_1": "ZERO",
+            "reviewer_2": "POSITIVE"
+          },
+          "robust_across_label_scenarios": false,
+          "robust_under_binary_completion_of_combined_labels": true,
+          "stable_within_group": {
+            "adjudication_and_card_interpretations": true,
+            "independent_reviewers": false
+          },
+          "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+        },
+        "m533_fixed_margin_0_05_vs_batch_net": {
+          "by_scenario": {
+            "card_broad_reading_true": "POSITIVE",
+            "card_rubric_ambiguity": "POSITIVE",
+            "combined_provisional": "POSITIVE",
+            "reviewer_1": "NEGATIVE",
+            "reviewer_2": "POSITIVE"
+          },
+          "robust_across_label_scenarios": false,
+          "robust_under_binary_completion_of_combined_labels": true,
+          "stable_within_group": {
+            "adjudication_and_card_interpretations": true,
+            "independent_reviewers": false
+          },
+          "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+        },
+        "m533_stability_aware_vs_batch_net": {
+          "by_scenario": {
+            "card_broad_reading_true": "POSITIVE",
+            "card_rubric_ambiguity": "POSITIVE",
+            "combined_provisional": "POSITIVE",
+            "reviewer_1": "ZERO",
+            "reviewer_2": "POSITIVE"
+          },
+          "robust_across_label_scenarios": false,
+          "robust_under_binary_completion_of_combined_labels": true,
+          "stable_within_group": {
+            "adjudication_and_card_interpretations": true,
+            "independent_reviewers": false
+          },
+          "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+        },
+        "predicate_separate_vs_batch": {
+          "by_scenario": {
+            "card_broad_reading_true": "POSITIVE",
+            "card_rubric_ambiguity": "POSITIVE",
+            "combined_provisional": "ZERO",
+            "reviewer_1": "ZERO",
+            "reviewer_2": "POSITIVE"
+          },
+          "robust_across_label_scenarios": false,
+          "robust_under_binary_completion_of_combined_labels": false,
+          "stable_within_group": {
+            "adjudication_and_card_interpretations": false,
+            "independent_reviewers": false
+          },
+          "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+        }
+      },
+      "disputed_decision_reversals": {
+        "base_conclusions": {
+          "any_selective_policy_net_gain_vs_batch": true,
+          "any_selective_policy_net_loss_vs_batch": false,
+          "m532_separate_vs_batch_net": "POSITIVE",
+          "m533_always_separate_vs_batch_net": "POSITIVE",
+          "m533_cost_risk_aware_vs_batch_net": "POSITIVE",
+          "m533_fixed_margin_0_05_vs_batch_net": "POSITIVE",
+          "m533_stability_aware_vs_batch_net": "POSITIVE",
+          "predicate_separate_vs_batch": "ZERO"
+        },
+        "conclusions": {
+          "any_selective_policy_net_gain_vs_batch": {
+            "example_subset": [
+              "m534review_06674f3bb72e60e0e4719f6e",
+              "m534review_60af96dc5973869422a808a8"
+            ],
+            "minimum_reversals": 2,
+            "subsets_of_that_size_changing_it": 1
+          },
+          "any_selective_policy_net_loss_vs_batch": {
+            "example_subset": [
+              "m534review_06674f3bb72e60e0e4719f6e",
+              "m534review_60af96dc5973869422a808a8"
+            ],
+            "minimum_reversals": 2,
+            "subsets_of_that_size_changing_it": 1
+          },
+          "m532_separate_vs_batch_net": {
+            "example_subset": [
+              "m534review_06674f3bb72e60e0e4719f6e",
+              "m534review_60af96dc5973869422a808a8"
+            ],
+            "minimum_reversals": 2,
+            "subsets_of_that_size_changing_it": 1
+          },
+          "m533_always_separate_vs_batch_net": {
+            "example_subset": [
+              "m534review_06674f3bb72e60e0e4719f6e",
+              "m534review_60af96dc5973869422a808a8"
+            ],
+            "minimum_reversals": 2,
+            "subsets_of_that_size_changing_it": 1
+          },
+          "m533_cost_risk_aware_vs_batch_net": {
+            "example_subset": [
+              "m534review_60af96dc5973869422a808a8"
+            ],
+            "minimum_reversals": 1,
+            "subsets_of_that_size_changing_it": 1
+          },
+          "m533_fixed_margin_0_05_vs_batch_net": {
+            "example_subset": [
+              "m534review_06674f3bb72e60e0e4719f6e",
+              "m534review_60af96dc5973869422a808a8"
+            ],
+            "minimum_reversals": 2,
+            "subsets_of_that_size_changing_it": 1
+          },
+          "m533_stability_aware_vs_batch_net": {
+            "example_subset": [
+              "m534review_06674f3bb72e60e0e4719f6e",
+              "m534review_60af96dc5973869422a808a8"
+            ],
+            "minimum_reversals": 2,
+            "subsets_of_that_size_changing_it": 1
+          },
+          "predicate_separate_vs_batch": {
+            "example_subset": [
+              "m534review_06674f3bb72e60e0e4719f6e"
+            ],
+            "minimum_reversals": 1,
+            "subsets_of_that_size_changing_it": 4
+          }
+        },
+        "method": "exhaustive reversal of every subset of up to 3 disputed selections to the other reviewer's label",
+        "reversible_disputed_items": 14,
+        "subsets_evaluated": 469
+      },
+      "non_robust_conclusions": [
+        "any_selective_policy_net_gain_vs_batch",
+        "any_selective_policy_net_loss_vs_batch",
+        "m532_separate_vs_batch_net",
+        "m533_always_separate_vs_batch_net",
+        "m533_cost_risk_aware_vs_batch_net",
+        "m533_fixed_margin_0_05_vs_batch_net",
+        "m533_stability_aware_vs_batch_net",
+        "predicate_separate_vs_batch"
+      ],
+      "note": "A conclusion is reported as robust only if it is the same under every label scenario and under every binary completion of the combined provisional labels.",
+      "scenarios_compared": [
+        "card_broad_reading_true",
+        "card_rubric_ambiguity",
+        "combined_provisional",
+        "reviewer_1",
+        "reviewer_2"
+      ]
+    },
+    "scenarios": {
+      "card_broad_reading_true": {
+        "description": "Combined provisional labels with the three interpretation-sensitive card items judged TRUE under a broad reading of the frozen predicate wording.",
+        "kind": "interpretation_alternative",
+        "label_status": "SENSITIVITY_SCENARIO_NOT_A_LABEL",
+        "predicate_level": {
+          "binary_coverage_rate": 0.875,
+          "binary_items": 35,
+          "judgment_counts": {
+            "AMBIGUOUS": 5,
+            "FALSE": 22,
+            "TRUE": 13
+          },
+          "labelled_items": 40,
+          "non_binary_items": 5,
+          "review_items": 40,
+          "unlabelled_items": 0
+        },
+        "query_level": {
+          "determinate_query_truth_records": 15,
+          "query_truth_counts": {
+            "FALSE": 14,
+            "TRUE": 1,
+            "UNRESOLVED": 1
+          },
+          "records": 16,
+          "unresolved_query_truth_records": 1,
+          "unresolved_rate": 0.0625
+        }
+      },
+      "card_rubric_ambiguity": {
+        "description": "Combined provisional labels with the three interpretation-sensitive card items treated as AMBIGUOUS because the frozen wording supports two readings.",
+        "kind": "interpretation_alternative",
+        "label_status": "SENSITIVITY_SCENARIO_NOT_A_LABEL",
+        "predicate_level": {
+          "binary_coverage_rate": 0.8,
+          "binary_items": 32,
+          "judgment_counts": {
+            "AMBIGUOUS": 8,
+            "FALSE": 22,
+            "TRUE": 10
+          },
+          "labelled_items": 40,
+          "non_binary_items": 8,
+          "review_items": 40,
+          "unlabelled_items": 0
+        },
+        "query_level": {
+          "determinate_query_truth_records": 15,
+          "query_truth_counts": {
+            "FALSE": 14,
+            "TRUE": 1,
+            "UNRESOLVED": 1
+          },
+          "records": 16,
+          "unresolved_query_truth_records": 1,
+          "unresolved_rate": 0.0625
+        }
+      },
+      "combined_provisional": {
+        "description": "26 reviewer agreements plus the 14 user-selected adjudications, none approved.",
+        "kind": "provisional_adjudication",
+        "label_status": "PROVISIONAL_ADJUDICATED_NOT_APPROVED",
+        "predicate_level": {
+          "binary_coverage_rate": 0.875,
+          "binary_items": 35,
+          "judgment_counts": {
+            "AMBIGUOUS": 5,
+            "FALSE": 25,
+            "TRUE": 10
+          },
+          "labelled_items": 40,
+          "non_binary_items": 5,
+          "review_items": 40,
+          "unlabelled_items": 0
+        },
+        "query_level": {
+          "determinate_query_truth_records": 15,
+          "query_truth_counts": {
+            "FALSE": 14,
+            "TRUE": 1,
+            "UNRESOLVED": 1
+          },
+          "records": 16,
+          "unresolved_query_truth_records": 1,
+          "unresolved_rate": 0.0625
+        }
+      },
+      "reviewer_1": {
+        "description": "Reviewer 1's original 40 judgments (the M5.3.5 input).",
+        "kind": "independent_reviewer",
+        "label_status": "REVIEWER_1_INDEPENDENT_UNADJUDICATED",
+        "predicate_level": {
+          "binary_coverage_rate": 0.825,
+          "binary_items": 33,
+          "judgment_counts": {
+            "AMBIGUOUS": 7,
+            "FALSE": 19,
+            "TRUE": 14
+          },
+          "labelled_items": 40,
+          "non_binary_items": 7,
+          "review_items": 40,
+          "unlabelled_items": 0
+        },
+        "query_level": {
+          "determinate_query_truth_records": 11,
+          "query_truth_counts": {
+            "FALSE": 9,
+            "TRUE": 2,
+            "UNRESOLVED": 5
+          },
+          "records": 16,
+          "unresolved_query_truth_records": 5,
+          "unresolved_rate": 0.3125
+        }
+      },
+      "reviewer_2": {
+        "description": "Reviewer 2's original 40 judgments.",
+        "kind": "independent_reviewer",
+        "label_status": "REVIEWER_2_INDEPENDENT_UNADJUDICATED",
+        "predicate_level": {
+          "binary_coverage_rate": 0.925,
+          "binary_items": 37,
+          "judgment_counts": {
+            "AMBIGUOUS": 2,
+            "FALSE": 24,
+            "INSUFFICIENT_EVIDENCE": 1,
+            "TRUE": 13
+          },
+          "labelled_items": 40,
+          "non_binary_items": 3,
+          "review_items": 40,
+          "unlabelled_items": 0
+        },
+        "query_level": {
+          "determinate_query_truth_records": 16,
+          "query_truth_counts": {
+            "FALSE": 15,
+            "TRUE": 1
+          },
+          "records": 16,
+          "unresolved_query_truth_records": 0,
+          "unresolved_rate": 0.0
+        }
+      }
+    },
+    "single_decision_sensitivity": {
+      "decisions_examined": 14,
+      "decisions_whose_reversal_changes_any_count": 13
+    },
+    "status": "DIAGNOSTIC_PROVISIONAL_NOT_GROUND_TRUTH"
+  },
+  "interpretation": {
+    "agreement_with_separate": "consistency with a reference, not correctness",
+    "human_labels": "diagnostic and provisional; never ground truth"
+  },
+  "m5_fusion_pilot": {
+    "cost_usd": 0.018939564000000002,
+    "http_attempts_recorded": 1230,
+    "input_tokens": 450942,
+    "note": "Pilot records (40 per dataset; 10 for multi-decision operators). Separate short-circuit cost follows each fused operator's predicate order.",
+    "output_tokens": 36000,
+    "requests_reconstructed": 1230,
+    "session_status": "complete"
+  },
+  "repeatability": {
+    "design": "diagnostic: targeted records, three repetitions per action",
+    "operator_summary": {
+      "batch": {
+        "mean_cost_cv": 0.0,
+        "mean_probability_range": 0.013793103448275858,
+        "pairs_with_decision_change": 3,
+        "rate": 0.034482758620689655,
+        "record_cluster_95ci": [
+          0.0,
+          0.08333333333333333
+        ],
+        "record_predicate_pairs": 87
+      },
+      "separate": {
+        "mean_cost_cv": 0.0,
+        "mean_probability_range": 0.01344827586206897,
+        "pairs_with_decision_change": 7,
+        "rate": 0.08045977011494253,
+        "record_cluster_95ci": [
+          0.03125,
+          0.140625
+        ],
+        "record_predicate_pairs": 87
+      }
+    },
+    "policy_consistency": [
+      {
+        "max_within_record_cost_cv": 0.35200498158337623,
+        "mean_within_record_cost_cv": 0.05388311237106294,
+        "policy": "always_separate",
+        "records": 32,
+        "records_complete": 32,
+        "records_with_query_decision_varying_across_repetitions": {
+          "count": 2,
+          "denominator": 32,
+          "exact_95ci": [
+            0.007660736346456476,
+            0.20806942989500693
+          ],
+          "rate": 0.0625
+        }
+      },
+      {
+        "max_within_record_cost_cv": 0.0,
+        "mean_within_record_cost_cv": 0.0,
+        "policy": "always_batch",
+        "records": 32,
+        "records_complete": 32,
+        "records_with_query_decision_varying_across_repetitions": {
+          "count": 1,
+          "denominator": 32,
+          "exact_95ci": [
+            0.000790868597952521,
+            0.16217099418151143
+          ],
+          "rate": 0.03125
+        }
+      },
+      {
+        "max_within_record_cost_cv": 0.3283177844874814,
+        "mean_within_record_cost_cv": 0.051624385887312614,
+        "policy": "fixed_margin_0_05",
+        "records": 32,
+        "records_complete": 32,
+        "records_with_query_decision_varying_across_repetitions": {
+          "count": 1,
+          "denominator": 32,
+          "exact_95ci": [
+            0.000790868597952521,
+            0.16217099418151143
+          ],
+          "rate": 0.03125
+        }
+      },
+      {
+        "max_within_record_cost_cv": 0.2957517463545914,
+        "mean_within_record_cost_cv": 0.020399017718561424,
+        "policy": "stability_aware",
+        "records": 32,
+        "records_complete": 32,
+        "records_with_query_decision_varying_across_repetitions": {
+          "count": 2,
+          "denominator": 32,
+          "exact_95ci": [
+            0.007660736346456476,
+            0.20806942989500693
+          ],
+          "rate": 0.0625
+        }
+      },
+      {
+        "max_within_record_cost_cv": 0.3258332485522605,
+        "mean_within_record_cost_cv": 0.01018228901725814,
+        "policy": "cost_risk_aware",
+        "records": 32,
+        "records_complete": 32,
+        "records_with_query_decision_varying_across_repetitions": {
+          "count": 0,
+          "denominator": 32,
+          "exact_95ci": [
+            0.0,
+            0.10888116067935288
+          ],
+          "rate": 0.0
+        }
+      }
+    ],
+    "records": 32,
+    "trials": 96
+  },
+  "schema_version": "m5.5.6-consolidated-evaluation-v1",
+  "stage_d_workloads": {
+    "m51_banking_card_unauthorized_refund": {
+      "best_order": "banking_unauthorized_activity>banking_refund_or_reversal>banking_card_related",
+      "cost_rank_rule": "competition ranking: 1 + number of strictly cheaper orders",
+      "frozen_order": "banking_card_related>banking_unauthorized_activity>banking_refund_or_reversal",
+      "frozen_order_rank": 6,
+      "full_batch_predicate_disagreements": {
+        "count": 6,
+        "denominator": 1200,
+        "exact_95ci": [
+          0.0018370555937565758,
+          0.010850910043876418
+        ],
+        "rate": 0.005
+      },
+      "full_batch_records_with_predicate_disagreement": 6,
+      "measured_catalog_plans": 8,
+      "measured_hybrids": 1,
+      "order_cost_spread": 0.2554120227781347,
+      "predicates": [
+        "banking_card_related",
+        "banking_unauthorized_activity",
+        "banking_refund_or_reversal"
+      ],
+      "records": 400,
+      "separate_orders_replayed": 6,
+      "worst_order": "banking_card_related>banking_unauthorized_activity>banking_refund_or_reversal"
+    },
+    "m51_banking_unauthorized_refund": {
+      "best_order": "banking_unauthorized_activity>banking_refund_or_reversal",
+      "cost_rank_rule": "competition ranking: 1 + number of strictly cheaper orders",
+      "frozen_order": "banking_unauthorized_activity>banking_refund_or_reversal",
+      "frozen_order_rank": 1,
+      "full_batch_predicate_disagreements": {
+        "count": 3,
+        "denominator": 800,
+        "exact_95ci": [
+          0.0007740088060230743,
+          0.010919650879743066
+        ],
+        "rate": 0.00375
+      },
+      "full_batch_records_with_predicate_disagreement": 3,
+      "measured_catalog_plans": 3,
+      "measured_hybrids": 0,
+      "order_cost_spread": 0.05652635462231759,
+      "predicates": [
+        "banking_unauthorized_activity",
+        "banking_refund_or_reversal"
+      ],
+      "records": 400,
+      "separate_orders_replayed": 2,
+      "worst_order": "banking_refund_or_reversal>banking_unauthorized_activity"
+    },
+    "m51_banking_withdrawal_unauthorized_refund_access": {
+      "best_order": "banking_unauthorized_activity>banking_access_or_verification>banking_refund_or_reversal>banking_cash_withdrawal",
+      "cost_rank_rule": "competition ranking: 1 + number of strictly cheaper orders",
+      "frozen_order": "banking_cash_withdrawal>banking_unauthorized_activity>banking_refund_or_reversal>banking_access_or_verification",
+      "frozen_order_rank": 15,
+      "full_batch_predicate_disagreements": {
+        "count": 4,
+        "denominator": 1600,
+        "exact_95ci": [
+          0.0006815728774844931,
+          0.006388517065629139
+        ],
+        "rate": 0.0025
+      },
+      "full_batch_records_with_predicate_disagreement": 4,
+      "measured_catalog_plans": 26,
+      "measured_hybrids": 1,
+      "order_cost_spread": 0.07139593497133245,
+      "predicates": [
+        "banking_cash_withdrawal",
+        "banking_unauthorized_activity",
+        "banking_refund_or_reversal",
+        "banking_access_or_verification"
+      ],
+      "records": 400,
+      "separate_orders_replayed": 24,
+      "worst_order": "banking_access_or_verification>banking_unauthorized_activity>banking_cash_withdrawal>banking_refund_or_reversal"
+    },
+    "m51_beauty_failure_usability": {
+      "best_order": "beauty_hard_to_use>beauty_malfunction",
+      "cost_rank_rule": "competition ranking: 1 + number of strictly cheaper orders",
+      "frozen_order": "beauty_malfunction>beauty_hard_to_use",
+      "frozen_order_rank": 2,
+      "full_batch_predicate_disagreements": {
+        "count": 4,
+        "denominator": 800,
+        "exact_95ci": [
+          0.001363961474841302,
+          0.012752119388452821
+        ],
+        "rate": 0.005
+      },
+      "full_batch_records_with_predicate_disagreement": 4,
+      "measured_catalog_plans": 3,
+      "measured_hybrids": 0,
+      "order_cost_spread": 0.06778760109267523,
+      "predicates": [
+        "beauty_malfunction",
+        "beauty_hard_to_use"
+      ],
+      "records": 400,
+      "separate_orders_replayed": 2,
+      "worst_order": "beauty_malfunction>beauty_hard_to_use"
+    },
+    "m51_beauty_reaction_failure_value_return": {
+      "best_order": "beauty_return_or_refund>beauty_poor_value>beauty_adverse_reaction>beauty_malfunction",
+      "cost_rank_rule": "competition ranking: 1 + number of strictly cheaper orders",
+      "frozen_order": "beauty_adverse_reaction>beauty_malfunction>beauty_poor_value>beauty_return_or_refund",
+      "frozen_order_rank": 17,
+      "full_batch_predicate_disagreements": {
+        "count": 2,
+        "denominator": 1600,
+        "exact_95ci": [
+          0.0001514166637130998,
+          0.004508063393883526
+        ],
+        "rate": 0.00125
+      },
+      "full_batch_records_with_predicate_disagreement": 2,
+      "measured_catalog_plans": 26,
+      "measured_hybrids": 1,
+      "order_cost_spread": 0.13785078132184503,
+      "predicates": [
+        "beauty_adverse_reaction",
+        "beauty_malfunction",
+        "beauty_poor_value",
+        "beauty_return_or_refund"
+      ],
+      "records": 400,
+      "separate_orders_replayed": 24,
+      "worst_order": "beauty_malfunction>beauty_return_or_refund>beauty_adverse_reaction>beauty_poor_value"
+    },
+    "m51_beauty_reaction_packaging_refund": {
+      "best_order": "beauty_return_or_refund>beauty_adverse_reaction>beauty_packaging_failure",
+      "cost_rank_rule": "competition ranking: 1 + number of strictly cheaper orders",
+      "frozen_order": "beauty_adverse_reaction>beauty_packaging_failure>beauty_return_or_refund",
+      "frozen_order_rank": 3,
+      "full_batch_predicate_disagreements": {
+        "count": 1,
+        "denominator": 1200,
+        "exact_95ci": [
+          2.1097950755333272e-05,
+          0.004634201514946401
+        ],
+        "rate": 0.0008333333333333334
+      },
+      "full_batch_records_with_predicate_disagreement": 1,
+      "measured_catalog_plans": 8,
+      "measured_hybrids": 1,
+      "order_cost_spread": 0.02726900716825642,
+      "predicates": [
+        "beauty_adverse_reaction",
+        "beauty_packaging_failure",
+        "beauty_return_or_refund"
+      ],
+      "records": 400,
+      "separate_orders_replayed": 6,
+      "worst_order": "beauty_packaging_failure>beauty_return_or_refund>beauty_adverse_reaction"
+    },
+    "m51_sms_prize_contact": {
+      "best_order": "sms_prize_or_reward>sms_contact_action",
+      "cost_rank_rule": "competition ranking: 1 + number of strictly cheaper orders",
+      "frozen_order": "sms_prize_or_reward>sms_contact_action",
+      "frozen_order_rank": 1,
+      "full_batch_predicate_disagreements": {
+        "count": 5,
+        "denominator": 800,
+        "exact_95ci": [
+          0.0020323800701842476,
+          0.0145247105958974
+        ],
+        "rate": 0.00625
+      },
+      "full_batch_records_with_predicate_disagreement": 5,
+      "measured_catalog_plans": 3,
+      "measured_hybrids": 0,
+      "order_cost_spread": 0.08232202615798023,
+      "predicates": [
+        "sms_prize_or_reward",
+        "sms_contact_action"
+      ],
+      "records": 400,
+      "separate_orders_replayed": 2,
+      "worst_order": "sms_contact_action>sms_prize_or_reward"
+    },
+    "m51_sms_prize_urgency_contact": {
+      "best_order": "sms_prize_or_reward>sms_urgency_pressure>sms_contact_action",
+      "cost_rank_rule": "competition ranking: 1 + number of strictly cheaper orders",
+      "frozen_order": "sms_prize_or_reward>sms_urgency_pressure>sms_contact_action",
+      "frozen_order_rank": 1,
+      "full_batch_predicate_disagreements": {
+        "count": 2,
+        "denominator": 1200,
+        "exact_95ci": [
+          0.00020190483438775608,
+          0.006007480796117695
+        ],
+        "rate": 0.0016666666666666668
+      },
+      "full_batch_records_with_predicate_disagreement": 2,
+      "measured_catalog_plans": 8,
+      "measured_hybrids": 1,
+      "order_cost_spread": 0.10455492576024628,
+      "predicates": [
+        "sms_prize_or_reward",
+        "sms_urgency_pressure",
+        "sms_contact_action"
+      ],
+      "records": 400,
+      "separate_orders_replayed": 6,
+      "worst_order": "sms_contact_action>sms_prize_or_reward>sms_urgency_pressure"
+    },
+    "m51_sms_security_prize_urgency_contact": {
+      "best_order": "sms_account_security>sms_contact_action>sms_prize_or_reward>sms_urgency_pressure",
+      "cost_rank_rule": "competition ranking: 1 + number of strictly cheaper orders",
+      "frozen_order": "sms_account_security>sms_prize_or_reward>sms_urgency_pressure>sms_contact_action",
+      "frozen_order_rank": 1,
+      "full_batch_predicate_disagreements": {
+        "count": 5,
+        "denominator": 1600,
+        "exact_95ci": [
+          0.0010154335335834652,
+          0.007277521029252143
+        ],
+        "rate": 0.003125
+      },
+      "full_batch_records_with_predicate_disagreement": 5,
+      "measured_catalog_plans": 26,
+      "measured_hybrids": 1,
+      "order_cost_spread": 0.2306078004355574,
+      "predicates": [
+        "sms_account_security",
+        "sms_prize_or_reward",
+        "sms_urgency_pressure",
+        "sms_contact_action"
+      ],
+      "records": 400,
+      "separate_orders_replayed": 24,
+      "worst_order": "sms_contact_action>sms_prize_or_reward>sms_urgency_pressure>sms_account_security"
+    }
+  }
+}

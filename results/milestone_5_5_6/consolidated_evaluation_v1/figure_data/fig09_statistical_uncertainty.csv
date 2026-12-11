@@ -1,0 +1,13 @@
+comparison,workload_id,change_pct,ci_pct
+full batch vs existing adaptive,m51_beauty_failure_usability,-4.200351604589814,"[-7.047871218438233, -1.3305391926649952]"
+full batch vs existing adaptive,m51_beauty_reaction_packaging_refund,17.020236923485022,"[14.605916873159739, 19.060332332042083]"
+full batch vs existing adaptive,m51_beauty_reaction_failure_value_return,25.56562646580034,"[22.11487105734206, 28.621740993110674]"
+full batch vs existing adaptive,m51_banking_unauthorized_refund,5.518622527724926,"[3.061670688753532, 7.835074653367721]"
+full batch vs existing adaptive,m51_banking_card_unauthorized_refund,-7.895913492651729,"[-11.28695834228587, -4.205575987277844]"
+full batch vs existing adaptive,m51_banking_withdrawal_unauthorized_refund_access,21.06569712654189,"[16.652752276387297, 25.40993943996821]"
+full batch vs existing adaptive,m51_sms_prize_contact,2.9212490548240044,"[0.419661502400639, 5.263094537582427]"
+full batch vs existing adaptive,m51_sms_prize_urgency_contact,8.026490259219887,"[4.068355019329386, 11.86119353079793]"
+full batch vs existing adaptive,m51_sms_security_prize_urgency_contact,28.19243714116031,"[28.059948191062535, 28.334936459477976]"
+cost_risk_aware vs always_separate,m51_banking_card_unauthorized_refund,-7.706472754656513,"[-11.029912450568837, -3.992378961815667]"
+cost_risk_aware vs always_separate,m51_beauty_failure_usability,-3.202878368756401,"[-5.889022317398974, -0.36397781709704885]"
+cost_risk_aware vs always_separate,m51_sms_prize_urgency_contact,8.026490259219887,"[4.353929352661151, 11.681496714004306]"

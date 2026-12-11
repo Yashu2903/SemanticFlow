@@ -1,0 +1,181 @@
+{
+  "absent_optional_sources": {
+    "experiments/milestone_5_3_6/approvals/approval_events.jsonl": "absent at generation: no human approval event recorded"
+  },
+  "counts": {
+    "m531_trials": 300,
+    "m532_trials": 96,
+    "stage_d_policy_trials": 1200
+  },
+  "frozen_profile_fingerprint": "904d4e1ee673af710019f4f9b2c9671e20b247ca41274f7487b3d26e22a57a9a",
+  "historical_integrity": {
+    "m51_final_audit": {
+      "artifacts": 22,
+      "mismatches": []
+    },
+    "m541_v2_manifest_fingerprint": "8cb936c83945e9ebcc194c8f3ad9d9bfa633514d1a4d516e5b678c56c2d34657",
+    "m542_calibration_preparation": "PASS",
+    "m54_m541_and_m532_to_m536": {
+      "historical_m532_to_m536": {
+        "results/milestone_5_3_2/offline_analysis": {
+          "mismatches": [],
+          "status": "PASS"
+        },
+        "results/milestone_5_3_3/offline_analysis_v1": {
+          "mismatches": [],
+          "status": "PASS"
+        },
+        "results/milestone_5_3_3/offline_analysis_v2": {
+          "mismatches": [],
+          "status": "PASS"
+        },
+        "results/milestone_5_3_4/offline_preparation_v3": {
+          "generated_artifact_mismatches": [],
+          "historical_sources_match": true,
+          "m534_v1_matches": true,
+          "m534_v2_matches": true,
+          "manifest_fingerprint": "979bba3ee80f5caac746fdc6548637fc08304a7e93194bb56a2150b644d89160",
+          "status": "PASS"
+        },
+        "results/milestone_5_3_5/retrospective_diagnostic_v1": {
+          "generated_artifact_mismatches": [],
+          "manifest_fingerprint": "1663228e62b4ed4979037c1abe2519617ef49e3c8f29d4edbb82eeab1f07cc0b",
+          "source_artifact_mismatches": [],
+          "status": "PASS"
+        },
+        "results/milestone_5_3_6/provisional_adjudication_v1": {
+          "generated_artifact_mismatches": [],
+          "implementation_files_changed_after_generation": [
+            "experiments/milestone_5_3_6/run_adjudication.py",
+            "src/semanticflow/optimizer/m536_adjudication.py"
+          ],
+          "manifest_fingerprint": "e493d971fe4d59cba263815f28dca3dc932f0a26b72f7143d5956db117c51bbb",
+          "source_artifact_mismatches": [],
+          "status": "PASS"
+        }
+      },
+      "historical_note": "Generated and source artifacts of every historical output verify. The M5.3.6 provisional output records implementation hashes for code that changed after it was generated (the later M5.3.6 approval-workflow simplification); its evidence files are unchanged and its own verifier passes.",
+      "incomplete_staging_directories": [],
+      "m541_v2": {
+        "artifacts": 11,
+        "checks": {
+          "holdout_reused_by_pin": true,
+          "manifest_fingerprint_matches_pin": true,
+          "manifest_sha256_matches_pin": true,
+          "no_external_holdout_replacement": true,
+          "no_orphaned_staging": true,
+          "provider_requests_made": true,
+          "status_pass": true
+        },
+        "manifest_fingerprint": "8cb936c83945e9ebcc194c8f3ad9d9bfa633514d1a4d516e5b678c56c2d34657",
+        "manifest_sha256": "d45b42eea7bb6d6c7af30118c092231c4d74bfb170f24695d5c9af798ca69fcd",
+        "output": "results/milestone_5_4/offline_preparation_v2",
+        "verification": {
+          "checks": {
+            "configuration_fingerprint": true,
+            "expected_artifacts": true,
+            "experiment_id": true
+          },
+          "external_artifact_mismatches": [],
+          "external_artifacts_missing": [],
+          "generated_artifact_mismatches": [],
+          "manifest_fingerprint_valid": true,
+          "missing_artifacts": [],
+          "orphaned_staging": [],
+          "source_artifact_mismatches": [],
+          "status": "PASS",
+          "unexpected_files": [],
+          "v1_verification": "PASS"
+        }
+      },
+      "m54_v1": {
+        "manifest_sha256": "e7838e155086037ea9ee22bff1c9eb10bc369e9e54d581bcefa205bd56c8697c",
+        "output": "results/milestone_5_4/offline_preparation_v1",
+        "status": "PASS"
+      }
+    },
+    "session_manifests": {
+      "results/milestone_5_3_1/live_validation_session_01": {
+        "artifacts": 9,
+        "mismatches": []
+      },
+      "results/milestone_5_3_2/repeatability_session_01": {
+        "artifacts": 9,
+        "mismatches": []
+      }
+    }
+  },
+  "loaders_reused": [
+    "m51_stage_d_analysis.normalize_stage_d_session",
+    "m51_selection_analysis.replay_plan",
+    "m541_evidence.stage_d_trials / frozen_replay_inputs",
+    "m531_analysis.load_fresh_evidence",
+    "m533_stability.replay_trial",
+    "m536_evaluation.run_analysis"
+  ],
+  "m531_session": {
+    "completed_requests": 1100,
+    "fully_paired_records": 300,
+    "http_attempts": 1100,
+    "partial_records": 0,
+    "selected_records": 300,
+    "session_status": "COMPLETE",
+    "token_priced_cost_usd": 0.016131612000000014
+  },
+  "policies_frozen_unmodified": [
+    "always_separate",
+    "always_batch",
+    "fixed_margin_0_05",
+    "stability_aware",
+    "cost_risk_aware"
+  ],
+  "reconciliation": {
+    "checks": {
+      "m51_final_audit_per_workload_costs_requests_tokens": {
+        "mismatches": [],
+        "workloads": 9
+      },
+      "m531_session_ledger": {
+        "fully_paired_records": 300,
+        "ledger_rows": 1100,
+        "ledger_token_priced_cost_usd": 0.01613161200000003,
+        "mismatches": [],
+        "requests": 1100,
+        "session_token_priced_cost_usd": 0.016131612000000014
+      },
+      "m533_v2_primary_trial_rows": {
+        "mismatches": [],
+        "rows": 240
+      },
+      "m536_provisional_policy_comparison": {
+        "mismatches": [],
+        "rows_compared": 35
+      },
+      "m541_v2_stage_d_policy_discordance": {
+        "mismatches": [],
+        "published": {
+          "always_batch": 3,
+          "always_separate": 0,
+          "cost_risk_aware": 2,
+          "fixed_margin_0_05": 0,
+          "stability_aware": 0
+        },
+        "reconstructed": {
+          "always_batch": 3,
+          "always_separate": 0,
+          "cost_risk_aware": 2,
+          "fixed_margin_0_05": 0,
+          "stability_aware": 0
+        }
+      },
+      "m5_fusion_session": {
+        "http_attempts_recorded": 1230,
+        "mismatches": [],
+        "requests_reconstructed": 1230
+      }
+    },
+    "status": "PASS"
+  },
+  "schema_version": "m5.5.6-source-provenance-v1",
+  "sources_pinned_by_integrity_manifest": "artifact_integrity_manifest.json source_artifact_sha256"
+}

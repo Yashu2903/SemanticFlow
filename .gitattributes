@@ -70,3 +70,41 @@ results/milestone_5_3_1/live_validation_session_01/request_plan.csv text eol=lf
 src/semanticflow/optimizer/m51_final_audit.py text eol=lf
 src/semanticflow/optimizer/m51_selection_analysis.py text eol=lf
 src/semanticflow/optimizer/m51_stage_d_analysis.py text eol=lf
+# Clean-checkout portability for frozen M5.1-M5.3.4 outputs. These were generated on Windows:
+# JSON/Markdown were written with CRLF and CSV/JSONL with LF, and every downstream manifest pins
+# those raw bytes. The Git blobs hold the LF-normalized text, so a Linux checkout previously
+# produced LF JSON that failed every CRLF pin, and a Windows autocrlf checkout produced CRLF CSVs
+# that failed their LF pins. Each file covered here was checked against all of its recorded
+# SHA-256 values before the rule was added; no blob, manifest, or hash is changed. See
+# docs/REPRODUCIBILITY.md.
+results/milestone_5_1/selection_stage_results/*.json text eol=crlf
+results/milestone_5_3_1/preflight/authorized_action_universe.json text eol=crlf
+results/milestone_5_3_1/live_validation_session_01/**/*.json text eol=crlf
+results/milestone_5_3_1/live_validation_session_01/**/*.md text eol=crlf
+results/milestone_5_3_2/offline_analysis/**/*.json text eol=crlf
+results/milestone_5_3_2/offline_analysis/**/*.csv text eol=lf
+results/milestone_5_3_2/repeatability_preflight/*.json text eol=crlf
+results/milestone_5_3_2/repeatability_preflight/*.csv text eol=lf
+results/milestone_5_3_3/offline_analysis_v1/*.json text eol=crlf
+results/milestone_5_3_3/offline_analysis_v2/*.json text eol=crlf
+results/milestone_5_3_3/offline_analysis_v2/*.md text eol=crlf
+results/milestone_5_3_4/offline_preparation_v1/**/*.json text eol=crlf
+results/milestone_5_3_4/offline_preparation_v1/**/*.csv text eol=lf
+results/milestone_5_3_4/offline_preparation_v2/**/*.json text eol=crlf
+results/milestone_5_3_4/offline_preparation_v2/**/*.csv text eol=lf
+results/milestone_5_3_4/offline_preparation_v3/**/*.json text eol=crlf
+results/milestone_5_3_4/offline_preparation_v3/**/*.csv text eol=lf
+# The M5.3.4 v3 source registry pins this generated design document in its CRLF form.
+docs/milestone_5_3_experimental_design.md text eol=crlf
+# The M5.4 v1/v2 manifests pin these dataset sidecars in their CRLF form.
+data/milestone_4_6/amazon_all_beauty.parquet.manifest.json text eol=crlf
+data/milestone_4_6/banking77_queries.parquet.manifest.json text eol=crlf
+data/milestone_4_6/preparation_report.json text eol=crlf
+data/milestone_5/amazon_all_beauty.parquet.manifest.json text eol=crlf
+data/milestone_5/banking77_queries.parquet.manifest.json text eol=crlf
+data/milestone_5/preparation_report.json text eol=crlf
+data/milestone_5/sms_spam.parquet.manifest.json text eol=crlf
+data/milestone_5_1/amazon_all_beauty.parquet.manifest.json text eol=crlf
+data/milestone_5_1/banking77_queries.parquet.manifest.json text eol=crlf
+data/milestone_5_1/preparation_report.json text eol=crlf
+data/milestone_5_1/sms_spam.parquet.manifest.json text eol=crlf

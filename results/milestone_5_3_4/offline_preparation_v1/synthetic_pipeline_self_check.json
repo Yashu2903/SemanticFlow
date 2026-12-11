@@ -1,0 +1,65 @@
+{
+  "does_not_contain_human_approval": true,
+  "not_research_evidence": true,
+  "result": {
+    "approved_records": 2,
+    "policies": {
+      "fixed_margin_0_05": {
+        "average_cost_per_record_usd": 1.5e-06,
+        "cohort_summaries": {
+          "synthetic_test_only": {
+            "query_errors": 1,
+            "records": 2,
+            "unresolved": 0
+          }
+        },
+        "cost_per_correct_query_usd": 3e-06,
+        "cost_per_human_confirmed_correction_usd": 3e-06,
+        "human_confirmed_corrections": 1,
+        "human_confirmed_harmful_changes": 0,
+        "input_tokens": 30,
+        "output_tokens": 6,
+        "physical_requests": 3,
+        "predicate_accuracy": 0.75,
+        "predicate_confusion": {
+          "false_negative": 0,
+          "false_positive": 1,
+          "true_negative": 0,
+          "true_positive": 3
+        },
+        "predicate_decisions_changed": 1,
+        "predicate_evaluable_judgments": 4,
+        "predicate_f1": 0.8571428571428571,
+        "predicate_false_negative_rate": 0.0,
+        "predicate_false_positive_rate": 1.0,
+        "predicate_precision": 0.75,
+        "predicate_recall": 1.0,
+        "predicate_total_predictions": 4,
+        "predicate_unsupported_or_ambiguous": 0,
+        "predicate_verifications": 1,
+        "query_accuracy": 0.5,
+        "query_accuracy_wilson_95pct": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "query_evaluable_records": 2,
+        "query_false_negatives": 0,
+        "query_false_positives": 1,
+        "query_outcomes_changed": 1,
+        "query_unresolved_records": 0,
+        "record_level_error_cvar_90": 1.0,
+        "records": 2,
+        "token_priced_cost_usd": 3e-06,
+        "unique_human_evaluable_records": 2,
+        "verification_overhead_requests": 1,
+        "verification_yield_query_correction": 1.0,
+        "worst_observed_record_loss": 1.0
+      }
+    },
+    "schema_version": "m5.3.4-human-grounded-evaluation-v1",
+    "semantic_error_metrics_are_separate_from_operator_disagreement": true,
+    "status": "COMPLETE",
+    "targeted_and_representative_cohorts_must_be_reported_separately": true
+  },
+  "schema_version": "m5.3.4-synthetic-self-check-v1"
+}

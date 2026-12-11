@@ -1,0 +1,288 @@
+{
+  "alpha_two_sided": 0.05,
+  "costs_are_token_priced_forecasts_not_provider_invoices": true,
+  "draft_300_record_paired_plan": {
+    "adequacy": "not established; depends on the unknown human-grounded event rate",
+    "conservative_reservation_usd": 0.027149429999999867,
+    "forecast_cost_usd": 0.016131611999999965,
+    "records": 300,
+    "requests": 1100
+  },
+  "method": "normal-approximation sensitivity analysis for paired binary outcomes; planning only, not a declaration that any sample is adequate",
+  "no_hard_budget_authorized": true,
+  "observed_mean_action_cost_usd": 1.4665101818181786e-05,
+  "power": 0.8,
+  "scenarios": [
+    {
+      "baseline_semantic_error_rate": 0.01,
+      "full_counterfactual_cost_usd_approximate": 0.16885398233454507,
+      "full_counterfactual_requests_approximate": 11514,
+      "paired_records_approximate": 3140,
+      "selective_policy_cost_usd_approximate": 0.05219309737090898,
+      "selective_policy_requests_approximate": 3559,
+      "target_absolute_error_reduction": 0.005,
+      "verification_trigger_rate": 0.05
+    },
+    {
+      "baseline_semantic_error_rate": 0.01,
+      "full_counterfactual_cost_usd_approximate": 0.16885398233454507,
+      "full_counterfactual_requests_approximate": 11514,
+      "paired_records_approximate": 3140,
+      "selective_policy_cost_usd_approximate": 0.06446778759272713,
+      "selective_policy_requests_approximate": 4396,
+      "target_absolute_error_reduction": 0.005,
+      "verification_trigger_rate": 0.15
+    },
+    {
+      "baseline_semantic_error_rate": 0.01,
+      "full_counterfactual_cost_usd_approximate": 0.16885398233454507,
+      "full_counterfactual_requests_approximate": 11514,
+      "paired_records_approximate": 3140,
+      "selective_policy_cost_usd_approximate": 0.08288715547636345,
+      "selective_policy_requests_approximate": 5652,
+      "target_absolute_error_reduction": 0.005,
+      "verification_trigger_rate": 0.3
+    },
+    {
+      "baseline_semantic_error_rate": 0.01,
+      "full_counterfactual_cost_usd_approximate": 0.08442699116727254,
+      "full_counterfactual_requests_approximate": 5757,
+      "paired_records_approximate": 1570,
+      "selective_policy_cost_usd_approximate": 0.02610388123636358,
+      "selective_policy_requests_approximate": 1780,
+      "target_absolute_error_reduction": 0.01,
+      "verification_trigger_rate": 0.05
+    },
+    {
+      "baseline_semantic_error_rate": 0.01,
+      "full_counterfactual_cost_usd_approximate": 0.08442699116727254,
+      "full_counterfactual_requests_approximate": 5757,
+      "paired_records_approximate": 1570,
+      "selective_policy_cost_usd_approximate": 0.032233893796363565,
+      "selective_policy_requests_approximate": 2198,
+      "target_absolute_error_reduction": 0.01,
+      "verification_trigger_rate": 0.15
+    },
+    {
+      "baseline_semantic_error_rate": 0.01,
+      "full_counterfactual_cost_usd_approximate": 0.08442699116727254,
+      "full_counterfactual_requests_approximate": 5757,
+      "paired_records_approximate": 1570,
+      "selective_policy_cost_usd_approximate": 0.041443577738181726,
+      "selective_policy_requests_approximate": 2826,
+      "target_absolute_error_reduction": 0.01,
+      "verification_trigger_rate": 0.3
+    },
+    {
+      "baseline_semantic_error_rate": 0.01,
+      "full_counterfactual_cost_usd_approximate": 0.04222082813454536,
+      "full_counterfactual_requests_approximate": 2879,
+      "paired_records_approximate": 785,
+      "selective_policy_cost_usd_approximate": 0.01305194061818179,
+      "selective_policy_requests_approximate": 890,
+      "target_absolute_error_reduction": 0.02,
+      "verification_trigger_rate": 0.05
+    },
+    {
+      "baseline_semantic_error_rate": 0.01,
+      "full_counterfactual_cost_usd_approximate": 0.04222082813454536,
+      "full_counterfactual_requests_approximate": 2879,
+      "paired_records_approximate": 785,
+      "selective_policy_cost_usd_approximate": 0.016116946898181782,
+      "selective_policy_requests_approximate": 1099,
+      "target_absolute_error_reduction": 0.02,
+      "verification_trigger_rate": 0.15
+    },
+    {
+      "baseline_semantic_error_rate": 0.01,
+      "full_counterfactual_cost_usd_approximate": 0.04222082813454536,
+      "full_counterfactual_requests_approximate": 2879,
+      "paired_records_approximate": 785,
+      "selective_policy_cost_usd_approximate": 0.020721788869090863,
+      "selective_policy_requests_approximate": 1413,
+      "target_absolute_error_reduction": 0.02,
+      "verification_trigger_rate": 0.3
+    },
+    {
+      "baseline_semantic_error_rate": 0.03,
+      "full_counterfactual_cost_usd_approximate": 0.5064886214945443,
+      "full_counterfactual_requests_approximate": 34537,
+      "paired_records_approximate": 9419,
+      "selective_policy_cost_usd_approximate": 0.15654996190909057,
+      "selective_policy_requests_approximate": 10675,
+      "target_absolute_error_reduction": 0.005,
+      "verification_trigger_rate": 0.05
+    },
+    {
+      "baseline_semantic_error_rate": 0.03,
+      "full_counterfactual_cost_usd_approximate": 0.5064886214945443,
+      "full_counterfactual_requests_approximate": 34537,
+      "paired_records_approximate": 9419,
+      "selective_policy_cost_usd_approximate": 0.1933886976763632,
+      "selective_policy_requests_approximate": 13187,
+      "target_absolute_error_reduction": 0.005,
+      "verification_trigger_rate": 0.15
+    },
+    {
+      "baseline_semantic_error_rate": 0.03,
+      "full_counterfactual_cost_usd_approximate": 0.5064886214945443,
+      "full_counterfactual_requests_approximate": 34537,
+      "paired_records_approximate": 9419,
+      "selective_policy_cost_usd_approximate": 0.24864680132727218,
+      "selective_policy_requests_approximate": 16955,
+      "target_absolute_error_reduction": 0.005,
+      "verification_trigger_rate": 0.3
+    },
+    {
+      "baseline_semantic_error_rate": 0.03,
+      "full_counterfactual_cost_usd_approximate": 0.1266331541999997,
+      "full_counterfactual_requests_approximate": 8635,
+      "paired_records_approximate": 2355,
+      "selective_policy_cost_usd_approximate": 0.03914115675272719,
+      "selective_policy_requests_approximate": 2669,
+      "target_absolute_error_reduction": 0.01,
+      "verification_trigger_rate": 0.05
+    },
+    {
+      "baseline_semantic_error_rate": 0.03,
+      "full_counterfactual_cost_usd_approximate": 0.1266331541999997,
+      "full_counterfactual_requests_approximate": 8635,
+      "paired_records_approximate": 2355,
+      "selective_policy_cost_usd_approximate": 0.04835084069454535,
+      "selective_policy_requests_approximate": 3297,
+      "target_absolute_error_reduction": 0.01,
+      "verification_trigger_rate": 0.15
+    },
+    {
+      "baseline_semantic_error_rate": 0.03,
+      "full_counterfactual_cost_usd_approximate": 0.1266331541999997,
+      "full_counterfactual_requests_approximate": 8635,
+      "paired_records_approximate": 2355,
+      "selective_policy_cost_usd_approximate": 0.06216536660727259,
+      "selective_policy_requests_approximate": 4239,
+      "target_absolute_error_reduction": 0.01,
+      "verification_trigger_rate": 0.3
+    },
+    {
+      "baseline_semantic_error_rate": 0.03,
+      "full_counterfactual_cost_usd_approximate": 0.04222082813454536,
+      "full_counterfactual_requests_approximate": 2879,
+      "paired_records_approximate": 785,
+      "selective_policy_cost_usd_approximate": 0.01305194061818179,
+      "selective_policy_requests_approximate": 890,
+      "target_absolute_error_reduction": 0.02,
+      "verification_trigger_rate": 0.05
+    },
+    {
+      "baseline_semantic_error_rate": 0.03,
+      "full_counterfactual_cost_usd_approximate": 0.04222082813454536,
+      "full_counterfactual_requests_approximate": 2879,
+      "paired_records_approximate": 785,
+      "selective_policy_cost_usd_approximate": 0.016116946898181782,
+      "selective_policy_requests_approximate": 1099,
+      "target_absolute_error_reduction": 0.02,
+      "verification_trigger_rate": 0.15
+    },
+    {
+      "baseline_semantic_error_rate": 0.03,
+      "full_counterfactual_cost_usd_approximate": 0.04222082813454536,
+      "full_counterfactual_requests_approximate": 2879,
+      "paired_records_approximate": 785,
+      "selective_policy_cost_usd_approximate": 0.020721788869090863,
+      "selective_policy_requests_approximate": 1413,
+      "target_absolute_error_reduction": 0.02,
+      "verification_trigger_rate": 0.3
+    },
+    {
+      "baseline_semantic_error_rate": 0.05,
+      "full_counterfactual_cost_usd_approximate": 0.8441232606545436,
+      "full_counterfactual_requests_approximate": 57560,
+      "paired_records_approximate": 15698,
+      "selective_policy_cost_usd_approximate": 0.26092149154909033,
+      "selective_policy_requests_approximate": 17792,
+      "target_absolute_error_reduction": 0.005,
+      "verification_trigger_rate": 0.05
+    },
+    {
+      "baseline_semantic_error_rate": 0.05,
+      "full_counterfactual_cost_usd_approximate": 0.8441232606545436,
+      "full_counterfactual_requests_approximate": 57560,
+      "paired_records_approximate": 15698,
+      "selective_policy_cost_usd_approximate": 0.3223096077599993,
+      "selective_policy_requests_approximate": 21978,
+      "target_absolute_error_reduction": 0.005,
+      "verification_trigger_rate": 0.15
+    },
+    {
+      "baseline_semantic_error_rate": 0.05,
+      "full_counterfactual_cost_usd_approximate": 0.8441232606545436,
+      "full_counterfactual_requests_approximate": 57560,
+      "paired_records_approximate": 15698,
+      "selective_policy_cost_usd_approximate": 0.41439178207636274,
+      "selective_policy_requests_approximate": 28257,
+      "target_absolute_error_reduction": 0.005,
+      "verification_trigger_rate": 0.3
+    },
+    {
+      "baseline_semantic_error_rate": 0.05,
+      "full_counterfactual_cost_usd_approximate": 0.21106014536727227,
+      "full_counterfactual_requests_approximate": 14392,
+      "paired_records_approximate": 3925,
+      "selective_policy_cost_usd_approximate": 0.06524503798909076,
+      "selective_policy_requests_approximate": 4449,
+      "target_absolute_error_reduction": 0.01,
+      "verification_trigger_rate": 0.05
+    },
+    {
+      "baseline_semantic_error_rate": 0.05,
+      "full_counterfactual_cost_usd_approximate": 0.21106014536727227,
+      "full_counterfactual_requests_approximate": 14392,
+      "paired_records_approximate": 3925,
+      "selective_policy_cost_usd_approximate": 0.08058473449090892,
+      "selective_policy_requests_approximate": 5495,
+      "target_absolute_error_reduction": 0.01,
+      "verification_trigger_rate": 0.15
+    },
+    {
+      "baseline_semantic_error_rate": 0.05,
+      "full_counterfactual_cost_usd_approximate": 0.21106014536727227,
+      "full_counterfactual_requests_approximate": 14392,
+      "paired_records_approximate": 3925,
+      "selective_policy_cost_usd_approximate": 0.10360894434545431,
+      "selective_policy_requests_approximate": 7065,
+      "target_absolute_error_reduction": 0.01,
+      "verification_trigger_rate": 0.3
+    },
+    {
+      "baseline_semantic_error_rate": 0.05,
+      "full_counterfactual_cost_usd_approximate": 0.05280903164727261,
+      "full_counterfactual_requests_approximate": 3601,
+      "paired_records_approximate": 982,
+      "selective_policy_cost_usd_approximate": 0.01632225832363633,
+      "selective_policy_requests_approximate": 1113,
+      "target_absolute_error_reduction": 0.02,
+      "verification_trigger_rate": 0.05
+    },
+    {
+      "baseline_semantic_error_rate": 0.05,
+      "full_counterfactual_cost_usd_approximate": 0.05280903164727261,
+      "full_counterfactual_requests_approximate": 3601,
+      "paired_records_approximate": 982,
+      "selective_policy_cost_usd_approximate": 0.020164514999999956,
+      "selective_policy_requests_approximate": 1375,
+      "target_absolute_error_reduction": 0.02,
+      "verification_trigger_rate": 0.15
+    },
+    {
+      "baseline_semantic_error_rate": 0.05,
+      "full_counterfactual_cost_usd_approximate": 0.05280903164727261,
+      "full_counterfactual_requests_approximate": 3601,
+      "paired_records_approximate": 982,
+      "selective_policy_cost_usd_approximate": 0.025927900014545396,
+      "selective_policy_requests_approximate": 1768,
+      "target_absolute_error_reduction": 0.02,
+      "verification_trigger_rate": 0.3
+    }
+  ],
+  "schema_version": "m5.3.4-sample-size-budget-scenarios-v1"
+}

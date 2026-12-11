@@ -1,0 +1,55 @@
+{
+  "authorized_hard_limits": false,
+  "cohort_independently_qualified": false,
+  "dry_run_validated": true,
+  "engineering_corrected": true,
+  "experiment_status": "DRAFT_NOT_AUTHORIZED",
+  "experimental_protocol_frozen": false,
+  "forecast_token_priced_cost_usd": 0.016131611999999965,
+  "historical_review": {
+    "human_approved_labels": 0,
+    "review_items": 40,
+    "review_records": 16,
+    "status": "PENDING_HUMAN_ADJUDICATION"
+  },
+  "human_adjudication_completed": false,
+  "human_approved_labels": 0,
+  "human_review_ready": true,
+  "independence_audit": "BLOCKED_INCOMPLETE_EXPOSURE_REGISTRIES",
+  "live_execution": "DISABLED_REQUIRES_SEPARATE_AUTHORIZATION_AND_DURABLE_GATE",
+  "live_validation_authorized": false,
+  "live_validation_completed": false,
+  "maximum_reserved_cost_usd": 0.027149429999999867,
+  "planned_maximum_attempts": 3300,
+  "planned_physical_requests": 1100,
+  "primary_policy_ids": [
+    "always_batch",
+    "always_separate",
+    "fixed_margin_0_05",
+    "fixed_margin_0_02"
+  ],
+  "prospective_records": 300,
+  "prospective_review": {
+    "human_approved_labels": 0,
+    "review_items": 800,
+    "review_records": 300,
+    "status": "PENDING_HUMAN_ADJUDICATION"
+  },
+  "provider_evidence_validation": "OFFLINE_CONTRACT_READY_LIVE_EVENT_LOG_INTEGRATION_UNVALIDATED",
+  "records_by_cohort": {
+    "representative_evaluation": 150,
+    "targeted_stress_test": 150
+  },
+  "schema_version": "m5.3.4-evaluation-readiness-v3",
+  "scientific_blockers": [
+    "no approved human gold labels",
+    "no M5.3.4 provider execution evidence",
+    "confirmatory independence is blocked by incomplete historical registries",
+    "the 300-record diagnostic design is not established as statistically powered",
+    "targeted stress-test results cannot estimate population prevalence",
+    "equal-per-workload representative sampling is not production-traffic weighting"
+  ],
+  "semantic_accuracy_improvement_established": false,
+  "semantic_correctness_evaluation": "BLOCKED_MISSING_APPROVED_LABELS_AND_LIVE_EVIDENCE",
+  "trusted_evaluation_ingestion": "READY_FOR_VALIDATED_LEDGER_AND_EVIDENCE_MANIFEST"
+}

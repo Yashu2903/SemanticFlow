@@ -1,0 +1,35 @@
+{
+  "action_universe_fingerprint": "92f1a1ece305fea754f3b5923ea2655d20abe3de2388e7733ed17ecaa72ecdf6",
+  "configuration_fingerprint": "c4f7ee626d60ca333792b76f78f41f5e9c1ef546626bc81e5ba7704a352431a7",
+  "generated_artifact_sha256": {
+    "draft_action_universe.json": "cf7ce67d977dc807d2ee44b610708be7c895697ef09b7b4d92c5b4b4b2796a3b",
+    "dry_run_report.json": "c9350e5247d67b2d2f4b999909fda9e8e699d9e5488c88b4f51d110d5ca12083",
+    "dry_run_request_plan.csv": "aac98540076dc3fd53a4cfced029af71049e42acbc44981362f3f34d1980847a",
+    "evaluation_readiness_report.json": "6dec3da061885fa720bbac7524894a2a2befdf2cf9de3f60e9d993844cf398db",
+    "frozen_draft_experiment_config.json": "4cfdf1ae30c20b1e9af6a8e87cf5a1749f84eb48695c16c150251e8a2bd79f5c",
+    "historical_human_review/blinded_human_review_sheet.csv": "d8b317289df078cc3a62afa1281cf45a4810a445b78aa64461f5465c99d73300",
+    "historical_human_review/pending_adjudication_ledger.json": "bcd5687f72e2cefd54fa68fc26b7b48d281039d5d0ae85625d5021181cf76255",
+    "historical_human_review/review_manifest.json": "02b7690fa2c7d502519189af5f649e63520ec2c14e3ddbaceedbc1331ec00e41",
+    "historical_human_review/review_provenance_manifest_restricted.json": "f1d2a3e307c806c856eaa214a633fc85a88b34ff7314eabc92313f0aae4363d2",
+    "historical_human_review/reviewer_import_template.csv": "5981d538efbe05f5ecfbd57f6ffa9fbda8064fafbff5b9f4f04ea088d0e7ce86",
+    "overlap_audit_report.json": "c64f7eefd24e011534423730ab704bfc4a88cd6257478cdb7b8393f0a5227c68",
+    "prospective_cohort_manifest.csv": "4674b98c3e6f8fc4bfd5774bd66988b423bb2c7babb18ed9fe77b74617e8f291",
+    "prospective_human_review/blinded_human_review_sheet.csv": "e66084546e051a18efa2c793c3769cafb676a6426bbef2626f3acaf16140b497",
+    "prospective_human_review/pending_adjudication_ledger.json": "bcd5687f72e2cefd54fa68fc26b7b48d281039d5d0ae85625d5021181cf76255",
+    "prospective_human_review/review_manifest.json": "26003d3892670be130cfef169cd42c9486a3629b172d0b11b621dfa2852e487f",
+    "prospective_human_review/review_provenance_manifest_restricted.json": "b2b3d8856b092e0056e42fc7788238e7410848f8da71c85e6d26d9662b993ecd",
+    "prospective_human_review/reviewer_import_template.csv": "93f03d1d1b28bad6b0ecbdcc48e3dbf889aea9ef41f6886d966ef1f2a1a6172a",
+    "sample_size_and_budget_scenarios.json": "fa1ae4c00399db2b17e812503c29e24d0c8d53aed81708baba0a4289dcbcd05d",
+    "semantic_labeling_rubric.json": "a3845f0e08533f61c90d44ccba94cc542e1ce13ecbbee43ecd8d7cd4b16cd81d",
+    "synthetic_pipeline_self_check.json": "9cc670737790c903eaa72855a868609a5816cc03f1402b1e91f378222081000c"
+  },
+  "historical_source_sha256": {
+    "m532_repeatability_config": "75106872f89ae446f9db493e415040aa12de1e32cc10c7765302f7e2a3f8bb3e",
+    "m532_repeatability_execution_events": "05f128cef3829547cd4b3fecb6d6a9d5cc1f9ef9a0c3122aa9e0b9732d01ee0c",
+    "m533_v2_integrity_manifest": "f7fa0bdf3611753f9c589baa581a14156c3fefb4154799fa58bfd949b4846352"
+  },
+  "historical_sources_unchanged": true,
+  "manifest_fingerprint": "bd8cc61f21438d2ff2dbf076ca3e7a47dad0b7027adeaeb2d391a07c037eea08",
+  "provider_requests_made": 0,
+  "schema_version": "m5.3.4-artifact-integrity-v1"
+}

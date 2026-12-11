@@ -1,0 +1,31 @@
+{
+  "action_universe_fingerprint": "6a6b1b8d1e9c1151623c7318506486d52fb618df3811dae901c737e52bf8efb3",
+  "actions_by_role": {
+    "complete_multi_predicate": 300,
+    "screen": 300,
+    "separate_predicate": 500
+  },
+  "configuration_fingerprint": "35393f615dbcfdd4a228ba0bbe50bc40e02a4fa7f5858a9c0c282752cd5854b2",
+  "correctness_evaluation": "BLOCKED_MISSING_APPROVED_LABELS",
+  "credentials_loaded": false,
+  "experiment_id": "semanticflow-m5.3.4-human-grounded-prospective-corrected-draft-v3",
+  "forecast_token_priced_cost_usd": 0.016131611999999965,
+  "gold_labels": "PENDING_HUMAN_ADJUDICATION",
+  "hard_spend_limit": "NOT_AUTHORIZED_OR_SET",
+  "maximum_reserved_cost_usd": 0.027149429999999867,
+  "overlap_status": "BLOCKED_INCOMPLETE_EXPOSURE_REGISTRIES",
+  "paid_requests_made": 0,
+  "planned_actions": 1100,
+  "planning_attempt_ceiling": 3300,
+  "planning_request_ceiling": 1100,
+  "provider_initialized": false,
+  "record_partition_fingerprint": "81d31d3eedbc0bacd7609f49d59bd7a4fc62a4221ad32f4b62dac48bc71ff410",
+  "records_by_workload": {
+    "m51_banking_card_unauthorized_refund": 100,
+    "m51_beauty_failure_usability": 100,
+    "m51_sms_prize_urgency_contact": 100
+  },
+  "schema_version": "m5.3.4-dry-run-report-v1",
+  "selected_records": 300,
+  "status": "DRY_RUN_VALIDATED_WITH_INDEPENDENCE_BLOCKER_LIVE_DISABLED"
+}

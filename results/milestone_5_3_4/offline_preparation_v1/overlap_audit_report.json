@@ -1,0 +1,14 @@
+{
+  "affected_cohort_suitable_for_confirmatory_evaluation": true,
+  "audit_fingerprint": "628bffb15b8781b5c4fa2d2a046f27b56f0d01a4d9947a0c29f691ef8142cc47",
+  "confirmatory_independence_status": "PASS",
+  "exact_content_hash_overlaps": [],
+  "exact_id_overlaps": [],
+  "historical_content_hashes": 1996,
+  "historical_record_ids": 1996,
+  "near_duplicate_matches": [],
+  "near_duplicate_threshold": 0.92,
+  "registry_source_count": 194,
+  "schema_version": "m5.3.4-overlap-audit-v1",
+  "selected_records": 300
+}

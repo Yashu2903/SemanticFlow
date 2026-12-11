@@ -1,0 +1,13 @@
+{
+  "blinding": {
+    "ai_judgments_hidden": true,
+    "model_decisions_hidden": true,
+    "model_scores_hidden": true,
+    "policy_outputs_hidden": true
+  },
+  "item_count": 800,
+  "items_fingerprint": "608c5bcd790cceb7113a83dce6789bbee20c5fc1d88deede146090b6c11ba4bd",
+  "record_count": 300,
+  "rubric_version": "m5.3.4-semantic-rubric-v1",
+  "schema_version": "m5.3.4-blinded-review-v1"
+}

@@ -1,0 +1,115 @@
+{
+  "action_universe_fingerprint": "d6de23da7dd5baa2ea966c20f9e481fd253eccc5e56207faf73d08ab0f9145b4",
+  "authorized_hard_attempt_limit": null,
+  "authorized_hard_cost_limit_usd": null,
+  "authorized_hard_request_limit": null,
+  "cohorts": {
+    "representative_evaluation": 150,
+    "targeted_stress_test": 150
+  },
+  "configuration_fingerprint": "d0b622c5eae33c1d3c2c7db9c3196f8c1a892edab46b485b85f04d3539bc4a0b",
+  "confirmatory_independence_blockers": [
+    "manual_inspection_log",
+    "prompt_development_examples"
+  ],
+  "confirmatory_independence_status": "BLOCKED_INCOMPLETE_EXPOSURE_REGISTRIES",
+  "design": "paired counterfactual evidence collection with record-level units",
+  "dry_run_only": true,
+  "experiment_id": "semanticflow-m5.3.4-human-grounded-prospective-corrected-draft-v2",
+  "exploratory_policies": [
+    "cost_risk_aware"
+  ],
+  "forecast_input_tokens": 384800,
+  "forecast_output_tokens": 45600,
+  "forecast_token_priced_cost_usd": 0.016131611999999965,
+  "git_commit_does_not_capture_uncommitted_changes": true,
+  "git_commit_sha": "1a18bcf365f45d774bb12786d636789be6ace212",
+  "gold_label_version": "PENDING_HUMAN_ADJUDICATION",
+  "human_execution_gate": "REQUIRED_AND_NOT_GRANTED",
+  "live_execution_enabled": false,
+  "maximum_reserved_cost_usd": 0.027149429999999867,
+  "maximum_retries_per_request": 2,
+  "model": "jev-1.14.0",
+  "overlap_audit_fingerprint": "29f15589061f33bcc632902297e9b165d6256e86551c47b63ca64eb3b52dd7c2",
+  "planning_maximum_http_attempts_including_retries": 3300,
+  "planning_maximum_unique_requests": 1100,
+  "policies": [
+    {
+      "execution_mode": "batch",
+      "exploratory": false,
+      "policy_id": "always_batch",
+      "primary": true,
+      "reconciliation": "accept_batch",
+      "verification_margin": null
+    },
+    {
+      "execution_mode": "sequential_short_circuit",
+      "exploratory": false,
+      "policy_id": "always_separate",
+      "primary": true,
+      "reconciliation": "accept_separate",
+      "verification_margin": null
+    },
+    {
+      "execution_mode": "batch_then_selective_separate",
+      "exploratory": false,
+      "policy_id": "fixed_margin_0_05",
+      "primary": true,
+      "reconciliation": "trust_verified_separate",
+      "verification_margin": 0.05
+    },
+    {
+      "execution_mode": "batch_then_selective_separate",
+      "exploratory": false,
+      "policy_id": "fixed_margin_0_02",
+      "primary": true,
+      "reconciliation": "trust_verified_separate",
+      "verification_margin": 0.02
+    },
+    {
+      "execution_mode": "batch_then_cost_risk_selective_separate",
+      "exploratory": true,
+      "policy_id": "cost_risk_aware",
+      "primary": false,
+      "reconciliation": "trust_verified_separate",
+      "verification_margin": 0.1
+    }
+  ],
+  "policy_configuration_fingerprint": "a2c4cef4392834102ccd343920ca732d72285efe7e12aa0970b404a143606d1d",
+  "population_interpretation": "cohorts are analyzed separately; targeted stress-test yield is not prevalence",
+  "primary_policies": [
+    "always_batch",
+    "always_separate",
+    "fixed_margin_0_05",
+    "fixed_margin_0_02"
+  ],
+  "record_partition_fingerprint": "81d31d3eedbc0bacd7609f49d59bd7a4fc62a4221ad32f4b62dac48bc71ff410",
+  "request_count": 1100,
+  "schema_version": "m5.3.4-prospective-protocol-corrected-draft-v2",
+  "selected_records": 300,
+  "selection_seed": 53202,
+  "source_code_sha256": {
+    "experiments/milestone_5_3_4/run_offline.py": "67fdcd655c281068eb361677e752fa2bd787e6f8561264aedbd6324237c29099",
+    "src/semanticflow/optimizer/m534_analysis.py": "968c6a85180ee04b0ca136fdb19eaa6842f7c16cb37e974ecf7415a055b75ada",
+    "src/semanticflow/optimizer/m534_evaluation.py": "583be0567b021a1ac92e679f8e50176cf4ec8f20947fb77b56dfe2efa11e27aa",
+    "src/semanticflow/optimizer/m534_protocol.py": "c6e5491f916034ef504be017673420521d20bb2c0741b52c5dd6a166c421889d",
+    "src/semanticflow/optimizer/m534_review.py": "3b1a06648ba248c31e136cfd1eac27c9636d316b9ce4246e57ab1a0b23b24110"
+  },
+  "source_m532_action_universe_fingerprint": "b083523affc6e32876e04b70c03901e91215443c1245a0a6846a4da55fafc2dd",
+  "source_m532_configuration_fingerprint": "e3d29f4b8dd532b48288e1f5e68cbbf4dbbab9c64d5c4915dc490668651e7837",
+  "source_summary": {
+    "eligible_by_workload": {
+      "m51_banking_card_unauthorized_refund": 489,
+      "m51_beauty_failure_usability": 486,
+      "m51_sms_prize_urgency_contact": 488
+    },
+    "excluded_content_hashes": 1996,
+    "excluded_stable_ids": 1996,
+    "representative_records": 150,
+    "risk_targeted_records": 150,
+    "selected_records": 300,
+    "selection_seed": 53202
+  },
+  "status": "DRAFT_NOT_AUTHORIZED",
+  "threshold": 0.5
+}

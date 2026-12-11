@@ -1,0 +1,18 @@
+{
+  "blinding": {
+    "ai_judgments_hidden": true,
+    "model_decisions_hidden": true,
+    "model_scores_hidden": true,
+    "policy_outputs_hidden": true
+  },
+  "item_count": 40,
+  "items_fingerprint": "1922f3713a177fd295e59a85a7d917b577f18b2c37a267ea271ef14984d9dbdf",
+  "public_distribution_files": [
+    "blinded_human_review_sheet.csv",
+    "review_protocol.json",
+    "reviewer_import_template.csv"
+  ],
+  "record_count": 16,
+  "rubric_version": "m5.3.4-semantic-rubric-v3",
+  "schema_version": "m5.3.4-blinded-review-v3"
+}

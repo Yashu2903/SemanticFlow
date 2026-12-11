@@ -1,0 +1,172 @@
+{
+  "datasets": {
+    "amazon_all_beauty": {
+      "guidance": "Classify only experiences attributed to the reviewed product. Distinguish functional failure from dislike, and substantial usability difficulty from minor preference. Respect negation, hypotheticals, and missing causal context.",
+      "predicates": {
+        "beauty_hard_to_use": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "The applicator is so difficult that I cannot use it."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "I prefer a different color."
+            }
+          ],
+          "instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        },
+        "beauty_malfunction": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "The pump stopped working."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "I dislike the scent."
+            }
+          ],
+          "instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states.",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        }
+      }
+    },
+    "banking77_queries": {
+      "guidance": "Classify only the stated customer issue. Implicit meaning is allowed when the text clearly entails the predicate; do not infer an unstated event. Respect negation and distinguish a card event from transfers, cash withdrawals, or general account access.",
+      "predicates": {
+        "banking_card_related": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "My physical card never arrived."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "A bank transfer is late."
+            }
+          ],
+          "instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        },
+        "banking_refund_or_reversal": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "The reversed card payment has not returned."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "My card was stolen."
+            }
+          ],
+          "instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        },
+        "banking_unauthorized_activity": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "I do not recognize this payment."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "I made the payment but want a refund."
+            }
+          ],
+          "instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        }
+      }
+    },
+    "sms_spam": {
+      "guidance": "Classify the message's literal and clearly implied solicitation. A prize must be claimed or offered, urgency must pressure prompt action, and contact action must identify an instruction to call, text, click, visit, or contact a destination. Respect negation.",
+      "predicates": {
+        "sms_contact_action": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "Call 0800 now."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "Congratulations on your reward."
+            }
+          ],
+          "instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        },
+        "sms_prize_or_reward": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "You have won a voucher."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "Our sale starts today."
+            }
+          ],
+          "instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        },
+        "sms_urgency_pressure": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "Claim by midnight or lose it."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "Visit whenever convenient."
+            }
+          ],
+          "instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        }
+      }
+    }
+  },
+  "purpose": "intended human semantics; not fitted to Jev behavior",
+  "query_semantics": {
+    "operator": "AND",
+    "resolved_false": "at least one required predicate judgment is FALSE; FALSE dominates missing or unresolved co-predicates for conjunction membership",
+    "resolved_true": "all required predicate judgments are TRUE",
+    "unresolved": "when no approved FALSE exists and at least one required judgment is AMBIGUOUS, INSUFFICIENT_EVIDENCE, INVALID_ITEM, or missing; unresolved is never silently FALSE",
+    "version_change": "v2 makes the mixed FALSE/unresolved conjunction rule explicit and requires the complete predicate set before deriving query truth"
+  },
+  "schema_version": "m5.3.4-semantic-rubric-v2"
+}

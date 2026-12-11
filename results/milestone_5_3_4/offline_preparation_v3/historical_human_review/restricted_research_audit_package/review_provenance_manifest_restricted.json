@@ -1,0 +1,1054 @@
+[
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_1b1676e4ad395335952b0e0e",
+      "m522action_21eeb01298956864518bd1f5",
+      "m522action_3bd1f8307fe2b9d23ba0d06b",
+      "m522action_4edc0f75b1d928921b6a3078",
+      "m522action_8b412b1f1d91e5f3ccdbdb8d",
+      "m522action_ab1e2c1580fcdfacf2a7c62f",
+      "m522action_caa4362f4fd0c1d519a20027",
+      "m522action_dcdae1da0673994a2d8f9073",
+      "m522action_eb7d7976945d0f25d7e884cc"
+    ],
+    "predicate_id": "beauty_malfunction",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_500428ed4f9222969f5db268",
+    "selection_reasons": [
+      "control:high_confidence_agreement"
+    ],
+    "source_record_id": "amazon_all_beauty:064a0d54c704b1954020178d"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_1b1676e4ad395335952b0e0e",
+      "m522action_21eeb01298956864518bd1f5",
+      "m522action_3bd1f8307fe2b9d23ba0d06b",
+      "m522action_4edc0f75b1d928921b6a3078",
+      "m522action_8b412b1f1d91e5f3ccdbdb8d",
+      "m522action_ab1e2c1580fcdfacf2a7c62f",
+      "m522action_caa4362f4fd0c1d519a20027",
+      "m522action_dcdae1da0673994a2d8f9073",
+      "m522action_eb7d7976945d0f25d7e884cc"
+    ],
+    "predicate_id": "beauty_hard_to_use",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_c3a8dffeac8ae88161dbd583",
+    "selection_reasons": [
+      "control:high_confidence_agreement"
+    ],
+    "source_record_id": "amazon_all_beauty:064a0d54c704b1954020178d"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_08aa645329cefb7b51b5fd5f",
+      "m522action_3e4117c82bd3eb423e7a7993",
+      "m522action_885ff6c3d229bd29f51b0cc7",
+      "m522action_9345bdda73c228cd9c75eb3b",
+      "m522action_9c4f6e7f4058be9fc5f3c237",
+      "m522action_b956df20e446b97f7571ff6e",
+      "m522action_bd04d8c2966c060f0ed74ffc",
+      "m522action_d46cc15fca06f279aa42dea2",
+      "m522action_fc8fd2289992585ab5e34f46"
+    ],
+    "predicate_id": "beauty_malfunction",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_5273a851287ac251682a66e0",
+    "selection_reasons": [
+      "control:complete_query_positive"
+    ],
+    "source_record_id": "amazon_all_beauty:3473a685decadeeb582704f6"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_08aa645329cefb7b51b5fd5f",
+      "m522action_3e4117c82bd3eb423e7a7993",
+      "m522action_885ff6c3d229bd29f51b0cc7",
+      "m522action_9345bdda73c228cd9c75eb3b",
+      "m522action_9c4f6e7f4058be9fc5f3c237",
+      "m522action_b956df20e446b97f7571ff6e",
+      "m522action_bd04d8c2966c060f0ed74ffc",
+      "m522action_d46cc15fca06f279aa42dea2",
+      "m522action_fc8fd2289992585ab5e34f46"
+    ],
+    "predicate_id": "beauty_hard_to_use",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_7905d6ed8d05520a5053a006",
+    "selection_reasons": [
+      "control:complete_query_positive"
+    ],
+    "source_record_id": "amazon_all_beauty:3473a685decadeeb582704f6"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_0166cb2f6b24521ec9904983",
+      "m522action_2ae73b80f90257b52bbe13cb",
+      "m522action_327bb7a21404e2195e5b7f8d",
+      "m522action_40dd50ae22c60722c2cc3ccc",
+      "m522action_50d2622eb86086c2e71982fa",
+      "m522action_7f5a28753e0d71928dc79d46",
+      "m522action_81281a362a11b9441b3c7841",
+      "m522action_c7a70c0eac0413a1d51c3fc2",
+      "m522action_d211de97a27e69d1ad306dfd",
+      "m522action_dbdd39ed4aab7be010ce9390",
+      "m522action_f3757684451405c851937219",
+      "m522action_fd04045914912a8d9ea38b15"
+    ],
+    "predicate_id": "beauty_malfunction",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_6c6db0d678b42e6c7f9dc82b",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "amazon_all_beauty:36654007cc388bb5985ed70f"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_0166cb2f6b24521ec9904983",
+      "m522action_2ae73b80f90257b52bbe13cb",
+      "m522action_327bb7a21404e2195e5b7f8d",
+      "m522action_40dd50ae22c60722c2cc3ccc",
+      "m522action_50d2622eb86086c2e71982fa",
+      "m522action_7f5a28753e0d71928dc79d46",
+      "m522action_81281a362a11b9441b3c7841",
+      "m522action_c7a70c0eac0413a1d51c3fc2",
+      "m522action_d211de97a27e69d1ad306dfd",
+      "m522action_dbdd39ed4aab7be010ce9390",
+      "m522action_f3757684451405c851937219",
+      "m522action_fd04045914912a8d9ea38b15"
+    ],
+    "predicate_id": "beauty_hard_to_use",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_39f2b223e8cf4f74b69456fd",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "amazon_all_beauty:36654007cc388bb5985ed70f"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_1637c94dfa3117604611c01c",
+      "m522action_1c74c4ded4a33dcdd5184959",
+      "m522action_621199dcec3c84066bf3ecf5",
+      "m522action_645020aec139a9603440cbac",
+      "m522action_703ef126a06e4ee22241e7e8",
+      "m522action_cb93aa59263522bdc28ae23d",
+      "m522action_d8f8fc5a4edf95071628dce2",
+      "m522action_f5c4d58e678362970ef44a05",
+      "m522action_f9c6d8ab3f11f373b851a786"
+    ],
+    "predicate_id": "beauty_malfunction",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_f34d87ea9507c76796d66f9d",
+    "selection_reasons": [
+      "control:near_threshold_agreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_query_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "amazon_all_beauty:3efa20a8bc5e5ca3be4053cb"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_1637c94dfa3117604611c01c",
+      "m522action_1c74c4ded4a33dcdd5184959",
+      "m522action_621199dcec3c84066bf3ecf5",
+      "m522action_645020aec139a9603440cbac",
+      "m522action_703ef126a06e4ee22241e7e8",
+      "m522action_cb93aa59263522bdc28ae23d",
+      "m522action_d8f8fc5a4edf95071628dce2",
+      "m522action_f5c4d58e678362970ef44a05",
+      "m522action_f9c6d8ab3f11f373b851a786"
+    ],
+    "predicate_id": "beauty_hard_to_use",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_06674f3bb72e60e0e4719f6e",
+    "selection_reasons": [
+      "control:near_threshold_agreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_query_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "amazon_all_beauty:3efa20a8bc5e5ca3be4053cb"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_32d1313737366732b8a6f273",
+      "m522action_375815c172fd59bc71291a47",
+      "m522action_61049567023b16d1bab4f6ad",
+      "m522action_8ad6b8a6b49c757427c22af8",
+      "m522action_8c6b6fa8ddf6164564fcdad4",
+      "m522action_97a5e84fd9eb238b9b52f1b4",
+      "m522action_9d7216638408eca3b6e61679",
+      "m522action_b3825f1d3e2774d04521fdfe",
+      "m522action_b572fa9e56c80d03a73a521a"
+    ],
+    "predicate_id": "beauty_malfunction",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_df4afb9a1d7a0526c5d74f7f",
+    "selection_reasons": [
+      "control:complete_query_positive"
+    ],
+    "source_record_id": "amazon_all_beauty:86394cec0368ddbb05cc6e80"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_32d1313737366732b8a6f273",
+      "m522action_375815c172fd59bc71291a47",
+      "m522action_61049567023b16d1bab4f6ad",
+      "m522action_8ad6b8a6b49c757427c22af8",
+      "m522action_8c6b6fa8ddf6164564fcdad4",
+      "m522action_97a5e84fd9eb238b9b52f1b4",
+      "m522action_9d7216638408eca3b6e61679",
+      "m522action_b3825f1d3e2774d04521fdfe",
+      "m522action_b572fa9e56c80d03a73a521a"
+    ],
+    "predicate_id": "beauty_hard_to_use",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_5f7abfe4abf4af5553c960fe",
+    "selection_reasons": [
+      "control:complete_query_positive"
+    ],
+    "source_record_id": "amazon_all_beauty:86394cec0368ddbb05cc6e80"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_26b3a364250f8d2c730c6715",
+      "m522action_326acfc651418a312753de9a",
+      "m522action_36fdd702dbe076014039043b",
+      "m522action_47367bd2f77803c7d86a6c47",
+      "m522action_6c65a303f00a4c4f5a4c9b16",
+      "m522action_74723f811bcc3d2accb1b752",
+      "m522action_a6576f9abce9c41eee6b2937",
+      "m522action_bfed7301d9d442405df8b4f0",
+      "m522action_c03911f9ac95e981b2ae9b72"
+    ],
+    "predicate_id": "beauty_malfunction",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_7457dc78dba6fc12bed95e94",
+    "selection_reasons": [
+      "control:high_confidence_agreement"
+    ],
+    "source_record_id": "amazon_all_beauty:af35f749535185fbb3a99a24"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_26b3a364250f8d2c730c6715",
+      "m522action_326acfc651418a312753de9a",
+      "m522action_36fdd702dbe076014039043b",
+      "m522action_47367bd2f77803c7d86a6c47",
+      "m522action_6c65a303f00a4c4f5a4c9b16",
+      "m522action_74723f811bcc3d2accb1b752",
+      "m522action_a6576f9abce9c41eee6b2937",
+      "m522action_bfed7301d9d442405df8b4f0",
+      "m522action_c03911f9ac95e981b2ae9b72"
+    ],
+    "predicate_id": "beauty_hard_to_use",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_e3651fc620e5191264ede40d",
+    "selection_reasons": [
+      "control:high_confidence_agreement"
+    ],
+    "source_record_id": "amazon_all_beauty:af35f749535185fbb3a99a24"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_010e570b940926b2c09dfe1f",
+      "m522action_080b6414add21d323a41d7d6",
+      "m522action_524cc9a5b9b2ead64164f1ac",
+      "m522action_7741d8f5060e6bdd9f6d0538",
+      "m522action_8036f6aea6d14b4dfb7166b6",
+      "m522action_84d764245baa65c81e036898",
+      "m522action_89e95d42a401591090d037d3",
+      "m522action_8c1e656391d1e350d4e8b878",
+      "m522action_b9d02b9456ea24950365b4cc",
+      "m522action_bfcd413f54c30dcf40852ca9",
+      "m522action_c11e7f94592c0730cc131b74",
+      "m522action_dc6233913e81d1cafc4880b4"
+    ],
+    "predicate_id": "beauty_malfunction",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_b74fe48d07a46ba1188cf8de",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "amazon_all_beauty:c5077e3e056f112e0758ef94"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_010e570b940926b2c09dfe1f",
+      "m522action_080b6414add21d323a41d7d6",
+      "m522action_524cc9a5b9b2ead64164f1ac",
+      "m522action_7741d8f5060e6bdd9f6d0538",
+      "m522action_8036f6aea6d14b4dfb7166b6",
+      "m522action_84d764245baa65c81e036898",
+      "m522action_89e95d42a401591090d037d3",
+      "m522action_8c1e656391d1e350d4e8b878",
+      "m522action_b9d02b9456ea24950365b4cc",
+      "m522action_bfcd413f54c30dcf40852ca9",
+      "m522action_c11e7f94592c0730cc131b74",
+      "m522action_dc6233913e81d1cafc4880b4"
+    ],
+    "predicate_id": "beauty_hard_to_use",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_37234666a4cba7b56525bfa4",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "amazon_all_beauty:c5077e3e056f112e0758ef94"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_06b90e5f110136172f9f039c",
+      "m522action_0f2b0c3518cc9b46cbda35a3",
+      "m522action_128ecf050f172d2d9fdd7a1c",
+      "m522action_16c5b3a6464533c239490e2f",
+      "m522action_76dd99ffc003a7ab23812251",
+      "m522action_8033df73865a76aa554771de",
+      "m522action_b6dbd331cb6117b157b4f65a",
+      "m522action_c85e30ce88a65414fcbd51bc",
+      "m522action_f466ca5818299f3049f3f87d"
+    ],
+    "predicate_id": "beauty_malfunction",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_421e021edf5776b2cb05f24a",
+    "selection_reasons": [
+      "control:near_threshold_agreement"
+    ],
+    "source_record_id": "amazon_all_beauty:fcc00364c739b87322cd1aeb"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_06b90e5f110136172f9f039c",
+      "m522action_0f2b0c3518cc9b46cbda35a3",
+      "m522action_128ecf050f172d2d9fdd7a1c",
+      "m522action_16c5b3a6464533c239490e2f",
+      "m522action_76dd99ffc003a7ab23812251",
+      "m522action_8033df73865a76aa554771de",
+      "m522action_b6dbd331cb6117b157b4f65a",
+      "m522action_c85e30ce88a65414fcbd51bc",
+      "m522action_f466ca5818299f3049f3f87d"
+    ],
+    "predicate_id": "beauty_hard_to_use",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_b1589b8eafe2d0b5e85f3dcf",
+    "selection_reasons": [
+      "control:near_threshold_agreement"
+    ],
+    "source_record_id": "amazon_all_beauty:fcc00364c739b87322cd1aeb"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_22aea29eeb25c6fb6b718655",
+      "m522action_40df134ec81a26b3cb827d05",
+      "m522action_4a16e14ef9d2bc5215c54d08",
+      "m522action_619679cf9cc1b35e30e2c296",
+      "m522action_77a4a231bfc908bb57a3cbe7",
+      "m522action_8c95e7c3c39b10789b1b14ac",
+      "m522action_b13af4fad724baca04bab7d0",
+      "m522action_bd1f3402a7ba44428392e064",
+      "m522action_d323a43c02886c197c06ba33",
+      "m522action_da764fe7a8690b472670b92c",
+      "m522action_df8e5773daa0d470ca34ac34",
+      "m522action_e2b74e29e428ab1c052fe550",
+      "m522action_e7bfcd8e437c4bbbff1a17cb",
+      "m522action_e8639583ac3a0a9e076ce24f",
+      "m522action_f90c377b94a675680cf349ee",
+      "m522action_fdb19893f44d2b3bd8aa3a5f"
+    ],
+    "predicate_id": "banking_card_related",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_752d66886e76b75c40737dec",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:640cecf29635262a418984ba"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_22aea29eeb25c6fb6b718655",
+      "m522action_40df134ec81a26b3cb827d05",
+      "m522action_4a16e14ef9d2bc5215c54d08",
+      "m522action_619679cf9cc1b35e30e2c296",
+      "m522action_77a4a231bfc908bb57a3cbe7",
+      "m522action_8c95e7c3c39b10789b1b14ac",
+      "m522action_b13af4fad724baca04bab7d0",
+      "m522action_bd1f3402a7ba44428392e064",
+      "m522action_d323a43c02886c197c06ba33",
+      "m522action_da764fe7a8690b472670b92c",
+      "m522action_df8e5773daa0d470ca34ac34",
+      "m522action_e2b74e29e428ab1c052fe550",
+      "m522action_e7bfcd8e437c4bbbff1a17cb",
+      "m522action_e8639583ac3a0a9e076ce24f",
+      "m522action_f90c377b94a675680cf349ee",
+      "m522action_fdb19893f44d2b3bd8aa3a5f"
+    ],
+    "predicate_id": "banking_unauthorized_activity",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_34e377de2c80da87196a7429",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:640cecf29635262a418984ba"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_22aea29eeb25c6fb6b718655",
+      "m522action_40df134ec81a26b3cb827d05",
+      "m522action_4a16e14ef9d2bc5215c54d08",
+      "m522action_619679cf9cc1b35e30e2c296",
+      "m522action_77a4a231bfc908bb57a3cbe7",
+      "m522action_8c95e7c3c39b10789b1b14ac",
+      "m522action_b13af4fad724baca04bab7d0",
+      "m522action_bd1f3402a7ba44428392e064",
+      "m522action_d323a43c02886c197c06ba33",
+      "m522action_da764fe7a8690b472670b92c",
+      "m522action_df8e5773daa0d470ca34ac34",
+      "m522action_e2b74e29e428ab1c052fe550",
+      "m522action_e7bfcd8e437c4bbbff1a17cb",
+      "m522action_e8639583ac3a0a9e076ce24f",
+      "m522action_f90c377b94a675680cf349ee",
+      "m522action_fdb19893f44d2b3bd8aa3a5f"
+    ],
+    "predicate_id": "banking_refund_or_reversal",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_567526ef5666161f9bee089c",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:640cecf29635262a418984ba"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_5be70f2495208583e9627044",
+      "m522action_6424df3e1bce082cbe451b33",
+      "m522action_68818a42b409d4d18ddbe330",
+      "m522action_75a5256b778ecc66b30ad71a",
+      "m522action_8697626a56d3c1d6d1d63b4f",
+      "m522action_afcb81665653ce9ecc32fe0e",
+      "m522action_cc8363a15d87b2980535749e",
+      "m522action_e1d4c1ed5890588c353a1618",
+      "m522action_e863148be09cb8225015f962",
+      "m522action_f07c6cb77e7be18642ae1587",
+      "m522action_fca8ad7479b8ad3c434d69ee",
+      "m522action_fddf39c520de6bfef3e8118a"
+    ],
+    "predicate_id": "banking_card_related",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_4680db1376f00e3719a99fef",
+    "selection_reasons": [
+      "control:near_threshold_agreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:72bb35769776317318490f83"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_5be70f2495208583e9627044",
+      "m522action_6424df3e1bce082cbe451b33",
+      "m522action_68818a42b409d4d18ddbe330",
+      "m522action_75a5256b778ecc66b30ad71a",
+      "m522action_8697626a56d3c1d6d1d63b4f",
+      "m522action_afcb81665653ce9ecc32fe0e",
+      "m522action_cc8363a15d87b2980535749e",
+      "m522action_e1d4c1ed5890588c353a1618",
+      "m522action_e863148be09cb8225015f962",
+      "m522action_f07c6cb77e7be18642ae1587",
+      "m522action_fca8ad7479b8ad3c434d69ee",
+      "m522action_fddf39c520de6bfef3e8118a"
+    ],
+    "predicate_id": "banking_unauthorized_activity",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_0b13d3d6ce65e05ac6583364",
+    "selection_reasons": [
+      "control:near_threshold_agreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:72bb35769776317318490f83"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_5be70f2495208583e9627044",
+      "m522action_6424df3e1bce082cbe451b33",
+      "m522action_68818a42b409d4d18ddbe330",
+      "m522action_75a5256b778ecc66b30ad71a",
+      "m522action_8697626a56d3c1d6d1d63b4f",
+      "m522action_afcb81665653ce9ecc32fe0e",
+      "m522action_cc8363a15d87b2980535749e",
+      "m522action_e1d4c1ed5890588c353a1618",
+      "m522action_e863148be09cb8225015f962",
+      "m522action_f07c6cb77e7be18642ae1587",
+      "m522action_fca8ad7479b8ad3c434d69ee",
+      "m522action_fddf39c520de6bfef3e8118a"
+    ],
+    "predicate_id": "banking_refund_or_reversal",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_7ab8c9b711cd4b47dfab2f67",
+    "selection_reasons": [
+      "control:near_threshold_agreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:72bb35769776317318490f83"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_0428f33002d48bf6f72f45f0",
+      "m522action_15f9381bc25c349d05925363",
+      "m522action_1ac09902dd145d148dc3adb4",
+      "m522action_377020518eb34f66b45b106d",
+      "m522action_41c74ac4e9c6d327e1c87ad1",
+      "m522action_60f431f20f87e7a7c8141ac8",
+      "m522action_67faa1c1c6914f96cfc503e4",
+      "m522action_778f5829dc97c8ad72ead820",
+      "m522action_8c4e5db3f3787a8571460ecb",
+      "m522action_99d6e46d68c94ed99137ee75",
+      "m522action_a3cf54589d97456874383e80",
+      "m522action_b1839c061875f529afe71178",
+      "m522action_b38bfd4d5d1a0832db354790",
+      "m522action_de723245f5afc58d693fa30c",
+      "m522action_ef2aa8e62e6727b282783c23",
+      "m522action_f90f17423e0095d52f5a7fe2"
+    ],
+    "predicate_id": "banking_card_related",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_12f2859a28864e84e041e5d2",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:7eee21f4acd4bf565f5e338d"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_0428f33002d48bf6f72f45f0",
+      "m522action_15f9381bc25c349d05925363",
+      "m522action_1ac09902dd145d148dc3adb4",
+      "m522action_377020518eb34f66b45b106d",
+      "m522action_41c74ac4e9c6d327e1c87ad1",
+      "m522action_60f431f20f87e7a7c8141ac8",
+      "m522action_67faa1c1c6914f96cfc503e4",
+      "m522action_778f5829dc97c8ad72ead820",
+      "m522action_8c4e5db3f3787a8571460ecb",
+      "m522action_99d6e46d68c94ed99137ee75",
+      "m522action_a3cf54589d97456874383e80",
+      "m522action_b1839c061875f529afe71178",
+      "m522action_b38bfd4d5d1a0832db354790",
+      "m522action_de723245f5afc58d693fa30c",
+      "m522action_ef2aa8e62e6727b282783c23",
+      "m522action_f90f17423e0095d52f5a7fe2"
+    ],
+    "predicate_id": "banking_unauthorized_activity",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_6f70b0720e523620811d9ffb",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:7eee21f4acd4bf565f5e338d"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_0428f33002d48bf6f72f45f0",
+      "m522action_15f9381bc25c349d05925363",
+      "m522action_1ac09902dd145d148dc3adb4",
+      "m522action_377020518eb34f66b45b106d",
+      "m522action_41c74ac4e9c6d327e1c87ad1",
+      "m522action_60f431f20f87e7a7c8141ac8",
+      "m522action_67faa1c1c6914f96cfc503e4",
+      "m522action_778f5829dc97c8ad72ead820",
+      "m522action_8c4e5db3f3787a8571460ecb",
+      "m522action_99d6e46d68c94ed99137ee75",
+      "m522action_a3cf54589d97456874383e80",
+      "m522action_b1839c061875f529afe71178",
+      "m522action_b38bfd4d5d1a0832db354790",
+      "m522action_de723245f5afc58d693fa30c",
+      "m522action_ef2aa8e62e6727b282783c23",
+      "m522action_f90f17423e0095d52f5a7fe2"
+    ],
+    "predicate_id": "banking_refund_or_reversal",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_474e3ec3953e426273cde3b0",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:7eee21f4acd4bf565f5e338d"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_05721ab6bf9c96d7a60c72d4",
+      "m522action_0847246a721e4b41690ac92e",
+      "m522action_188eacd6a86a6cc5506bb32e",
+      "m522action_313925ad72c9591460c2997e",
+      "m522action_3c3ecb5378a8c0a870f4633e",
+      "m522action_4d2f8dd80c8346f644c10d2d",
+      "m522action_6abbbfa289027f1b5b97c20a",
+      "m522action_816d16a03b950ca5713b3368",
+      "m522action_8e2f6e8f38598ab3de5e0817",
+      "m522action_8e3d5e04d535c30c0290a18f",
+      "m522action_9893f9bbe2306d7a17d84a10",
+      "m522action_b107bf672048c765a4de9675",
+      "m522action_bdb456badf1ce378c7dcf98b",
+      "m522action_dc479b9af026fdb1cc16ed02",
+      "m522action_e19fc70673a1da3e4bc1f60c",
+      "m522action_e28bc23bff3deb27f15f271e"
+    ],
+    "predicate_id": "banking_card_related",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_a416c4db948e25b887993b1a",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_query_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:844d512f74d95220db6b6a43"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_05721ab6bf9c96d7a60c72d4",
+      "m522action_0847246a721e4b41690ac92e",
+      "m522action_188eacd6a86a6cc5506bb32e",
+      "m522action_313925ad72c9591460c2997e",
+      "m522action_3c3ecb5378a8c0a870f4633e",
+      "m522action_4d2f8dd80c8346f644c10d2d",
+      "m522action_6abbbfa289027f1b5b97c20a",
+      "m522action_816d16a03b950ca5713b3368",
+      "m522action_8e2f6e8f38598ab3de5e0817",
+      "m522action_8e3d5e04d535c30c0290a18f",
+      "m522action_9893f9bbe2306d7a17d84a10",
+      "m522action_b107bf672048c765a4de9675",
+      "m522action_bdb456badf1ce378c7dcf98b",
+      "m522action_dc479b9af026fdb1cc16ed02",
+      "m522action_e19fc70673a1da3e4bc1f60c",
+      "m522action_e28bc23bff3deb27f15f271e"
+    ],
+    "predicate_id": "banking_unauthorized_activity",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_8195dde4722a2000c149b3fb",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_query_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:844d512f74d95220db6b6a43"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_05721ab6bf9c96d7a60c72d4",
+      "m522action_0847246a721e4b41690ac92e",
+      "m522action_188eacd6a86a6cc5506bb32e",
+      "m522action_313925ad72c9591460c2997e",
+      "m522action_3c3ecb5378a8c0a870f4633e",
+      "m522action_4d2f8dd80c8346f644c10d2d",
+      "m522action_6abbbfa289027f1b5b97c20a",
+      "m522action_816d16a03b950ca5713b3368",
+      "m522action_8e2f6e8f38598ab3de5e0817",
+      "m522action_8e3d5e04d535c30c0290a18f",
+      "m522action_9893f9bbe2306d7a17d84a10",
+      "m522action_b107bf672048c765a4de9675",
+      "m522action_bdb456badf1ce378c7dcf98b",
+      "m522action_dc479b9af026fdb1cc16ed02",
+      "m522action_e19fc70673a1da3e4bc1f60c",
+      "m522action_e28bc23bff3deb27f15f271e"
+    ],
+    "predicate_id": "banking_refund_or_reversal",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_60af96dc5973869422a808a8",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_query_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:844d512f74d95220db6b6a43"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_003f29fbdc86c173bef62e27",
+      "m522action_2febbefc40eb4bcce33fbd48",
+      "m522action_34b60611c654603373404f40",
+      "m522action_3cd07715de237864ebee2d84",
+      "m522action_41ac0875acde413d1c2ee594",
+      "m522action_43a88924535d441514929afa",
+      "m522action_6f76728a8d751c81b69a1446",
+      "m522action_7b880dc54b80ceaaa845dbe1",
+      "m522action_7e8a86b86a3dee1df4814d42",
+      "m522action_9cbabd01610a39488536b670",
+      "m522action_a56b194b79b3a055c3c4a4c6",
+      "m522action_aa233acd40854aa5f67f05e3",
+      "m522action_ce028dc8b9769bfcc6ff7bdc",
+      "m522action_e07291a097607254321968c8",
+      "m522action_f2870757609c7f8d8be7b099",
+      "m522action_fa71077646982464614bb76a"
+    ],
+    "predicate_id": "banking_card_related",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_39a4c568d9afdae747bf7a72",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement"
+    ],
+    "source_record_id": "banking77_queries:b9fd85c3074e70e2db58e0ac"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_003f29fbdc86c173bef62e27",
+      "m522action_2febbefc40eb4bcce33fbd48",
+      "m522action_34b60611c654603373404f40",
+      "m522action_3cd07715de237864ebee2d84",
+      "m522action_41ac0875acde413d1c2ee594",
+      "m522action_43a88924535d441514929afa",
+      "m522action_6f76728a8d751c81b69a1446",
+      "m522action_7b880dc54b80ceaaa845dbe1",
+      "m522action_7e8a86b86a3dee1df4814d42",
+      "m522action_9cbabd01610a39488536b670",
+      "m522action_a56b194b79b3a055c3c4a4c6",
+      "m522action_aa233acd40854aa5f67f05e3",
+      "m522action_ce028dc8b9769bfcc6ff7bdc",
+      "m522action_e07291a097607254321968c8",
+      "m522action_f2870757609c7f8d8be7b099",
+      "m522action_fa71077646982464614bb76a"
+    ],
+    "predicate_id": "banking_unauthorized_activity",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_bb4d6ffa52389877c1453259",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement"
+    ],
+    "source_record_id": "banking77_queries:b9fd85c3074e70e2db58e0ac"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_003f29fbdc86c173bef62e27",
+      "m522action_2febbefc40eb4bcce33fbd48",
+      "m522action_34b60611c654603373404f40",
+      "m522action_3cd07715de237864ebee2d84",
+      "m522action_41ac0875acde413d1c2ee594",
+      "m522action_43a88924535d441514929afa",
+      "m522action_6f76728a8d751c81b69a1446",
+      "m522action_7b880dc54b80ceaaa845dbe1",
+      "m522action_7e8a86b86a3dee1df4814d42",
+      "m522action_9cbabd01610a39488536b670",
+      "m522action_a56b194b79b3a055c3c4a4c6",
+      "m522action_aa233acd40854aa5f67f05e3",
+      "m522action_ce028dc8b9769bfcc6ff7bdc",
+      "m522action_e07291a097607254321968c8",
+      "m522action_f2870757609c7f8d8be7b099",
+      "m522action_fa71077646982464614bb76a"
+    ],
+    "predicate_id": "banking_refund_or_reversal",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_1ae971a4c8efb60b5706bc2d",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement"
+    ],
+    "source_record_id": "banking77_queries:b9fd85c3074e70e2db58e0ac"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_40108965a162a2595e2c60cd",
+      "m522action_42cea03f06da33affdbd375b",
+      "m522action_44026dea6e316d8a10ce800c",
+      "m522action_46dccb2b243bd71c556d5ce7",
+      "m522action_58397dc5ac9dab31b0a69c12",
+      "m522action_7a26e9f10a37c838a274e677",
+      "m522action_7ad65485504e2d2dab3f3641",
+      "m522action_81d3f0b979719c2505030847",
+      "m522action_8ce59b77c8b8f7f5af2e6377",
+      "m522action_97ece0b78848cb55943faf10",
+      "m522action_9f2acc81c89ce276208451d5",
+      "m522action_c232ef89b189a5bbf065b3a1",
+      "m522action_c974912f9d67a36137c34058",
+      "m522action_df28500bd837840c90f09359",
+      "m522action_f23a1513718f9a3ca97603f1",
+      "m522action_ff645c7f1670f34554898521"
+    ],
+    "predicate_id": "banking_card_related",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_aef4e86fa77f6af3ba217800",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:dc101edc21a0559404908f10"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_40108965a162a2595e2c60cd",
+      "m522action_42cea03f06da33affdbd375b",
+      "m522action_44026dea6e316d8a10ce800c",
+      "m522action_46dccb2b243bd71c556d5ce7",
+      "m522action_58397dc5ac9dab31b0a69c12",
+      "m522action_7a26e9f10a37c838a274e677",
+      "m522action_7ad65485504e2d2dab3f3641",
+      "m522action_81d3f0b979719c2505030847",
+      "m522action_8ce59b77c8b8f7f5af2e6377",
+      "m522action_97ece0b78848cb55943faf10",
+      "m522action_9f2acc81c89ce276208451d5",
+      "m522action_c232ef89b189a5bbf065b3a1",
+      "m522action_c974912f9d67a36137c34058",
+      "m522action_df28500bd837840c90f09359",
+      "m522action_f23a1513718f9a3ca97603f1",
+      "m522action_ff645c7f1670f34554898521"
+    ],
+    "predicate_id": "banking_unauthorized_activity",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_b7e1175ada1beb1489016327",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:dc101edc21a0559404908f10"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_40108965a162a2595e2c60cd",
+      "m522action_42cea03f06da33affdbd375b",
+      "m522action_44026dea6e316d8a10ce800c",
+      "m522action_46dccb2b243bd71c556d5ce7",
+      "m522action_58397dc5ac9dab31b0a69c12",
+      "m522action_7a26e9f10a37c838a274e677",
+      "m522action_7ad65485504e2d2dab3f3641",
+      "m522action_81d3f0b979719c2505030847",
+      "m522action_8ce59b77c8b8f7f5af2e6377",
+      "m522action_97ece0b78848cb55943faf10",
+      "m522action_9f2acc81c89ce276208451d5",
+      "m522action_c232ef89b189a5bbf065b3a1",
+      "m522action_c974912f9d67a36137c34058",
+      "m522action_df28500bd837840c90f09359",
+      "m522action_f23a1513718f9a3ca97603f1",
+      "m522action_ff645c7f1670f34554898521"
+    ],
+    "predicate_id": "banking_refund_or_reversal",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_5f626de78f2dad17dfb0a64f",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "banking77_queries:dc101edc21a0559404908f10"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_0320f2c2a4d1e88dce3c98bb",
+      "m522action_043b04eb3228ed878e9014ce",
+      "m522action_048aebf47a2e660a5df11e57",
+      "m522action_5fa6514acd5672beacade1bc",
+      "m522action_8490d338427987ec1364b5cd",
+      "m522action_8572d97d59654ed896afa87c",
+      "m522action_9f2bfd8efb5353b6ce87b09f",
+      "m522action_9f37b4e9018c4f878f9617fa",
+      "m522action_b80456a1427c7223ab831d9e",
+      "m522action_bd8960325b8145c89189b33e",
+      "m522action_ce1eea428d8b0588991514f5",
+      "m522action_e4a28ffe887bc221882e477e"
+    ],
+    "predicate_id": "sms_prize_or_reward",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_ccaf2cea73466d40e489d56e",
+    "selection_reasons": [
+      "control:near_threshold_agreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_query_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "sms_spam:6dc7d339776afc542b390e3d"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_0320f2c2a4d1e88dce3c98bb",
+      "m522action_043b04eb3228ed878e9014ce",
+      "m522action_048aebf47a2e660a5df11e57",
+      "m522action_5fa6514acd5672beacade1bc",
+      "m522action_8490d338427987ec1364b5cd",
+      "m522action_8572d97d59654ed896afa87c",
+      "m522action_9f2bfd8efb5353b6ce87b09f",
+      "m522action_9f37b4e9018c4f878f9617fa",
+      "m522action_b80456a1427c7223ab831d9e",
+      "m522action_bd8960325b8145c89189b33e",
+      "m522action_ce1eea428d8b0588991514f5",
+      "m522action_e4a28ffe887bc221882e477e"
+    ],
+    "predicate_id": "sms_urgency_pressure",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_6714ec08c0d50c14237e2163",
+    "selection_reasons": [
+      "control:near_threshold_agreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_query_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "sms_spam:6dc7d339776afc542b390e3d"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_0320f2c2a4d1e88dce3c98bb",
+      "m522action_043b04eb3228ed878e9014ce",
+      "m522action_048aebf47a2e660a5df11e57",
+      "m522action_5fa6514acd5672beacade1bc",
+      "m522action_8490d338427987ec1364b5cd",
+      "m522action_8572d97d59654ed896afa87c",
+      "m522action_9f2bfd8efb5353b6ce87b09f",
+      "m522action_9f37b4e9018c4f878f9617fa",
+      "m522action_b80456a1427c7223ab831d9e",
+      "m522action_bd8960325b8145c89189b33e",
+      "m522action_ce1eea428d8b0588991514f5",
+      "m522action_e4a28ffe887bc221882e477e"
+    ],
+    "predicate_id": "sms_contact_action",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_c568169dd1c3e2a3483c574d",
+    "selection_reasons": [
+      "control:near_threshold_agreement",
+      "m5.3.2_predicate_disagreement",
+      "m5.3.2_query_disagreement",
+      "m5.3.2_within_operator_instability"
+    ],
+    "source_record_id": "sms_spam:6dc7d339776afc542b390e3d"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_1dd2a48a53d848581f858d3c",
+      "m522action_4df2d9bf8eb62416cca58343",
+      "m522action_4f18e17165b7208508ae2cc9",
+      "m522action_50a7c575d52506fb0169b711",
+      "m522action_6928b3d583e845e0e4c5e04b",
+      "m522action_6ddc45da257e542017f9e7ed",
+      "m522action_721671cc8e8e1561e99f03c9",
+      "m522action_8eea65dd53c69dae4507849f",
+      "m522action_93185abf252bdd8c4b0daaaa",
+      "m522action_9b9b5edb2a6b50334260d7bb",
+      "m522action_9de24f691f10371f1936a0a2",
+      "m522action_a633ccf6cfab821bd010a152",
+      "m522action_a83d47fcc773dd007ff6c6bc",
+      "m522action_b4c390150af3cce6229473a0",
+      "m522action_ba001df0adf81b776c0becf2",
+      "m522action_f2d29ecc049223546a683e1a"
+    ],
+    "predicate_id": "sms_prize_or_reward",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_de862dacadd02d3f1e38d637",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement"
+    ],
+    "source_record_id": "sms_spam:edd2e7d3f20c1da5bcf22c05"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_1dd2a48a53d848581f858d3c",
+      "m522action_4df2d9bf8eb62416cca58343",
+      "m522action_4f18e17165b7208508ae2cc9",
+      "m522action_50a7c575d52506fb0169b711",
+      "m522action_6928b3d583e845e0e4c5e04b",
+      "m522action_6ddc45da257e542017f9e7ed",
+      "m522action_721671cc8e8e1561e99f03c9",
+      "m522action_8eea65dd53c69dae4507849f",
+      "m522action_93185abf252bdd8c4b0daaaa",
+      "m522action_9b9b5edb2a6b50334260d7bb",
+      "m522action_9de24f691f10371f1936a0a2",
+      "m522action_a633ccf6cfab821bd010a152",
+      "m522action_a83d47fcc773dd007ff6c6bc",
+      "m522action_b4c390150af3cce6229473a0",
+      "m522action_ba001df0adf81b776c0becf2",
+      "m522action_f2d29ecc049223546a683e1a"
+    ],
+    "predicate_id": "sms_urgency_pressure",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_b20aab148e087f6aff5b467e",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement"
+    ],
+    "source_record_id": "sms_spam:edd2e7d3f20c1da5bcf22c05"
+  },
+  {
+    "contains_model_outputs": false,
+    "historical_action_ids": [
+      "m522action_1dd2a48a53d848581f858d3c",
+      "m522action_4df2d9bf8eb62416cca58343",
+      "m522action_4f18e17165b7208508ae2cc9",
+      "m522action_50a7c575d52506fb0169b711",
+      "m522action_6928b3d583e845e0e4c5e04b",
+      "m522action_6ddc45da257e542017f9e7ed",
+      "m522action_721671cc8e8e1561e99f03c9",
+      "m522action_8eea65dd53c69dae4507849f",
+      "m522action_93185abf252bdd8c4b0daaaa",
+      "m522action_9b9b5edb2a6b50334260d7bb",
+      "m522action_9de24f691f10371f1936a0a2",
+      "m522action_a633ccf6cfab821bd010a152",
+      "m522action_a83d47fcc773dd007ff6c6bc",
+      "m522action_b4c390150af3cce6229473a0",
+      "m522action_ba001df0adf81b776c0becf2",
+      "m522action_f2d29ecc049223546a683e1a"
+    ],
+    "predicate_id": "sms_contact_action",
+    "restricted_from_blinded_reviewer": true,
+    "review_item_id": "m534review_28de6ea9a153e32591346028",
+    "selection_reasons": [
+      "m5.3.1_original_disagreement"
+    ],
+    "source_record_id": "sms_spam:edd2e7d3f20c1da5bcf22c05"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "authoritative_entry_point": "evaluate_trusted_research",
+  "raw_complete_valid_strings_authoritative": false,
+  "raw_gold_mappings_authoritative": false,
+  "requires_frozen_gold_ledger": true,
+  "requires_trusted_execution_manifest": true,
+  "schema_version": "m5.3.4-trusted-evaluation-contract-v3",
+  "synthetic_evidence_research_evidence": false
+}

@@ -1,0 +1,46 @@
+{
+  "authorized_hard_limits": false,
+  "dry_run_validated": true,
+  "exploratory_policy_ids": [
+    "cost_risk_aware"
+  ],
+  "forecast_token_priced_cost_usd": 0.016131611999999965,
+  "historical_review": {
+    "human_approved_labels": 0,
+    "review_items": 40,
+    "review_records": 16,
+    "status": "PENDING_HUMAN_ADJUDICATION"
+  },
+  "human_approved_labels": 0,
+  "implementation_complete": true,
+  "independence_audit": "PASS",
+  "independent_evaluation_complete": false,
+  "live_execution": "DISABLED_REQUIRES_SEPARATE_AUTHORIZATION_AND_GATE",
+  "live_provider_execution_complete": false,
+  "maximum_reserved_cost_usd": 0.027149429999999867,
+  "planned_maximum_attempts": 3300,
+  "planned_physical_requests": 1100,
+  "primary_policy_ids": [
+    "always_batch",
+    "always_separate",
+    "fixed_margin_0_05",
+    "fixed_margin_0_02"
+  ],
+  "prospective_records": 300,
+  "prospective_review": {
+    "human_approved_labels": 0,
+    "review_items": 800,
+    "review_records": 300,
+    "status": "PENDING_HUMAN_ADJUDICATION"
+  },
+  "representative_records": 150,
+  "schema_version": "m5.3.4-evaluation-readiness-v1",
+  "scientific_blockers": [
+    "no approved human gold labels",
+    "no M5.3.4 provider execution evidence",
+    "the 300-record design's power depends on unknown human-grounded error rates",
+    "targeted stress-test results cannot estimate population prevalence"
+  ],
+  "semantic_correctness_evaluation": "BLOCKED_MISSING_APPROVED_LABELS_AND_LIVE_EVIDENCE",
+  "targeted_stress_records": 150
+}

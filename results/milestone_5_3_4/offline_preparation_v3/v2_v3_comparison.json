@@ -1,0 +1,60 @@
+{
+  "action_universe_fingerprint": {
+    "v2": "d6de23da7dd5baa2ea966c20f9e481fd253eccc5e56207faf73d08ab0f9145b4",
+    "v3": "6a6b1b8d1e9c1151623c7318506486d52fb618df3811dae901c737e52bf8efb3"
+  },
+  "actions": {
+    "v2": 1100,
+    "v3": 1100
+  },
+  "attempts": {
+    "v2": 3300,
+    "v3": 3300
+  },
+  "cohorts_v3": {
+    "representative_evaluation": 150,
+    "targeted_stress_test": 150
+  },
+  "configuration_fingerprint": {
+    "v2": "d0b622c5eae33c1d3c2c7db9c3196f8c1a892edab46b485b85f04d3539bc4a0b",
+    "v3": "35393f615dbcfdd4a228ba0bbe50bc40e02a4fa7f5858a9c0c282752cd5854b2"
+  },
+  "evaluation_logic_changes": [
+    "exact reviewer-visible content and trusted source binding",
+    "logical query-decision validation",
+    "trusted research-evidence ingestion boundary",
+    "response-receipt-event-log consistency",
+    "strict numeric and failed-action accounting",
+    "independently reproducible randomized assignment",
+    "non-silent historical registry parsing"
+  ],
+  "forecast_cost_usd": {
+    "v2": 0.016131611999999965,
+    "v3": 0.016131611999999965
+  },
+  "independence_status": {
+    "v2": "BLOCKED_INCOMPLETE_EXPOSURE_REGISTRIES",
+    "v3": "BLOCKED_INCOMPLETE_EXPOSURE_REGISTRIES"
+  },
+  "policy_definitions_changed": false,
+  "records": {
+    "v2": 300,
+    "v3": 300
+  },
+  "removed_record_ids": [],
+  "replacement_record_ids": [],
+  "reservation_usd": {
+    "v2": 0.027149429999999867,
+    "v3": 0.027149429999999867
+  },
+  "review_item_identity": {
+    "unchanged_ids": 0,
+    "v2_count": 840,
+    "v2_ids_rejected_by_v3_contract": 840,
+    "v3_count": 840
+  },
+  "schema_version": "m5.3.4-v2-v3-comparison-v1",
+  "semantic_metrics_changed": "NO_REAL_LABELS_OR_EXECUTIONS_EXIST_TO_COMPARE",
+  "v1_preserved": true,
+  "v2_preserved": true
+}

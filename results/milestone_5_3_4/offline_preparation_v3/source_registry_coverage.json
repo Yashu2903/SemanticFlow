@@ -1,0 +1,772 @@
+{
+  "historical_provider_execution": {
+    "available": true,
+    "coverage_complete": true,
+    "coverage_status": "COMPLETE",
+    "expected": true,
+    "file_reports": [
+      {
+        "ids_extracted": 300,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_3_1/live_validation_session_01/fresh_record_selection_manifest.csv",
+        "readable": true,
+        "records_scanned": 301
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/acquisition_trace.csv",
+        "readable": true,
+        "records_scanned": 2
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/adaptive_behavior_analysis.json",
+        "readable": true,
+        "records_scanned": 16
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/artifact_integrity_manifest.json",
+        "readable": true,
+        "records_scanned": 26
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/attempt_ledger.json",
+        "readable": true,
+        "records_scanned": 17
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/authorization_reference.json",
+        "readable": true,
+        "records_scanned": 8
+      },
+      {
+        "ids_extracted": 1,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/controller_decisions.jsonl",
+        "readable": true,
+        "records_scanned": 1
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/cost_reconciliation.json",
+        "readable": true,
+        "records_scanned": 16
+      },
+      {
+        "ids_extracted": 1,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/events.jsonl",
+        "readable": true,
+        "records_scanned": 9
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/experiment_limitations.json",
+        "readable": true,
+        "records_scanned": 12
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/provider_response_validation.json",
+        "readable": true,
+        "records_scanned": 12
+      },
+      {
+        "ids_extracted": 1,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/request_ledger.json",
+        "readable": true,
+        "records_scanned": 19
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/session_reconciliation.json",
+        "readable": true,
+        "records_scanned": 20
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/session_state.json",
+        "readable": true,
+        "records_scanned": 16
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a/token_usage.csv",
+        "readable": true,
+        "records_scanned": 2
+      },
+      {
+        "ids_extracted": 90,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/acquisition_trace.csv",
+        "readable": true,
+        "records_scanned": 252
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/adaptive_behavior_analysis.json",
+        "readable": true,
+        "records_scanned": 17
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/artifact_integrity_manifest.json",
+        "readable": true,
+        "records_scanned": 94
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/attempt_ledger.json",
+        "readable": true,
+        "records_scanned": 2013
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/authorization_reference.json",
+        "readable": true,
+        "records_scanned": 23
+      },
+      {
+        "ids_extracted": 90,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/controller_decisions.jsonl",
+        "readable": true,
+        "records_scanned": 251
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/cost_forecast_errors.csv",
+        "readable": true,
+        "records_scanned": 11
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/cost_reconciliation.json",
+        "readable": true,
+        "records_scanned": 34
+      },
+      {
+        "ids_extracted": 30,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/discovery_measurements.csv",
+        "readable": true,
+        "records_scanned": 32
+      },
+      {
+        "ids_extracted": 90,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/events.jsonl",
+        "readable": true,
+        "records_scanned": 1511
+      },
+      {
+        "ids_extracted": 90,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/execution_events.jsonl",
+        "readable": true,
+        "records_scanned": 1511
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/experiment_limitations.json",
+        "readable": true,
+        "records_scanned": 13
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/frozen_protocol.json",
+        "readable": true,
+        "records_scanned": 38
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/information_efficiency.csv",
+        "readable": true,
+        "records_scanned": 10
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/per_workload_results.csv",
+        "readable": true,
+        "records_scanned": 4
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/provider_response_validation.json",
+        "readable": true,
+        "records_scanned": 13
+      },
+      {
+        "ids_extracted": 60,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/representative_measurements.csv",
+        "readable": true,
+        "records_scanned": 221
+      },
+      {
+        "ids_extracted": 90,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/request_ledger.json",
+        "readable": true,
+        "records_scanned": 4774
+      },
+      {
+        "ids_extracted": 30,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/screening_followups.csv",
+        "readable": true,
+        "records_scanned": 31
+      },
+      {
+        "ids_extracted": 60,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/semantic_disagreement_analysis.json",
+        "readable": true,
+        "records_scanned": 2020
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/session_reconciliation.json",
+        "readable": true,
+        "records_scanned": 25
+      },
+      {
+        "ids_extracted": 90,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/session_state.json",
+        "readable": true,
+        "records_scanned": 86173
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/live_pilot_a_repaired_session_01/token_usage.csv",
+        "readable": true,
+        "records_scanned": 252
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/pilot_a_preflight/artifact_integrity_manifest.json",
+        "readable": true,
+        "records_scanned": 12
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/pilot_a_preflight/authorization_manifest_proposal.json",
+        "readable": true,
+        "records_scanned": 16
+      },
+      {
+        "ids_extracted": 90,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/pilot_a_preflight/authorized_action_universe.json",
+        "readable": true,
+        "records_scanned": 7308
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/pilot_a_preflight/frozen_protocol.json",
+        "readable": true,
+        "records_scanned": 38
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/pilot_a_preflight/mock_scenario_results.json",
+        "readable": true,
+        "records_scanned": 1664
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/pilot_a_preflight/preflight_validation.json",
+        "readable": true,
+        "records_scanned": 11
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/pilot_a_preflight/token_cost_forecast.json",
+        "readable": true,
+        "records_scanned": 15
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/pilot_a_repaired_session_01_authorization/authorization_manifest_active.json",
+        "readable": true,
+        "records_scanned": 19
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_2_3/pilot_a_repaired_session_01_authorization/authorization_manifest_proposal.json",
+        "readable": true,
+        "records_scanned": 19
+      }
+    ],
+    "missing_expected_files": [],
+    "parse_errors": [],
+    "parser_valid": true,
+    "readable": true,
+    "record_id_count": 390,
+    "registry_name": "historical_provider_execution",
+    "source_file_sha256": {
+      "results/milestone_5_2_3/live_pilot_a/acquisition_trace.csv": "51322b3b51fba6b4215eecde36d9bf83b99880c7b57238b34546ac0d12f4d02c",
+      "results/milestone_5_2_3/live_pilot_a/adaptive_behavior_analysis.json": "3e25ff2f7212d3999ce966b2e0d21fb86f4317368841617be2b6bd629275616e",
+      "results/milestone_5_2_3/live_pilot_a/artifact_integrity_manifest.json": "69b309f3f1be9da5c8505ee95e6cfcc86bd284b4373d0d6654d26686476ac8b0",
+      "results/milestone_5_2_3/live_pilot_a/attempt_ledger.json": "870fa740ebc2327b816bd7512632e63c161806e0b04394b0cedc7142c66a0469",
+      "results/milestone_5_2_3/live_pilot_a/authorization_reference.json": "9a7356c4f53879517cd0a36baf406c6fd5130da4ce9d004f3faa2f24ca6f33f4",
+      "results/milestone_5_2_3/live_pilot_a/controller_decisions.jsonl": "0cb4285d87fb922960c529f0faf8d2b237bb314db419ab0184c7f7a8f8b2c17e",
+      "results/milestone_5_2_3/live_pilot_a/cost_reconciliation.json": "31ddbc56f079b74a75a2fe686c515d5214a9ef8457e3b697d02e4b2e789c948f",
+      "results/milestone_5_2_3/live_pilot_a/events.jsonl": "e84bef8073f66d9193d599f23946652562215897b2cfd70fa9fedd8ee2adf07b",
+      "results/milestone_5_2_3/live_pilot_a/experiment_limitations.json": "94aa329d212f3e7410d31e0081a58b940b696ebf48334d2b09cecb017e582c06",
+      "results/milestone_5_2_3/live_pilot_a/provider_response_validation.json": "7abde7aebc9097a8f3406594aca33095d33e8785053257442a405a2504cb7b60",
+      "results/milestone_5_2_3/live_pilot_a/request_ledger.json": "1c978edab49b98667a763ff37b277261dc809ff1ebe741c09eda75017282bfc0",
+      "results/milestone_5_2_3/live_pilot_a/session_reconciliation.json": "5b5c0a795c41d3e94e4e9fd529c95badf7bb6bcd3d2b8178ce817907c23784a4",
+      "results/milestone_5_2_3/live_pilot_a/session_state.json": "a14bd4353ae0e5122f26cc634c04203eea2e02db517c64703cb88e9eff902291",
+      "results/milestone_5_2_3/live_pilot_a/token_usage.csv": "111c1781d31b647551e7f29b01f852349ec51b3296d0c4be8ac0be6ba1077776",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/acquisition_trace.csv": "08a9200b5bec6ed90f5e698c9f701b9cc2bc47944f8d1adb838578bd71309c79",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/adaptive_behavior_analysis.json": "23aa439ec60e338293d0b021cf3ca04e96b27c9f0007d07f554d9e1e66103af9",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/artifact_integrity_manifest.json": "fc68f70f4992febf6411dda2a5bddd723e2fcd574d686d762a87bca68f784646",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/attempt_ledger.json": "5aeb534a73333543200c16e6fcd793135b649ae85c94fc03431ab3960cabe812",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/authorization_reference.json": "27127aa36f1259c041da88579f5bc40fd212b11d3db2fc3f53dff047477c1ec8",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/controller_decisions.jsonl": "fc2ab143597e3f9b30c1e16c85c6b846956fa0d7d721dde20cfdf12570133e5b",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/cost_forecast_errors.csv": "dee3ae1ca20318278befefca228664fccdfdfeefff1b466e2cac5f8a6d4f487d",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/cost_reconciliation.json": "4810d06ebb60afd88930afcd8375664feac3755d6783cda6ba3898721b1a79f3",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/discovery_measurements.csv": "d476baad0463d93ffc8b7fa3f37be1323b2e945b350f036c3d8028024b54a766",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/events.jsonl": "99b6dad118f2b446c1e0d3ae97a37bc262a565f10c77c5cb22ece13c92d77680",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/execution_events.jsonl": "99b6dad118f2b446c1e0d3ae97a37bc262a565f10c77c5cb22ece13c92d77680",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/experiment_limitations.json": "53d29b778ce68425e08500502be86a5be1d67040fc191c04ebdaa0f7c9c0756f",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/frozen_protocol.json": "164fcd854b2d2dfa81a17cf81c23f9770adf6fcd08f967b6061385f3425ea06a",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/information_efficiency.csv": "ab89644963e58fb01c24550b3f3689fd6bdac32bfbf220412943ee732b3529b7",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/per_workload_results.csv": "a4bcdb88e7af40e93c4f153326810006801df2994b80364aaf893826485f3202",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/provider_response_validation.json": "1297ff05190be16a9f4e25468c8a9c7542b33af6c5c41e1fd9e2269dc1e9d83c",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/representative_measurements.csv": "12bd29a8df3ec8f6bba6fe1a64a4e13da0a076f499342f9a0bd7499843bb6a57",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/request_ledger.json": "e470bf8de42e9ad3666da35e23e4587baeaaab0cc3d1f3c1cc580e82dc3b95c8",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/screening_followups.csv": "722b444b936ebe790725281a171fe1ee4f44022b3580c5773c574add39fff757",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/semantic_disagreement_analysis.json": "ca641779715715697ff9ced4c75815a4099023a4221b52583f463a8c542d8ced",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/session_reconciliation.json": "b84d14a402684f3d9f309e6cc7ee7470093db7b49e7c271ef3f8319ecf5d390a",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/session_state.json": "2760256e02d8e79486162960d12fc9afba4deff3114345a5cc742a8fa9e557bd",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/token_usage.csv": "edadf77756d71b8b9e32050b0e7bfa13a15421c32395093e32374cf4339cac52",
+      "results/milestone_5_2_3/pilot_a_preflight/artifact_integrity_manifest.json": "95975bffa3f7fb04a08cba79fb139e8792272259717f56704242ae2485e03dd6",
+      "results/milestone_5_2_3/pilot_a_preflight/authorization_manifest_proposal.json": "8a2db501d9aade2351c26b228eb7b981563e4b94cd3ef07e028424359ead4ab0",
+      "results/milestone_5_2_3/pilot_a_preflight/authorized_action_universe.json": "8337b7f4d3cc3976090bbeb8431ec504d28fec88ccfef240f4842ca11c6cf90e",
+      "results/milestone_5_2_3/pilot_a_preflight/frozen_protocol.json": "ff8348f2c40692161f170112baf1439ff518db4b5dfb8088a4cca6df4e3dfb11",
+      "results/milestone_5_2_3/pilot_a_preflight/mock_scenario_results.json": "358654bc7b9207177acd7fd8139d071b085e94021177f9c63337eae99d9d37d2",
+      "results/milestone_5_2_3/pilot_a_preflight/preflight_validation.json": "383fc7b575794698af31367674918304a3c4664fa521d793cdc2f22bcb557c52",
+      "results/milestone_5_2_3/pilot_a_preflight/token_cost_forecast.json": "53b0ff3f998e1d17bb9ede4ce56b65d6e68594657d29c9b7ed98abc9485ead33",
+      "results/milestone_5_2_3/pilot_a_repaired_session_01_authorization/authorization_manifest_active.json": "a9bd138d15660a50d943de9ea3a8abc344a9905312f85d409fd28c4e4a051955",
+      "results/milestone_5_2_3/pilot_a_repaired_session_01_authorization/authorization_manifest_proposal.json": "accae1f0318fd9e3df7be4b415a3a1f774608105ebc9ff8cd2f6583630e69a74",
+      "results/milestone_5_3_1/live_validation_session_01/fresh_record_selection_manifest.csv": "65730b8b97fd547ffed3a2771b74746e6258ab3e4d4446535bcf3f75decd568d"
+    },
+    "source_files": [
+      "results/milestone_5_3_1/live_validation_session_01/fresh_record_selection_manifest.csv",
+      "results/milestone_5_2_3/live_pilot_a/acquisition_trace.csv",
+      "results/milestone_5_2_3/live_pilot_a/adaptive_behavior_analysis.json",
+      "results/milestone_5_2_3/live_pilot_a/artifact_integrity_manifest.json",
+      "results/milestone_5_2_3/live_pilot_a/attempt_ledger.json",
+      "results/milestone_5_2_3/live_pilot_a/authorization_reference.json",
+      "results/milestone_5_2_3/live_pilot_a/controller_decisions.jsonl",
+      "results/milestone_5_2_3/live_pilot_a/cost_reconciliation.json",
+      "results/milestone_5_2_3/live_pilot_a/events.jsonl",
+      "results/milestone_5_2_3/live_pilot_a/experiment_limitations.json",
+      "results/milestone_5_2_3/live_pilot_a/provider_response_validation.json",
+      "results/milestone_5_2_3/live_pilot_a/request_ledger.json",
+      "results/milestone_5_2_3/live_pilot_a/session_reconciliation.json",
+      "results/milestone_5_2_3/live_pilot_a/session_state.json",
+      "results/milestone_5_2_3/live_pilot_a/token_usage.csv",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/acquisition_trace.csv",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/adaptive_behavior_analysis.json",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/artifact_integrity_manifest.json",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/attempt_ledger.json",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/authorization_reference.json",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/controller_decisions.jsonl",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/cost_forecast_errors.csv",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/cost_reconciliation.json",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/discovery_measurements.csv",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/events.jsonl",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/execution_events.jsonl",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/experiment_limitations.json",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/frozen_protocol.json",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/information_efficiency.csv",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/per_workload_results.csv",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/provider_response_validation.json",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/representative_measurements.csv",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/request_ledger.json",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/screening_followups.csv",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/semantic_disagreement_analysis.json",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/session_reconciliation.json",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/session_state.json",
+      "results/milestone_5_2_3/live_pilot_a_repaired_session_01/token_usage.csv",
+      "results/milestone_5_2_3/pilot_a_preflight/artifact_integrity_manifest.json",
+      "results/milestone_5_2_3/pilot_a_preflight/authorization_manifest_proposal.json",
+      "results/milestone_5_2_3/pilot_a_preflight/authorized_action_universe.json",
+      "results/milestone_5_2_3/pilot_a_preflight/frozen_protocol.json",
+      "results/milestone_5_2_3/pilot_a_preflight/mock_scenario_results.json",
+      "results/milestone_5_2_3/pilot_a_preflight/preflight_validation.json",
+      "results/milestone_5_2_3/pilot_a_preflight/token_cost_forecast.json",
+      "results/milestone_5_2_3/pilot_a_repaired_session_01_authorization/authorization_manifest_active.json",
+      "results/milestone_5_2_3/pilot_a_repaired_session_01_authorization/authorization_manifest_proposal.json"
+    ],
+    "verified_empty": false
+  },
+  "m531_disagreement_discovery": {
+    "available": true,
+    "coverage_complete": true,
+    "coverage_status": "COMPLETE",
+    "expected": true,
+    "file_reports": [
+      {
+        "ids_extracted": 300,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_3_1/live_validation_session_01/fresh_record_selection_manifest.csv",
+        "readable": true,
+        "records_scanned": 301
+      }
+    ],
+    "missing_expected_files": [],
+    "parse_errors": [],
+    "parser_valid": true,
+    "readable": true,
+    "record_id_count": 300,
+    "registry_name": "m531_disagreement_discovery",
+    "source_file_sha256": {
+      "results/milestone_5_3_1/live_validation_session_01/fresh_record_selection_manifest.csv": "65730b8b97fd547ffed3a2771b74746e6258ab3e4d4446535bcf3f75decd568d"
+    },
+    "source_files": [
+      "results/milestone_5_3_1/live_validation_session_01/fresh_record_selection_manifest.csv"
+    ],
+    "verified_empty": false
+  },
+  "m532_repeatability_diagnostics": {
+    "available": true,
+    "coverage_complete": true,
+    "coverage_status": "COMPLETE",
+    "expected": true,
+    "file_reports": [
+      {
+        "ids_extracted": 32,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_3_2/offline_analysis/repeatability_sample_manifest.csv",
+        "readable": true,
+        "records_scanned": 33
+      }
+    ],
+    "missing_expected_files": [],
+    "parse_errors": [],
+    "parser_valid": true,
+    "readable": true,
+    "record_id_count": 32,
+    "registry_name": "m532_repeatability_diagnostics",
+    "source_file_sha256": {
+      "results/milestone_5_3_2/offline_analysis/repeatability_sample_manifest.csv": "88c870e42303a01026c3b053030b14471f32c0ea1c80bb4d99e9059f585b5c28"
+    },
+    "source_files": [
+      "results/milestone_5_3_2/offline_analysis/repeatability_sample_manifest.csv"
+    ],
+    "verified_empty": false
+  },
+  "m533_development_and_evaluation": {
+    "available": true,
+    "coverage_complete": true,
+    "coverage_status": "COMPLETE",
+    "expected": true,
+    "file_reports": [
+      {
+        "ids_extracted": 32,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_3_3/offline_analysis_v2/record_partition_manifest.csv",
+        "readable": true,
+        "records_scanned": 33
+      }
+    ],
+    "missing_expected_files": [],
+    "parse_errors": [],
+    "parser_valid": true,
+    "readable": true,
+    "record_id_count": 32,
+    "registry_name": "m533_development_and_evaluation",
+    "source_file_sha256": {
+      "results/milestone_5_3_3/offline_analysis_v2/record_partition_manifest.csv": "94ca1e19aca6fe4bbafc71f3eb29eb08587e6d15dc5744ea0ec691484a63bb46"
+    },
+    "source_files": [
+      "results/milestone_5_3_3/offline_analysis_v2/record_partition_manifest.csv"
+    ],
+    "verified_empty": false
+  },
+  "manual_inspection_log": {
+    "available": false,
+    "coverage_complete": false,
+    "coverage_status": "INCOMPLETE_OR_UNAVAILABLE",
+    "expected": true,
+    "file_reports": [],
+    "missing_expected_files": [
+      "results/milestone_5_3_4/manual_inspection_log.jsonl"
+    ],
+    "parse_errors": [],
+    "parser_valid": false,
+    "readable": false,
+    "record_id_count": 0,
+    "registry_name": "manual_inspection_log",
+    "source_file_sha256": {},
+    "source_files": [],
+    "verified_empty": false
+  },
+  "offline_optimizer_development": {
+    "available": true,
+    "coverage_complete": true,
+    "coverage_status": "COMPLETE",
+    "expected": true,
+    "file_reports": [
+      {
+        "ids_extracted": 1590,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_3/offline_evidence_acquisition_v1/evidence_coverage_records.csv",
+        "readable": true,
+        "records_scanned": 1591
+      },
+      {
+        "ids_extracted": 32,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_3_3/offline_analysis_v2/record_partition_manifest.csv",
+        "readable": true,
+        "records_scanned": 33
+      }
+    ],
+    "missing_expected_files": [],
+    "parse_errors": [],
+    "parser_valid": true,
+    "readable": true,
+    "record_id_count": 1622,
+    "registry_name": "offline_optimizer_development",
+    "source_file_sha256": {
+      "results/milestone_5_3/offline_evidence_acquisition_v1/evidence_coverage_records.csv": "74ec9d63d3224719e5040305a4ddba84a23854e8b9560f63254a6310a3328d5c",
+      "results/milestone_5_3_3/offline_analysis_v2/record_partition_manifest.csv": "94ca1e19aca6fe4bbafc71f3eb29eb08587e6d15dc5744ea0ec691484a63bb46"
+    },
+    "source_files": [
+      "results/milestone_5_3/offline_evidence_acquisition_v1/evidence_coverage_records.csv",
+      "results/milestone_5_3_3/offline_analysis_v2/record_partition_manifest.csv"
+    ],
+    "verified_empty": false
+  },
+  "policy_threshold_selection": {
+    "available": true,
+    "coverage_complete": true,
+    "coverage_status": "COMPLETE",
+    "expected": true,
+    "file_reports": [
+      {
+        "ids_extracted": 1590,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_3/offline_evidence_acquisition_v1/evidence_coverage_records.csv",
+        "readable": true,
+        "records_scanned": 1591
+      },
+      {
+        "ids_extracted": 32,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_3_3/offline_analysis_v2/record_partition_manifest.csv",
+        "readable": true,
+        "records_scanned": 33
+      }
+    ],
+    "missing_expected_files": [],
+    "parse_errors": [],
+    "parser_valid": true,
+    "readable": true,
+    "record_id_count": 1622,
+    "registry_name": "policy_threshold_selection",
+    "source_file_sha256": {
+      "results/milestone_5_3/offline_evidence_acquisition_v1/evidence_coverage_records.csv": "74ec9d63d3224719e5040305a4ddba84a23854e8b9560f63254a6310a3328d5c",
+      "results/milestone_5_3_3/offline_analysis_v2/record_partition_manifest.csv": "94ca1e19aca6fe4bbafc71f3eb29eb08587e6d15dc5744ea0ec691484a63bb46"
+    },
+    "source_files": [
+      "results/milestone_5_3/offline_evidence_acquisition_v1/evidence_coverage_records.csv",
+      "results/milestone_5_3_3/offline_analysis_v2/record_partition_manifest.csv"
+    ],
+    "verified_empty": false
+  },
+  "prior_m532_targeted_design_exposure": {
+    "available": true,
+    "coverage_complete": false,
+    "coverage_status": "INCOMPLETE_OR_UNAVAILABLE",
+    "expected": true,
+    "file_reports": [
+      {
+        "ids_extracted": 300,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "results/milestone_5_3_2/offline_analysis/independent_candidate_selection_manifest.csv",
+        "readable": true,
+        "records_scanned": 301
+      }
+    ],
+    "missing_expected_files": [],
+    "parse_errors": [],
+    "parser_valid": true,
+    "readable": true,
+    "record_id_count": 300,
+    "registry_name": "prior_m532_targeted_design_exposure",
+    "source_file_sha256": {
+      "results/milestone_5_3_2/offline_analysis/independent_candidate_selection_manifest.csv": "573365fdd94ee3308018c6d51d78b99f609dfd7537c3a167eea6241303b090c9"
+    },
+    "source_files": [
+      "results/milestone_5_3_2/offline_analysis/independent_candidate_selection_manifest.csv"
+    ],
+    "verified_empty": false
+  },
+  "prompt_development_examples": {
+    "available": true,
+    "coverage_complete": false,
+    "coverage_status": "INCOMPLETE_OR_UNAVAILABLE",
+    "expected": true,
+    "file_reports": [
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "docs/milestone_5_experimental_protocol.md",
+        "readable": true,
+        "records_scanned": 109
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "docs/milestone_5_1_selection_stage_protocol.md",
+        "readable": true,
+        "records_scanned": 150
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "docs/milestone_5_3_experimental_design.md",
+        "readable": true,
+        "records_scanned": 23
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "src/semanticflow/optimizer/m51_selection_preflight.py",
+        "readable": true,
+        "records_scanned": 1072
+      },
+      {
+        "ids_extracted": 0,
+        "parse_error": null,
+        "parser": "utf8-regex-record-id-v1",
+        "path": "src/semanticflow/optimizer/m53_analysis.py",
+        "readable": true,
+        "records_scanned": 855
+      }
+    ],
+    "missing_expected_files": [],
+    "parse_errors": [],
+    "parser_valid": true,
+    "readable": true,
+    "record_id_count": 0,
+    "registry_name": "prompt_development_examples",
+    "source_file_sha256": {
+      "docs/milestone_5_1_selection_stage_protocol.md": "a061b271eea30427af293f0dc6f021c6fd227201f1d9ed32e36ff26332d8a47f",
+      "docs/milestone_5_3_experimental_design.md": "9c828d6a9dcf998696c86893ca928692f02352a64250c954805bf8ff464dce33",
+      "docs/milestone_5_experimental_protocol.md": "72ffa69af01269fe328f33744182c1e828c4d274b2e53a7fdbe27f96d1d49991",
+      "src/semanticflow/optimizer/m51_selection_preflight.py": "0fa24feccb9fca09a3029f11c2c840ecb42666a676e42bb2b29ed89db72013ff",
+      "src/semanticflow/optimizer/m53_analysis.py": "351aa0132b0ec792960e291dde334afd93ae2cb087cd4a557ec1e023f0d9e173"
+    },
+    "source_files": [
+      "docs/milestone_5_experimental_protocol.md",
+      "docs/milestone_5_1_selection_stage_protocol.md",
+      "docs/milestone_5_3_experimental_design.md",
+      "src/semanticflow/optimizer/m51_selection_preflight.py",
+      "src/semanticflow/optimizer/m53_analysis.py"
+    ],
+    "verified_empty": true
+  }
+}

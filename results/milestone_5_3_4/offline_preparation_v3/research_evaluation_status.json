@@ -1,0 +1,6 @@
+{
+  "authoritative_results_generated": false,
+  "schema_version": "m5.3.4-research-evaluation-status-v3",
+  "status": "BLOCKED_MISSING_APPROVED_LABELS_AND_LIVE_EVIDENCE",
+  "trusted_entry_point_required": true
+}

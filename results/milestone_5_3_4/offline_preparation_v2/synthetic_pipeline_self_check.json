@@ -1,0 +1,141 @@
+{
+  "does_not_represent_actual_human_or_jev_observations": true,
+  "evaluation": {
+    "approved_records": 1,
+    "descriptive_fixed_mixture": {
+      "always_batch": {
+        "complete_gold_label_records": 1,
+        "cost_per_evaluable_query_usd": 4.2000000000000004e-06,
+        "eligible_records": 1,
+        "execution_coverage": 1.0,
+        "execution_covered_records": 1,
+        "execution_failure_status_counts": {},
+        "failed_or_unsupported_rows_retained_in_eligibility_denominator": true,
+        "gold_label_covered_records": 1,
+        "human_confirmed_corrections": 0,
+        "human_confirmed_harmful_changes": 0,
+        "independent_unit": "record",
+        "input_tokens": 100,
+        "interpretation": "DESCRIPTIVE_FIXED_MIXTURE_NOT_POPULATION_ESTIMATE",
+        "output_tokens": 10,
+        "physical_requests": 1,
+        "predicate_accuracy": 1.0,
+        "predicate_confusion": {
+          "false_negative": 0,
+          "false_positive": 0,
+          "true_negative": 0,
+          "true_positive": 2
+        },
+        "predicate_evaluable_judgments": 2,
+        "predicate_expected_decision_slots": 2,
+        "predicate_f1": 1.0,
+        "predicate_f1_undefined_reason": null,
+        "predicate_false_negative_rate": 0.0,
+        "predicate_false_positive_rate": null,
+        "predicate_observation_coverage": 1.0,
+        "predicate_observed_decisions": 2,
+        "predicate_precision": 1.0,
+        "predicate_precision_undefined_reason": null,
+        "predicate_recall": 1.0,
+        "predicate_recall_undefined_reason": null,
+        "predicate_unsupported_or_ambiguous": 0,
+        "query_accuracy": 1.0,
+        "query_accuracy_record_bootstrap_95pct": [
+          1.0,
+          1.0
+        ],
+        "query_correct_observations": 1,
+        "query_evaluable_observations": 1,
+        "query_evaluable_records": 1,
+        "query_false_negatives": 0,
+        "query_false_positives": 0,
+        "query_unresolved_observations": 0,
+        "record_level_error_cvar_90": 0.0,
+        "token_priced_cost_usd": 4.2000000000000004e-06,
+        "verification_trigger_rate": 0.0
+      }
+    },
+    "representative_sampling_caveat": "equal records per workload do not imply production-traffic weighting",
+    "results_by_cohort": {
+      "representative_evaluation": {
+        "m51_beauty_failure_usability": {
+          "always_batch": {
+            "complete_gold_label_records": 1,
+            "cost_per_evaluable_query_usd": 4.2000000000000004e-06,
+            "eligible_records": 1,
+            "execution_coverage": 1.0,
+            "execution_covered_records": 1,
+            "execution_failure_status_counts": {},
+            "failed_or_unsupported_rows_retained_in_eligibility_denominator": true,
+            "gold_label_covered_records": 1,
+            "human_confirmed_corrections": 0,
+            "human_confirmed_harmful_changes": 0,
+            "independent_unit": "record",
+            "input_tokens": 100,
+            "output_tokens": 10,
+            "physical_requests": 1,
+            "predicate_accuracy": 1.0,
+            "predicate_confusion": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 0,
+              "true_positive": 2
+            },
+            "predicate_evaluable_judgments": 2,
+            "predicate_expected_decision_slots": 2,
+            "predicate_f1": 1.0,
+            "predicate_f1_undefined_reason": null,
+            "predicate_false_negative_rate": 0.0,
+            "predicate_false_positive_rate": null,
+            "predicate_observation_coverage": 1.0,
+            "predicate_observed_decisions": 2,
+            "predicate_precision": 1.0,
+            "predicate_precision_undefined_reason": null,
+            "predicate_recall": 1.0,
+            "predicate_recall_undefined_reason": null,
+            "predicate_unsupported_or_ambiguous": 0,
+            "query_accuracy": 1.0,
+            "query_accuracy_record_bootstrap_95pct": [
+              1.0,
+              1.0
+            ],
+            "query_correct_observations": 1,
+            "query_evaluable_observations": 1,
+            "query_evaluable_records": 1,
+            "query_false_negatives": 0,
+            "query_false_positives": 0,
+            "query_unresolved_observations": 0,
+            "record_level_error_cvar_90": 0.0,
+            "token_priced_cost_usd": 4.2000000000000004e-06,
+            "verification_trigger_rate": 0.0
+          }
+        }
+      }
+    },
+    "schema_version": "m5.3.4-human-grounded-evaluation-v2",
+    "status": "COMPLETE",
+    "targeted_and_representative_cohorts_pooled_for_population_estimate": false
+  },
+  "not_research_evidence": true,
+  "provider_evidence_validation": {
+    "action_results": [
+      {
+        "action_id": "m522action_c37cd94365cbd4bb454f984a",
+        "reasons": [],
+        "status": "COMPLETE_VALID"
+      }
+    ],
+    "difficult_or_failed_examples_excluded_from_denominator": false,
+    "global_budget_reasons": [],
+    "observed_records": 1,
+    "planned_actions": 1,
+    "status": "COMPLETE_VALID",
+    "totals": {
+      "cost_usd": 4.2000000000000004e-06,
+      "http_attempts": 1,
+      "physical_requests": 1
+    }
+  },
+  "schema_version": "m5.3.4-synthetic-self-check-v2",
+  "validated_frozen_ledger": true
+}

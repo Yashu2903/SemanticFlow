@@ -1,0 +1,168 @@
+{
+  "does_not_represent_actual_human_or_jev_observations": true,
+  "evaluation": {
+    "approved_records": 1,
+    "descriptive_fixed_mixture": {
+      "always_batch": {
+        "all_expected_label_keys_present_records": 1,
+        "all_expected_labels_approved_records": 1,
+        "all_expected_labels_reviewed_records": 1,
+        "cost_per_evaluable_query_usd": 4.2000000000000004e-06,
+        "cost_total_is_complete": true,
+        "eligible_records": 1,
+        "execution_coverage": 1.0,
+        "execution_covered_records": 1,
+        "execution_failure_status_counts": {},
+        "failed_or_unsupported_rows_retained_in_eligibility_denominator": true,
+        "fully_binary_adjudicated_records": 1,
+        "gold_label_covered_records": 1,
+        "http_attempts": 1,
+        "human_confirmed_corrections": 0,
+        "human_confirmed_harmful_changes": 0,
+        "independent_unit": "record",
+        "input_tokens": 100,
+        "interpretation": "DESCRIPTIVE_FIXED_MIXTURE_NOT_POPULATION_ESTIMATE",
+        "known_token_priced_cost_usd": 4.2000000000000004e-06,
+        "logically_identifiable_query_truth_records": 1,
+        "output_tokens": 10,
+        "physical_requests": 1,
+        "predicate_accuracy": 1.0,
+        "predicate_confusion": {
+          "false_negative": 0,
+          "false_positive": 0,
+          "true_negative": 0,
+          "true_positive": 2
+        },
+        "predicate_evaluable_judgments": 2,
+        "predicate_expected_decision_slots": 2,
+        "predicate_f1": 1.0,
+        "predicate_f1_undefined_reason": null,
+        "predicate_false_negative_rate": 0.0,
+        "predicate_false_positive_rate": null,
+        "predicate_observation_coverage": 1.0,
+        "predicate_observed_decisions": 2,
+        "predicate_precision": 1.0,
+        "predicate_precision_undefined_reason": null,
+        "predicate_recall": 1.0,
+        "predicate_recall_undefined_reason": null,
+        "predicate_unsupported_or_ambiguous": 0,
+        "query_accuracy": 1.0,
+        "query_accuracy_record_bootstrap_95pct": [
+          1.0,
+          1.0
+        ],
+        "query_correct_observations": 1,
+        "query_evaluable_observations": 1,
+        "query_evaluable_records": 1,
+        "query_false_negatives": 0,
+        "query_false_positives": 0,
+        "query_unresolved_observations": 0,
+        "record_level_error_cvar_90": 0.0,
+        "token_priced_cost_usd": 4.2000000000000004e-06,
+        "unknown_cost_rows": 0,
+        "verification_trigger_rate": 0.0
+      }
+    },
+    "representative_sampling_caveat": "equal records per workload do not imply production-traffic weighting",
+    "results_by_cohort": {
+      "representative_evaluation": {
+        "m51_beauty_failure_usability": {
+          "always_batch": {
+            "all_expected_label_keys_present_records": 1,
+            "all_expected_labels_approved_records": 1,
+            "all_expected_labels_reviewed_records": 1,
+            "cost_per_evaluable_query_usd": 4.2000000000000004e-06,
+            "cost_total_is_complete": true,
+            "eligible_records": 1,
+            "execution_coverage": 1.0,
+            "execution_covered_records": 1,
+            "execution_failure_status_counts": {},
+            "failed_or_unsupported_rows_retained_in_eligibility_denominator": true,
+            "fully_binary_adjudicated_records": 1,
+            "gold_label_covered_records": 1,
+            "http_attempts": 1,
+            "human_confirmed_corrections": 0,
+            "human_confirmed_harmful_changes": 0,
+            "independent_unit": "record",
+            "input_tokens": 100,
+            "known_token_priced_cost_usd": 4.2000000000000004e-06,
+            "logically_identifiable_query_truth_records": 1,
+            "output_tokens": 10,
+            "physical_requests": 1,
+            "predicate_accuracy": 1.0,
+            "predicate_confusion": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 0,
+              "true_positive": 2
+            },
+            "predicate_evaluable_judgments": 2,
+            "predicate_expected_decision_slots": 2,
+            "predicate_f1": 1.0,
+            "predicate_f1_undefined_reason": null,
+            "predicate_false_negative_rate": 0.0,
+            "predicate_false_positive_rate": null,
+            "predicate_observation_coverage": 1.0,
+            "predicate_observed_decisions": 2,
+            "predicate_precision": 1.0,
+            "predicate_precision_undefined_reason": null,
+            "predicate_recall": 1.0,
+            "predicate_recall_undefined_reason": null,
+            "predicate_unsupported_or_ambiguous": 0,
+            "query_accuracy": 1.0,
+            "query_accuracy_record_bootstrap_95pct": [
+              1.0,
+              1.0
+            ],
+            "query_correct_observations": 1,
+            "query_evaluable_observations": 1,
+            "query_evaluable_records": 1,
+            "query_false_negatives": 0,
+            "query_false_positives": 0,
+            "query_unresolved_observations": 0,
+            "record_level_error_cvar_90": 0.0,
+            "token_priced_cost_usd": 4.2000000000000004e-06,
+            "unknown_cost_rows": 0,
+            "verification_trigger_rate": 0.0
+          }
+        }
+      }
+    },
+    "schema_version": "m5.3.4-human-grounded-evaluation-v2",
+    "status": "COMPLETE",
+    "targeted_and_representative_cohorts_pooled_for_population_estimate": false
+  },
+  "not_research_evidence": true,
+  "provider_evidence_validation": {
+    "action_results": [
+      {
+        "action_id": "m522action_f23e4a20aa15e28a18ae1ac3",
+        "reasons": [],
+        "status": "COMPLETE_VALID"
+      }
+    ],
+    "difficult_or_failed_examples_excluded_from_denominator": false,
+    "durable_event_log": {
+      "event_log_sha256": "1f76d6c6ddedbddc9786c8fe17724feb1fd700d9b36cc638569bb889c302f2f4",
+      "last_event_hash": "f58e9001c567baa0ae23ff1f67ac376bcf97b800ee9d73e14b1c1ea21e41cc08",
+      "session_id": "synthetic-session"
+    },
+    "global_budget_reasons": [],
+    "observed_records": 1,
+    "planned_actions": 1,
+    "schema_version": "m5.3.4-provider-evidence-validation-v3",
+    "status": "COMPLETE_VALID",
+    "totals": {
+      "http_attempts": 1,
+      "input_tokens": 100,
+      "known_cost_usd": 4.2000000000000004e-06,
+      "output_tokens": 10,
+      "physical_requests": 1,
+      "reserved_cost_usd": 1.7581199999999997e-05,
+      "unknown_cost_actions": 0
+    },
+    "validation_fingerprint": "186ac73f7e62c445db8dc68abd9760472b88ca024e6c880f21646375fd57b37c"
+  },
+  "schema_version": "m5.3.4-synthetic-self-check-v3",
+  "validated_frozen_ledger": true
+}

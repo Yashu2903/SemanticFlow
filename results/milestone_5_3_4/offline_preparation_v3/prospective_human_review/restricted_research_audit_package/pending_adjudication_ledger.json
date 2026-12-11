@@ -1,0 +1,14 @@
+{
+  "absence_of_two_reviewers_reported": false,
+  "adjudications": [],
+  "approved_item_count": 0,
+  "frozen_at_utc": null,
+  "independent_reviewer_count_by_item": {},
+  "labels": [],
+  "ledger_fingerprint": "b55f121c7145a4d3c273883ff8cdd3e89a511f0e3895caffd482f1c9539fa285",
+  "review_items_fingerprint": "77e3673af7e42b6b5d6a0bff6bdcad4df17381e093112ace6fda86707d2d1e36",
+  "rubric_version": "m5.3.4-semantic-rubric-v3",
+  "schema_version": "m5.3.4-human-gold-ledger-v3",
+  "status": "PENDING_HUMAN_ADJUDICATION",
+  "validated_submissions": []
+}

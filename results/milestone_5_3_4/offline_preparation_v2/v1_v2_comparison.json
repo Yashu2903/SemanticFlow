@@ -1,0 +1,50 @@
+{
+  "action_universe_fingerprint": {
+    "v1": "92f1a1ece305fea754f3b5923ea2655d20abe3de2388e7733ed17ecaa72ecdf6",
+    "v2": "d6de23da7dd5baa2ea966c20f9e481fd253eccc5e56207faf73d08ab0f9145b4"
+  },
+  "actions": {
+    "v1": 1100,
+    "v2": 1100
+  },
+  "attempts": {
+    "v1": 3300,
+    "v2": 3300
+  },
+  "cohorts_v2": {
+    "representative_evaluation": 150,
+    "targeted_stress_test": 150
+  },
+  "configuration_fingerprint": {
+    "v1": "c4f7ee626d60ca333792b76f78f41f5e9c1ef546626bc81e5ba7704a352431a7",
+    "v2": "d0b622c5eae33c1d3c2c7db9c3196f8c1a892edab46b485b85f04d3539bc4a0b"
+  },
+  "evaluation_logic_changes": [
+    "complete-predicate three-valued query truth",
+    "frozen adjudication provenance validation",
+    "cohort/workload isolation",
+    "execution and assignment evidence validation"
+  ],
+  "forecast_cost_usd": {
+    "v1": 0.016131611999999965,
+    "v2": 0.016131611999999965
+  },
+  "independence_status": {
+    "v1": "PASS_REPORTED_BY_V1",
+    "v2": "BLOCKED_INCOMPLETE_EXPOSURE_REGISTRIES"
+  },
+  "policy_definitions_changed": false,
+  "records": {
+    "v1": 300,
+    "v2": 300
+  },
+  "removed_record_ids": [],
+  "replacement_record_ids": [],
+  "reservation_usd": {
+    "v1": 0.027149429999999867,
+    "v2": 0.027149429999999867
+  },
+  "schema_version": "m5.3.4-v1-v2-comparison-v1",
+  "semantic_metrics_changed": "NO_REAL_LABELS_OR_EXECUTIONS_EXIST_TO_COMPARE",
+  "v1_preserved": true
+}

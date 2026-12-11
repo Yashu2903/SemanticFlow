@@ -1,0 +1,17 @@
+{
+  "limitations": [
+    "No label in this analysis is human-approved gold. Agreements are two independent reviews; disputed items carry user-selected provisional labels with AI-drafted rationales that have not been reviewed or approved.",
+    "Reviewer 1 supplied no identity, timestamps, or rationales; Reviewer 2 supplied rationales but no identity or timestamps. None of this is inferred.",
+    "The 16 records were selected for disagreement, instability, and a few controls. The 40 predicates are clustered within those records and are not a random sample.",
+    "Repeated executions of a record are dependent observations; the record is the independent unit and intervals resample records.",
+    "M5.3.3 policies are counterfactual replays of recorded M5.3.2 actions over the reviewed records in the M5.3.3 evaluation partition only; they are compared only with each other on identical records and repetitions.",
+    "Cost figures are token-priced historical executions (M5.3.2) or token-priced replays of recorded actions (M5.3.3).",
+    "Intervals describe resampling variability over these records; they are not population confidence intervals and support no superiority or equivalence claim."
+  ],
+  "not_supported": [
+    "approved-gold accuracy",
+    "population-level policy superiority, inferiority, or equivalence",
+    "production cost-quality claims",
+    "any prospective M5.3.4 result"
+  ]
+}

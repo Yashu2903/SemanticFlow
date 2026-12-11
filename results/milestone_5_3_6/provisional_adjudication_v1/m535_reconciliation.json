@@ -1,0 +1,9 @@
+{
+  "comparisons": 281,
+  "discrepancies": [],
+  "m535_artifact_verification": "PASS",
+  "m535_manifest_fingerprint": "1663228e62b4ed4979037c1abe2519617ef49e3c8f29d4edbb82eeab1f07cc0b",
+  "m535_output": "results/milestone_5_3_5/retrospective_diagnostic_v1",
+  "role": "Reviewer 1's sheet is byte-identical to the M5.3.5 input, so the reviewer_1 scenario must reproduce the frozen M5.3.5 results exactly.",
+  "status": "REPRODUCED"
+}

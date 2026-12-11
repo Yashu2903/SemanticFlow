@@ -1,0 +1,229 @@
+{
+  "conclusions": {
+    "any_selective_policy_net_gain_vs_batch": {
+      "by_scenario": {
+        "card_broad_reading_true": true,
+        "card_rubric_ambiguity": true,
+        "combined_provisional": true,
+        "reviewer_1": false,
+        "reviewer_2": true
+      },
+      "robust_across_label_scenarios": false,
+      "robust_under_binary_completion_of_combined_labels": true,
+      "stable_within_group": {
+        "adjudication_and_card_interpretations": true,
+        "independent_reviewers": false
+      },
+      "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+    },
+    "any_selective_policy_net_loss_vs_batch": {
+      "by_scenario": {
+        "card_broad_reading_true": false,
+        "card_rubric_ambiguity": false,
+        "combined_provisional": false,
+        "reviewer_1": true,
+        "reviewer_2": false
+      },
+      "robust_across_label_scenarios": false,
+      "robust_under_binary_completion_of_combined_labels": true,
+      "stable_within_group": {
+        "adjudication_and_card_interpretations": true,
+        "independent_reviewers": false
+      },
+      "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+    },
+    "m532_separate_vs_batch_net": {
+      "by_scenario": {
+        "card_broad_reading_true": "POSITIVE",
+        "card_rubric_ambiguity": "POSITIVE",
+        "combined_provisional": "POSITIVE",
+        "reviewer_1": "ZERO",
+        "reviewer_2": "POSITIVE"
+      },
+      "robust_across_label_scenarios": false,
+      "robust_under_binary_completion_of_combined_labels": true,
+      "stable_within_group": {
+        "adjudication_and_card_interpretations": true,
+        "independent_reviewers": false
+      },
+      "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+    },
+    "m533_always_separate_vs_batch_net": {
+      "by_scenario": {
+        "card_broad_reading_true": "POSITIVE",
+        "card_rubric_ambiguity": "POSITIVE",
+        "combined_provisional": "POSITIVE",
+        "reviewer_1": "ZERO",
+        "reviewer_2": "POSITIVE"
+      },
+      "robust_across_label_scenarios": false,
+      "robust_under_binary_completion_of_combined_labels": true,
+      "stable_within_group": {
+        "adjudication_and_card_interpretations": true,
+        "independent_reviewers": false
+      },
+      "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+    },
+    "m533_cost_risk_aware_vs_batch_net": {
+      "by_scenario": {
+        "card_broad_reading_true": "POSITIVE",
+        "card_rubric_ambiguity": "POSITIVE",
+        "combined_provisional": "POSITIVE",
+        "reviewer_1": "ZERO",
+        "reviewer_2": "POSITIVE"
+      },
+      "robust_across_label_scenarios": false,
+      "robust_under_binary_completion_of_combined_labels": true,
+      "stable_within_group": {
+        "adjudication_and_card_interpretations": true,
+        "independent_reviewers": false
+      },
+      "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+    },
+    "m533_fixed_margin_0_05_vs_batch_net": {
+      "by_scenario": {
+        "card_broad_reading_true": "POSITIVE",
+        "card_rubric_ambiguity": "POSITIVE",
+        "combined_provisional": "POSITIVE",
+        "reviewer_1": "NEGATIVE",
+        "reviewer_2": "POSITIVE"
+      },
+      "robust_across_label_scenarios": false,
+      "robust_under_binary_completion_of_combined_labels": true,
+      "stable_within_group": {
+        "adjudication_and_card_interpretations": true,
+        "independent_reviewers": false
+      },
+      "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+    },
+    "m533_stability_aware_vs_batch_net": {
+      "by_scenario": {
+        "card_broad_reading_true": "POSITIVE",
+        "card_rubric_ambiguity": "POSITIVE",
+        "combined_provisional": "POSITIVE",
+        "reviewer_1": "ZERO",
+        "reviewer_2": "POSITIVE"
+      },
+      "robust_across_label_scenarios": false,
+      "robust_under_binary_completion_of_combined_labels": true,
+      "stable_within_group": {
+        "adjudication_and_card_interpretations": true,
+        "independent_reviewers": false
+      },
+      "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+    },
+    "predicate_separate_vs_batch": {
+      "by_scenario": {
+        "card_broad_reading_true": "POSITIVE",
+        "card_rubric_ambiguity": "POSITIVE",
+        "combined_provisional": "ZERO",
+        "reviewer_1": "ZERO",
+        "reviewer_2": "POSITIVE"
+      },
+      "robust_across_label_scenarios": false,
+      "robust_under_binary_completion_of_combined_labels": false,
+      "stable_within_group": {
+        "adjudication_and_card_interpretations": false,
+        "independent_reviewers": false
+      },
+      "verdict": "NOT_ROBUST_TO_LABEL_INTERPRETATION"
+    }
+  },
+  "disputed_decision_reversals": {
+    "base_conclusions": {
+      "any_selective_policy_net_gain_vs_batch": true,
+      "any_selective_policy_net_loss_vs_batch": false,
+      "m532_separate_vs_batch_net": "POSITIVE",
+      "m533_always_separate_vs_batch_net": "POSITIVE",
+      "m533_cost_risk_aware_vs_batch_net": "POSITIVE",
+      "m533_fixed_margin_0_05_vs_batch_net": "POSITIVE",
+      "m533_stability_aware_vs_batch_net": "POSITIVE",
+      "predicate_separate_vs_batch": "ZERO"
+    },
+    "conclusions": {
+      "any_selective_policy_net_gain_vs_batch": {
+        "example_subset": [
+          "m534review_06674f3bb72e60e0e4719f6e",
+          "m534review_60af96dc5973869422a808a8"
+        ],
+        "minimum_reversals": 2,
+        "subsets_of_that_size_changing_it": 1
+      },
+      "any_selective_policy_net_loss_vs_batch": {
+        "example_subset": [
+          "m534review_06674f3bb72e60e0e4719f6e",
+          "m534review_60af96dc5973869422a808a8"
+        ],
+        "minimum_reversals": 2,
+        "subsets_of_that_size_changing_it": 1
+      },
+      "m532_separate_vs_batch_net": {
+        "example_subset": [
+          "m534review_06674f3bb72e60e0e4719f6e",
+          "m534review_60af96dc5973869422a808a8"
+        ],
+        "minimum_reversals": 2,
+        "subsets_of_that_size_changing_it": 1
+      },
+      "m533_always_separate_vs_batch_net": {
+        "example_subset": [
+          "m534review_06674f3bb72e60e0e4719f6e",
+          "m534review_60af96dc5973869422a808a8"
+        ],
+        "minimum_reversals": 2,
+        "subsets_of_that_size_changing_it": 1
+      },
+      "m533_cost_risk_aware_vs_batch_net": {
+        "example_subset": [
+          "m534review_60af96dc5973869422a808a8"
+        ],
+        "minimum_reversals": 1,
+        "subsets_of_that_size_changing_it": 1
+      },
+      "m533_fixed_margin_0_05_vs_batch_net": {
+        "example_subset": [
+          "m534review_06674f3bb72e60e0e4719f6e",
+          "m534review_60af96dc5973869422a808a8"
+        ],
+        "minimum_reversals": 2,
+        "subsets_of_that_size_changing_it": 1
+      },
+      "m533_stability_aware_vs_batch_net": {
+        "example_subset": [
+          "m534review_06674f3bb72e60e0e4719f6e",
+          "m534review_60af96dc5973869422a808a8"
+        ],
+        "minimum_reversals": 2,
+        "subsets_of_that_size_changing_it": 1
+      },
+      "predicate_separate_vs_batch": {
+        "example_subset": [
+          "m534review_06674f3bb72e60e0e4719f6e"
+        ],
+        "minimum_reversals": 1,
+        "subsets_of_that_size_changing_it": 4
+      }
+    },
+    "method": "exhaustive reversal of every subset of up to 3 disputed selections to the other reviewer's label",
+    "reversible_disputed_items": 14,
+    "subsets_evaluated": 469
+  },
+  "non_robust_conclusions": [
+    "any_selective_policy_net_gain_vs_batch",
+    "any_selective_policy_net_loss_vs_batch",
+    "m532_separate_vs_batch_net",
+    "m533_always_separate_vs_batch_net",
+    "m533_cost_risk_aware_vs_batch_net",
+    "m533_fixed_margin_0_05_vs_batch_net",
+    "m533_stability_aware_vs_batch_net",
+    "predicate_separate_vs_batch"
+  ],
+  "note": "A conclusion is reported as robust only if it is the same under every label scenario and under every binary completion of the combined provisional labels.",
+  "scenarios_compared": [
+    "card_broad_reading_true",
+    "card_rubric_ambiguity",
+    "combined_provisional",
+    "reviewer_1",
+    "reviewer_2"
+  ]
+}

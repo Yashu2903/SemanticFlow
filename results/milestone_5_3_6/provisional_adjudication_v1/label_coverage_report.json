@@ -1,0 +1,344 @@
+{
+  "card_broad_reading_true": {
+    "false_dominant_records_with_non_binary_co_predicates": [
+      "amazon_all_beauty:86394cec0368ddbb05cc6e80",
+      "amazon_all_beauty:c5077e3e056f112e0758ef94",
+      "banking77_queries:844d512f74d95220db6b6a43",
+      "sms_spam:edd2e7d3f20c1da5bcf22c05"
+    ],
+    "label_status": "SENSITIVITY_SCENARIO_NOT_A_LABEL",
+    "predicate_level": {
+      "binary_coverage_rate": 0.875,
+      "binary_items": 35,
+      "judgment_counts": {
+        "AMBIGUOUS": 5,
+        "FALSE": 22,
+        "TRUE": 13
+      },
+      "labelled_items": 40,
+      "non_binary_items": 5,
+      "review_items": 40,
+      "unlabelled_items": 0
+    },
+    "query_level": {
+      "determinate_query_truth_records": 15,
+      "query_truth_counts": {
+        "FALSE": 14,
+        "TRUE": 1,
+        "UNRESOLVED": 1
+      },
+      "records": 16,
+      "unresolved_query_truth_records": 1,
+      "unresolved_rate": 0.0625
+    },
+    "query_truth_rule": "AND: any FALSE predicate makes the query FALSE; TRUE requires every predicate TRUE; otherwise UNRESOLVED. AMBIGUOUS and INSUFFICIENT_EVIDENCE are never counted as binary judgments or converted to FALSE.",
+    "record_level": {
+      "m532_full_cohort": {
+        "determinate_query_truth_records": 15,
+        "query_truth_counts": {
+          "FALSE": 14,
+          "TRUE": 1,
+          "UNRESOLVED": 1
+        },
+        "records": 16,
+        "unresolved_query_truth_records": 1,
+        "unresolved_rate": 0.0625
+      },
+      "m533_partition_of_reviewed_records": {
+        "development": 6,
+        "evaluation": 10
+      },
+      "m533_policy_overlap_cohort": {
+        "determinate_query_truth_records": 9,
+        "query_truth_counts": {
+          "FALSE": 9,
+          "UNRESOLVED": 1
+        },
+        "records": 10,
+        "unresolved_query_truth_records": 1,
+        "unresolved_rate": 0.1
+      }
+    },
+    "scenario": "card_broad_reading_true",
+    "unresolved_records_and_non_binary_or_missing_predicates": {
+      "banking77_queries:b9fd85c3074e70e2db58e0ac": [
+        "banking_unauthorized_activity"
+      ]
+    }
+  },
+  "card_rubric_ambiguity": {
+    "false_dominant_records_with_non_binary_co_predicates": [
+      "amazon_all_beauty:86394cec0368ddbb05cc6e80",
+      "amazon_all_beauty:c5077e3e056f112e0758ef94",
+      "banking77_queries:72bb35769776317318490f83",
+      "banking77_queries:7eee21f4acd4bf565f5e338d",
+      "banking77_queries:844d512f74d95220db6b6a43",
+      "banking77_queries:dc101edc21a0559404908f10",
+      "sms_spam:edd2e7d3f20c1da5bcf22c05"
+    ],
+    "label_status": "SENSITIVITY_SCENARIO_NOT_A_LABEL",
+    "predicate_level": {
+      "binary_coverage_rate": 0.8,
+      "binary_items": 32,
+      "judgment_counts": {
+        "AMBIGUOUS": 8,
+        "FALSE": 22,
+        "TRUE": 10
+      },
+      "labelled_items": 40,
+      "non_binary_items": 8,
+      "review_items": 40,
+      "unlabelled_items": 0
+    },
+    "query_level": {
+      "determinate_query_truth_records": 15,
+      "query_truth_counts": {
+        "FALSE": 14,
+        "TRUE": 1,
+        "UNRESOLVED": 1
+      },
+      "records": 16,
+      "unresolved_query_truth_records": 1,
+      "unresolved_rate": 0.0625
+    },
+    "query_truth_rule": "AND: any FALSE predicate makes the query FALSE; TRUE requires every predicate TRUE; otherwise UNRESOLVED. AMBIGUOUS and INSUFFICIENT_EVIDENCE are never counted as binary judgments or converted to FALSE.",
+    "record_level": {
+      "m532_full_cohort": {
+        "determinate_query_truth_records": 15,
+        "query_truth_counts": {
+          "FALSE": 14,
+          "TRUE": 1,
+          "UNRESOLVED": 1
+        },
+        "records": 16,
+        "unresolved_query_truth_records": 1,
+        "unresolved_rate": 0.0625
+      },
+      "m533_partition_of_reviewed_records": {
+        "development": 6,
+        "evaluation": 10
+      },
+      "m533_policy_overlap_cohort": {
+        "determinate_query_truth_records": 9,
+        "query_truth_counts": {
+          "FALSE": 9,
+          "UNRESOLVED": 1
+        },
+        "records": 10,
+        "unresolved_query_truth_records": 1,
+        "unresolved_rate": 0.1
+      }
+    },
+    "scenario": "card_rubric_ambiguity",
+    "unresolved_records_and_non_binary_or_missing_predicates": {
+      "banking77_queries:b9fd85c3074e70e2db58e0ac": [
+        "banking_unauthorized_activity"
+      ]
+    }
+  },
+  "combined_provisional": {
+    "false_dominant_records_with_non_binary_co_predicates": [
+      "amazon_all_beauty:86394cec0368ddbb05cc6e80",
+      "amazon_all_beauty:c5077e3e056f112e0758ef94",
+      "banking77_queries:844d512f74d95220db6b6a43",
+      "sms_spam:edd2e7d3f20c1da5bcf22c05"
+    ],
+    "label_status": "PROVISIONAL_ADJUDICATED_NOT_APPROVED",
+    "predicate_level": {
+      "binary_coverage_rate": 0.875,
+      "binary_items": 35,
+      "judgment_counts": {
+        "AMBIGUOUS": 5,
+        "FALSE": 25,
+        "TRUE": 10
+      },
+      "labelled_items": 40,
+      "non_binary_items": 5,
+      "review_items": 40,
+      "unlabelled_items": 0
+    },
+    "query_level": {
+      "determinate_query_truth_records": 15,
+      "query_truth_counts": {
+        "FALSE": 14,
+        "TRUE": 1,
+        "UNRESOLVED": 1
+      },
+      "records": 16,
+      "unresolved_query_truth_records": 1,
+      "unresolved_rate": 0.0625
+    },
+    "query_truth_rule": "AND: any FALSE predicate makes the query FALSE; TRUE requires every predicate TRUE; otherwise UNRESOLVED. AMBIGUOUS and INSUFFICIENT_EVIDENCE are never counted as binary judgments or converted to FALSE.",
+    "record_level": {
+      "m532_full_cohort": {
+        "determinate_query_truth_records": 15,
+        "query_truth_counts": {
+          "FALSE": 14,
+          "TRUE": 1,
+          "UNRESOLVED": 1
+        },
+        "records": 16,
+        "unresolved_query_truth_records": 1,
+        "unresolved_rate": 0.0625
+      },
+      "m533_partition_of_reviewed_records": {
+        "development": 6,
+        "evaluation": 10
+      },
+      "m533_policy_overlap_cohort": {
+        "determinate_query_truth_records": 9,
+        "query_truth_counts": {
+          "FALSE": 9,
+          "UNRESOLVED": 1
+        },
+        "records": 10,
+        "unresolved_query_truth_records": 1,
+        "unresolved_rate": 0.1
+      }
+    },
+    "scenario": "combined_provisional",
+    "unresolved_records_and_non_binary_or_missing_predicates": {
+      "banking77_queries:b9fd85c3074e70e2db58e0ac": [
+        "banking_unauthorized_activity"
+      ]
+    }
+  },
+  "reviewer_1": {
+    "false_dominant_records_with_non_binary_co_predicates": [
+      "sms_spam:edd2e7d3f20c1da5bcf22c05"
+    ],
+    "label_status": "REVIEWER_1_INDEPENDENT_UNADJUDICATED",
+    "predicate_level": {
+      "binary_coverage_rate": 0.825,
+      "binary_items": 33,
+      "judgment_counts": {
+        "AMBIGUOUS": 7,
+        "FALSE": 19,
+        "TRUE": 14
+      },
+      "labelled_items": 40,
+      "non_binary_items": 7,
+      "review_items": 40,
+      "unlabelled_items": 0
+    },
+    "query_level": {
+      "determinate_query_truth_records": 11,
+      "query_truth_counts": {
+        "FALSE": 9,
+        "TRUE": 2,
+        "UNRESOLVED": 5
+      },
+      "records": 16,
+      "unresolved_query_truth_records": 5,
+      "unresolved_rate": 0.3125
+    },
+    "query_truth_rule": "AND: any FALSE predicate makes the query FALSE; TRUE requires every predicate TRUE; otherwise UNRESOLVED. AMBIGUOUS and INSUFFICIENT_EVIDENCE are never counted as binary judgments or converted to FALSE.",
+    "record_level": {
+      "m532_full_cohort": {
+        "determinate_query_truth_records": 11,
+        "query_truth_counts": {
+          "FALSE": 9,
+          "TRUE": 2,
+          "UNRESOLVED": 5
+        },
+        "records": 16,
+        "unresolved_query_truth_records": 5,
+        "unresolved_rate": 0.3125
+      },
+      "m533_partition_of_reviewed_records": {
+        "development": 6,
+        "evaluation": 10
+      },
+      "m533_policy_overlap_cohort": {
+        "determinate_query_truth_records": 6,
+        "query_truth_counts": {
+          "FALSE": 5,
+          "TRUE": 1,
+          "UNRESOLVED": 4
+        },
+        "records": 10,
+        "unresolved_query_truth_records": 4,
+        "unresolved_rate": 0.4
+      }
+    },
+    "scenario": "reviewer_1",
+    "unresolved_records_and_non_binary_or_missing_predicates": {
+      "amazon_all_beauty:3473a685decadeeb582704f6": [
+        "beauty_hard_to_use"
+      ],
+      "amazon_all_beauty:86394cec0368ddbb05cc6e80": [
+        "beauty_malfunction"
+      ],
+      "amazon_all_beauty:fcc00364c739b87322cd1aeb": [
+        "beauty_malfunction"
+      ],
+      "banking77_queries:844d512f74d95220db6b6a43": [
+        "banking_card_related",
+        "banking_refund_or_reversal"
+      ],
+      "banking77_queries:b9fd85c3074e70e2db58e0ac": [
+        "banking_unauthorized_activity"
+      ]
+    }
+  },
+  "reviewer_2": {
+    "false_dominant_records_with_non_binary_co_predicates": [
+      "amazon_all_beauty:86394cec0368ddbb05cc6e80",
+      "amazon_all_beauty:c5077e3e056f112e0758ef94",
+      "banking77_queries:844d512f74d95220db6b6a43"
+    ],
+    "label_status": "REVIEWER_2_INDEPENDENT_UNADJUDICATED",
+    "predicate_level": {
+      "binary_coverage_rate": 0.925,
+      "binary_items": 37,
+      "judgment_counts": {
+        "AMBIGUOUS": 2,
+        "FALSE": 24,
+        "INSUFFICIENT_EVIDENCE": 1,
+        "TRUE": 13
+      },
+      "labelled_items": 40,
+      "non_binary_items": 3,
+      "review_items": 40,
+      "unlabelled_items": 0
+    },
+    "query_level": {
+      "determinate_query_truth_records": 16,
+      "query_truth_counts": {
+        "FALSE": 15,
+        "TRUE": 1
+      },
+      "records": 16,
+      "unresolved_query_truth_records": 0,
+      "unresolved_rate": 0.0
+    },
+    "query_truth_rule": "AND: any FALSE predicate makes the query FALSE; TRUE requires every predicate TRUE; otherwise UNRESOLVED. AMBIGUOUS and INSUFFICIENT_EVIDENCE are never counted as binary judgments or converted to FALSE.",
+    "record_level": {
+      "m532_full_cohort": {
+        "determinate_query_truth_records": 16,
+        "query_truth_counts": {
+          "FALSE": 15,
+          "TRUE": 1
+        },
+        "records": 16,
+        "unresolved_query_truth_records": 0,
+        "unresolved_rate": 0.0
+      },
+      "m533_partition_of_reviewed_records": {
+        "development": 6,
+        "evaluation": 10
+      },
+      "m533_policy_overlap_cohort": {
+        "determinate_query_truth_records": 10,
+        "query_truth_counts": {
+          "FALSE": 10
+        },
+        "records": 10,
+        "unresolved_query_truth_records": 0,
+        "unresolved_rate": 0.0
+      }
+    },
+    "scenario": "reviewer_2",
+    "unresolved_records_and_non_binary_or_missing_predicates": {}
+  }
+}

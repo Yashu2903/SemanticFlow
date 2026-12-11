@@ -1,0 +1,123 @@
+{
+  "approval_log": {
+    "events": 0,
+    "path": "experiments/milestone_5_3_6/approvals/approval_events.jsonl",
+    "present": false,
+    "sha256": null
+  },
+  "experiment_id": "semanticflow-m5.3.6-two-reviewer-adjudication-diagnostic-v1",
+  "frozen_v3_review_source": {
+    "approved_gold_items_in_frozen_ledger": 0,
+    "artifact_manifest_sha256": "d816d2b291de0e5fb98955acc55404ce624369d299b554728858b1ada0c86ee3",
+    "items_fingerprint": "1922f3713a177fd295e59a85a7d917b577f18b2c37a267ea271ef14984d9dbdf",
+    "path": "results/milestone_5_3_4/offline_preparation_v3",
+    "pending_adjudication_ledger_status": "PENDING_HUMAN_ADJUDICATION",
+    "rubric_modified": false,
+    "rubric_version": "m5.3.4-semantic-rubric-v3"
+  },
+  "historical_artifacts_modified": false,
+  "m532_evidence": {
+    "authority_anchor_sha256": "83596306621ecd5ad47360defb763a3ef0d9b715f351774723f5521575e123e5",
+    "durable_authority_session_identity": "0c2511b7b8a96c0ae49e20ebf66a07b37e049db5996a7e3fa19c3d0f43fcbef6",
+    "http_attempts": 357,
+    "loader_matches_durable_authority_for_all_trials": true,
+    "path": "results/milestone_5_3_2/repeatability_session_01",
+    "physical_requests": 357,
+    "predicate_comparisons": 261,
+    "records": 32,
+    "replay_loader_session_identity": "9f1a1288604d6afb9b0244491f9d58c0149e32170f2ae89c2eb9482cc8286128",
+    "session_artifact_integrity": {
+      "expected": 9,
+      "matched": 9,
+      "mismatched": []
+    },
+    "source_action_universe_fingerprint": "b25707eed1a005f1450f38420c52140e5ef57f897e2af325e24e7bd53a888d6e",
+    "source_configuration_fingerprint": "055476d8ae133d557d0a41f03bd03f0753d9d28d023de96554b89e51f7c9918f",
+    "source_experiment_id": "semanticflow-m5.3.2-repeatability-v1",
+    "source_token_priced_cost_usd": 0.005265540000000004,
+    "trials": 96
+  },
+  "m533_evidence": {
+    "artifact_manifest_fingerprint": "72e365afffc73f4ffece783be3b56837644cdf52457f37ae7b44c523a060babf",
+    "artifact_manifest_sha256": "f7fa0bdf3611753f9c589baa581a14156c3fefb4154799fa58bfd949b4846352",
+    "development_profile_fingerprint": "904d4e1ee673af710019f4f9b2c9671e20b247ca41274f7487b3d26e22a57a9a",
+    "development_records": 16,
+    "evaluation_records": 16,
+    "experiment_fingerprint": "a0533ba0a392fe3d433eaa442221b9153c57508474f450fc61ebcfa0a88bf700",
+    "experiment_id": "semanticflow-m5.3.3-offline-corrected-v2",
+    "frozen_primary_trial_rows": 240,
+    "generated_artifact_integrity": {
+      "expected": 17,
+      "matched": 17,
+      "mismatched": []
+    },
+    "native_replay_matches_frozen_rows_exactly": true,
+    "native_replay_rows": 240,
+    "path": "results/milestone_5_3_3/offline_analysis_v2",
+    "record_partition_fingerprint": "127cac0f50fa1132219641d5208df156ce2e8fbf42325c621ab89a2f783d900a",
+    "replay_implementation_matches_v2_executed_source": true,
+    "source_artifact_integrity": {
+      "expected": 4,
+      "matched": 4,
+      "mismatched": []
+    },
+    "source_session_identity": "9f1a1288604d6afb9b0244491f9d58c0149e32170f2ae89c2eb9482cc8286128"
+  },
+  "m535_reconciliation_status": "REPRODUCED",
+  "provider_requests_made": 0,
+  "source_package": {
+    "files": {
+      "inputs/adjudication_selections_ai_draft_reasons.xlsx": {
+        "bytes": 19714,
+        "matches_independent_pin": true,
+        "matches_package_manifest": true,
+        "sha256": "32779f66d9215e312421d593203ca1eb0cff8343f861dfe1075f7a0cfa3bd13a"
+      },
+      "inputs/reviewer_1_original.csv": {
+        "bytes": 41980,
+        "matches_independent_pin": true,
+        "matches_package_manifest": true,
+        "sha256": "e0deb14d7b22589c84e3426c372db277f77f34190e3bdc1c8ad48c3b91a19876"
+      },
+      "inputs/reviewer_2_original.xlsx": {
+        "bytes": 27885,
+        "matches_independent_pin": true,
+        "matches_package_manifest": true,
+        "sha256": "01cf8a18dd9bdc1df422e22a856dd1060af9a9f3bcad163c737d7c11616a0eb1"
+      },
+      "reference/blinded_review_sheet_v3.csv": {
+        "bytes": 41672,
+        "matches_independent_pin": true,
+        "matches_package_manifest": true,
+        "sha256": "de9d9c56e5294062cb7526e1db2909d02ca7c410d6df562cc6f2d71f1069e88a"
+      },
+      "reference/review_protocol_v3.json": {
+        "bytes": 8889,
+        "matches_independent_pin": true,
+        "matches_package_manifest": true,
+        "sha256": "e79cf871d96174cc7c180e58afd8e97bbd724ada986c733845c098590338cd1a"
+      },
+      "reference/reviewer_import_template_v3.csv": {
+        "bytes": 7388,
+        "matches_independent_pin": true,
+        "matches_package_manifest": true,
+        "sha256": "e8627e76d21b48b351d16f14495ceab5d1acadbcfd8d8e5576c6573b0f538170"
+      }
+    },
+    "hashes_attest_human_approval": false,
+    "original_zip": {
+      "path": "experiments/milestone_5_3_6/evidence/SemanticFlow_M5.3.6_Coding_Input_Package.zip",
+      "pinned_sha256": "eb63706b6160498db74000a2062b1caad6961ce2ae2faf7d201efeee160577f5",
+      "sha256": "eb63706b6160498db74000a2062b1caad6961ce2ae2faf7d201efeee160577f5",
+      "status": "VERIFIED_BYTE_IDENTICAL_TO_COPIES"
+    },
+    "package_root": "experiments/milestone_5_3_6/source_package",
+    "reference_files_equal_frozen_v3_artifacts": {
+      "reference/blinded_review_sheet_v3.csv": true,
+      "reference/review_protocol_v3.json": true,
+      "reference/reviewer_import_template_v3.csv": true
+    },
+    "source_manifest_pinned_sha256": "6ffa72f714e0119baa66f201d6c2e9775b2bb0a594b4aba32fcb06145f2f279a",
+    "source_manifest_sha256": "6ffa72f714e0119baa66f201d6c2e9775b2bb0a594b4aba32fcb06145f2f279a"
+  }
+}

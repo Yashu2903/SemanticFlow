@@ -21,3 +21,9 @@ src/semanticflow/optimizer/m531_analysis.py text eol=lf
 src/semanticflow/optimizer/m532_protocol.py text eol=lf
 src/semanticflow/optimizer/m522_live_acquisition.py text eol=lf
 src/semanticflow/optimizer/m522_jev_adapter.py text eol=lf
+# Preserve the reviewed M5.3.6 source package and frozen evidence exactly as
+# recorded by their SHA-256 manifests and append-only approval contract.
+experiments/milestone_5_3_6/source_package/** -text whitespace=cr-at-eol
+experiments/milestone_5_3_6/evidence/** -text
+experiments/milestone_5_3_6/approvals/*.jsonl -text
+results/milestone_5_3_6/** -text whitespace=cr-at-eol

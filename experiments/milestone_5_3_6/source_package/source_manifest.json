@@ -1,0 +1,29 @@
+{
+  "package_purpose": "M5.3.6 provisional intake for engineering; no human approvals",
+  "source_files": {
+    "inputs/adjudication_selections_ai_draft_reasons.xlsx": {
+      "bytes": 19714,
+      "sha256": "32779f66d9215e312421d593203ca1eb0cff8343f861dfe1075f7a0cfa3bd13a"
+    },
+    "inputs/reviewer_1_original.csv": {
+      "bytes": 41980,
+      "sha256": "e0deb14d7b22589c84e3426c372db277f77f34190e3bdc1c8ad48c3b91a19876"
+    },
+    "inputs/reviewer_2_original.xlsx": {
+      "bytes": 27885,
+      "sha256": "01cf8a18dd9bdc1df422e22a856dd1060af9a9f3bcad163c737d7c11616a0eb1"
+    },
+    "reference/blinded_review_sheet_v3.csv": {
+      "bytes": 41672,
+      "sha256": "de9d9c56e5294062cb7526e1db2909d02ca7c410d6df562cc6f2d71f1069e88a"
+    },
+    "reference/review_protocol_v3.json": {
+      "bytes": 8889,
+      "sha256": "e79cf871d96174cc7c180e58afd8e97bbd724ada986c733845c098590338cd1a"
+    },
+    "reference/reviewer_import_template_v3.csv": {
+      "bytes": 7388,
+      "sha256": "e8627e76d21b48b351d16f14495ceab5d1acadbcfd8d8e5576c6573b0f538170"
+    }
+  }
+}

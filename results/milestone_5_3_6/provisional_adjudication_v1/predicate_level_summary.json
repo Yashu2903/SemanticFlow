@@ -1,0 +1,222 @@
+{
+  "card_broad_reading_true": {
+    "by_operator": {
+      "batch": {
+        "binary_scorable_review_items": 35,
+        "dependent_observations": 120,
+        "false_negative": 10,
+        "false_positive": 17,
+        "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+        "match_rate": 0.7428571428571429,
+        "matches": 78,
+        "non_binary_observations_excluded": 15,
+        "operator": "batch",
+        "records": 16,
+        "review_items": 40,
+        "scored_dependent_observations": 105,
+        "true_negative": 49,
+        "true_positive": 29
+      },
+      "separate": {
+        "binary_scorable_review_items": 35,
+        "dependent_observations": 120,
+        "false_negative": 8,
+        "false_positive": 17,
+        "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+        "match_rate": 0.7619047619047619,
+        "matches": 80,
+        "non_binary_observations_excluded": 15,
+        "operator": "separate",
+        "records": 16,
+        "review_items": 40,
+        "scored_dependent_observations": 105,
+        "true_negative": 49,
+        "true_positive": 31
+      }
+    },
+    "paired_operator_comparison": {
+      "batch_only_correct": 4,
+      "both_correct": 74,
+      "both_incorrect": 21,
+      "operator_decision_disagreements": 10,
+      "paired_dependent_observations": 105,
+      "separate_only_correct": 6
+    }
+  },
+  "card_rubric_ambiguity": {
+    "by_operator": {
+      "batch": {
+        "binary_scorable_review_items": 32,
+        "dependent_observations": 120,
+        "false_negative": 6,
+        "false_positive": 17,
+        "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+        "match_rate": 0.7604166666666666,
+        "matches": 73,
+        "non_binary_observations_excluded": 24,
+        "operator": "batch",
+        "records": 16,
+        "review_items": 40,
+        "scored_dependent_observations": 96,
+        "true_negative": 49,
+        "true_positive": 24
+      },
+      "separate": {
+        "binary_scorable_review_items": 32,
+        "dependent_observations": 120,
+        "false_negative": 5,
+        "false_positive": 17,
+        "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+        "match_rate": 0.7708333333333334,
+        "matches": 74,
+        "non_binary_observations_excluded": 24,
+        "operator": "separate",
+        "records": 16,
+        "review_items": 40,
+        "scored_dependent_observations": 96,
+        "true_negative": 49,
+        "true_positive": 25
+      }
+    },
+    "paired_operator_comparison": {
+      "batch_only_correct": 2,
+      "both_correct": 71,
+      "both_incorrect": 20,
+      "operator_decision_disagreements": 5,
+      "paired_dependent_observations": 96,
+      "separate_only_correct": 3
+    }
+  },
+  "combined_provisional": {
+    "by_operator": {
+      "batch": {
+        "binary_scorable_review_items": 35,
+        "dependent_observations": 120,
+        "false_negative": 6,
+        "false_positive": 22,
+        "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+        "match_rate": 0.7333333333333333,
+        "matches": 77,
+        "non_binary_observations_excluded": 15,
+        "operator": "batch",
+        "records": 16,
+        "review_items": 40,
+        "scored_dependent_observations": 105,
+        "true_negative": 53,
+        "true_positive": 24
+      },
+      "separate": {
+        "binary_scorable_review_items": 35,
+        "dependent_observations": 120,
+        "false_negative": 5,
+        "false_positive": 23,
+        "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+        "match_rate": 0.7333333333333333,
+        "matches": 77,
+        "non_binary_observations_excluded": 15,
+        "operator": "separate",
+        "records": 16,
+        "review_items": 40,
+        "scored_dependent_observations": 105,
+        "true_negative": 52,
+        "true_positive": 25
+      }
+    },
+    "paired_operator_comparison": {
+      "batch_only_correct": 5,
+      "both_correct": 72,
+      "both_incorrect": 23,
+      "operator_decision_disagreements": 10,
+      "paired_dependent_observations": 105,
+      "separate_only_correct": 5
+    }
+  },
+  "reviewer_1": {
+    "by_operator": {
+      "batch": {
+        "binary_scorable_review_items": 33,
+        "dependent_observations": 120,
+        "false_negative": 15,
+        "false_positive": 10,
+        "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+        "match_rate": 0.7474747474747475,
+        "matches": 74,
+        "non_binary_observations_excluded": 21,
+        "operator": "batch",
+        "records": 16,
+        "review_items": 40,
+        "scored_dependent_observations": 99,
+        "true_negative": 47,
+        "true_positive": 27
+      },
+      "separate": {
+        "binary_scorable_review_items": 33,
+        "dependent_observations": 120,
+        "false_negative": 14,
+        "false_positive": 11,
+        "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+        "match_rate": 0.7474747474747475,
+        "matches": 74,
+        "non_binary_observations_excluded": 21,
+        "operator": "separate",
+        "records": 16,
+        "review_items": 40,
+        "scored_dependent_observations": 99,
+        "true_negative": 46,
+        "true_positive": 28
+      }
+    },
+    "paired_operator_comparison": {
+      "batch_only_correct": 5,
+      "both_correct": 69,
+      "both_incorrect": 20,
+      "operator_decision_disagreements": 10,
+      "paired_dependent_observations": 99,
+      "separate_only_correct": 5
+    }
+  },
+  "reviewer_2": {
+    "by_operator": {
+      "batch": {
+        "binary_scorable_review_items": 37,
+        "dependent_observations": 120,
+        "false_negative": 10,
+        "false_positive": 23,
+        "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+        "match_rate": 0.7027027027027027,
+        "matches": 78,
+        "non_binary_observations_excluded": 9,
+        "operator": "batch",
+        "records": 16,
+        "review_items": 40,
+        "scored_dependent_observations": 111,
+        "true_negative": 49,
+        "true_positive": 29
+      },
+      "separate": {
+        "binary_scorable_review_items": 37,
+        "dependent_observations": 120,
+        "false_negative": 8,
+        "false_positive": 23,
+        "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+        "match_rate": 0.7207207207207207,
+        "matches": 80,
+        "non_binary_observations_excluded": 9,
+        "operator": "separate",
+        "records": 16,
+        "review_items": 40,
+        "scored_dependent_observations": 111,
+        "true_negative": 49,
+        "true_positive": 31
+      }
+    },
+    "paired_operator_comparison": {
+      "batch_only_correct": 4,
+      "both_correct": 74,
+      "both_incorrect": 27,
+      "operator_decision_disagreements": 10,
+      "paired_dependent_observations": 111,
+      "separate_only_correct": 6
+    }
+  }
+}

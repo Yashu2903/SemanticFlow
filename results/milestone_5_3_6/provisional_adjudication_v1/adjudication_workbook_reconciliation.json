@@ -1,0 +1,30 @@
+{
+  "all_labels_rationale_copy_whitespace_differences": [
+    "All Labels row 16 (m534review_12f2859a28864e84e041e5d2)",
+    "All Labels row 36 (m534review_28de6ea9a153e32591346028)"
+  ],
+  "comparisons": 122,
+  "discrepancies": [],
+  "interpretation_sensitive_decisions": {
+    "detected_items": [
+      "m534review_12f2859a28864e84e041e5d2",
+      "m534review_4680db1376f00e3719a99fef",
+      "m534review_aef4e86fa77f6af3ba217800"
+    ],
+    "note": "Selected FALSE on banking_card_related although the frozen wording ('specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft') can be read broadly enough to support TRUE. The narrow reading used by the draft rationale is not part of the frozen v3 rubric. Requires explicit human confirmation; the rubric is not changed retrospectively.",
+    "pinned_items": [
+      "m534review_12f2859a28864e84e041e5d2",
+      "m534review_4680db1376f00e3719a99fef",
+      "m534review_aef4e86fa77f6af3ba217800"
+    ],
+    "rubric_modified": false,
+    "rule": "predicate == banking_card_related and selected == FALSE and a reviewer judged TRUE",
+    "status": "REQUIRES_EXPLICIT_HUMAN_CONFIRMATION"
+  },
+  "reviewer_2_rationale_copy_whitespace_differences": [
+    "Disagreements row 8 (m534review_12f2859a28864e84e041e5d2): Reviewer 2 rationale copy differs from the original only in leading/trailing whitespace",
+    "Disagreements row 14 (m534review_28de6ea9a153e32591346028): Reviewer 2 rationale copy differs from the original only in leading/trailing whitespace"
+  ],
+  "role": "derived workbook tabs compared with source-recomputed values; not used as input",
+  "status": "CONSISTENT"
+}

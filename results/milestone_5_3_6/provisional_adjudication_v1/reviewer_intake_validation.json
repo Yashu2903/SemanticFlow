@@ -1,0 +1,74 @@
+{
+  "normalization": {
+    "reviewer_2_raw_to_normalized": {
+      "excel_boolean:0->FALSE": 24,
+      "excel_boolean:1->TRUE": 13,
+      "text:AMBIGUOUS->AMBIGUOUS": 2,
+      "text:INSUFFICIENT_EVIDENCE->INSUFFICIENT_EVIDENCE": 1
+    },
+    "rule": "Judgments are matched case-insensitively after trimming; spreadsheet booleans map to TRUE/FALSE. Normalization is for computation only; source files are unchanged."
+  },
+  "reviewer_1": {
+    "checks": {
+      "content_validated_against_trusted_source_text": true,
+      "identities_match_frozen_v3": true,
+      "item_count": 40,
+      "judgment_spellings_normalized": 0,
+      "m535_strict_validator_agrees": true,
+      "predicate_and_guidance_match_frozen_rubric": 40,
+      "reviewer_visible_fields_match_frozen_v3": true,
+      "unique_item_ids": true
+    },
+    "metadata": {
+      "file_level_metadata_used_as_identity_or_time": false,
+      "identical_to_m535_input": true,
+      "judgment_timestamps_utc": null,
+      "rationale_status": "MISSING_NOT_SUPPLIED",
+      "rationales_missing": 40,
+      "rationales_supplied": 0,
+      "reviewer_id": null,
+      "reviewer_id_status": "MISSING_NOT_SUPPLIED",
+      "submission_state": null,
+      "submission_state_status": "MISSING_NOT_RECORDED",
+      "timestamp_status": "MISSING_NOT_SUPPLIED"
+    },
+    "sha256": "e0deb14d7b22589c84e3426c372db277f77f34190e3bdc1c8ad48c3b91a19876",
+    "source_file": "experiments/milestone_5_3_6/source_package/inputs/reviewer_1_original.csv"
+  },
+  "reviewer_2": {
+    "checks": {
+      "content_validated_against_trusted_source_text": true,
+      "identities_match_frozen_v3": true,
+      "item_count": 40,
+      "judgment_spellings_normalized": 37,
+      "judgment_storage_types": {
+        "excel_boolean": 37,
+        "text": 3
+      },
+      "predicate_and_guidance_match_frozen_rubric": 40,
+      "reviewer_visible_fields_match_frozen_v3": true,
+      "unique_item_ids": true
+    },
+    "metadata": {
+      "file_level_metadata_used_as_identity_or_time": false,
+      "import_template_filled_cells": {
+        "judgment": 0,
+        "rationale": 0,
+        "reviewer_id": 0,
+        "timestamp_utc": 0
+      },
+      "import_template_rows": 40,
+      "judgment_timestamps_utc": null,
+      "rationale_status": "SUPPLIED_BY_REVIEWER",
+      "rationales_missing": 0,
+      "rationales_supplied": 40,
+      "reviewer_id": null,
+      "reviewer_id_status": "MISSING_NOT_SUPPLIED",
+      "submission_state": null,
+      "submission_state_status": "MISSING_IMPORT_TEMPLATE_BLANK",
+      "timestamp_status": "MISSING_NOT_SUPPLIED"
+    },
+    "sha256": "01cf8a18dd9bdc1df422e22a856dd1060af9a9f3bcad163c737d7c11616a0eb1",
+    "source_file": "experiments/milestone_5_3_6/source_package/inputs/reviewer_2_original.xlsx"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "adjudication": {
+    "adjudication_timestamps_present_in_workbook": 0,
+    "adjudicator_id_present_in_workbook": 0,
+    "ai_draft_rationales_present": 14,
+    "ai_rationale_treated_as_evidence_of_semantic_correctness": false,
+    "rationale_provenance": "AI_DRAFT_RATIONALE",
+    "rationales_human_authored": 0,
+    "selected_label_provenance": "USER_SELECTED_PROVISIONAL",
+    "selected_labels": 14,
+    "workbook_identity_or_time_treated_as_approval": false
+  },
+  "approval_events": {
+    "approved_items": 0,
+    "decision_events_effective": 0,
+    "events": 0,
+    "log_path": null,
+    "log_sha256": null,
+    "reviewer_attestations": []
+  },
+  "policy": "Missing metadata is reported as missing. Nothing is inferred from file names, file-system times, or workbook document properties.",
+  "reviewer_1": {
+    "file_level_metadata_used_as_identity_or_time": false,
+    "identical_to_m535_input": true,
+    "judgment_timestamps_utc": null,
+    "rationale_status": "MISSING_NOT_SUPPLIED",
+    "rationales_missing": 40,
+    "rationales_supplied": 0,
+    "reviewer_id": null,
+    "reviewer_id_status": "MISSING_NOT_SUPPLIED",
+    "submission_state": null,
+    "submission_state_status": "MISSING_NOT_RECORDED",
+    "timestamp_status": "MISSING_NOT_SUPPLIED"
+  },
+  "reviewer_2": {
+    "file_level_metadata_used_as_identity_or_time": false,
+    "import_template_filled_cells": {
+      "judgment": 0,
+      "rationale": 0,
+      "reviewer_id": 0,
+      "timestamp_utc": 0
+    },
+    "import_template_rows": 40,
+    "judgment_timestamps_utc": null,
+    "rationale_status": "SUPPLIED_BY_REVIEWER",
+    "rationales_missing": 0,
+    "rationales_supplied": 40,
+    "reviewer_id": null,
+    "reviewer_id_status": "MISSING_NOT_SUPPLIED",
+    "submission_state": null,
+    "submission_state_status": "MISSING_IMPORT_TEMPLATE_BLANK",
+    "timestamp_status": "MISSING_NOT_SUPPLIED"
+  }
+}

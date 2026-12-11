@@ -1,0 +1,215 @@
+{
+  "binary_items_both_reviewers": 32,
+  "by_dataset": {
+    "amazon_all_beauty": {
+      "agreements": 10,
+      "cohens_kappa": 0.4074074074074074,
+      "disagreements": 6,
+      "items": 16,
+      "raw_agreement": 0.625,
+      "records": 8
+    },
+    "banking77_queries": {
+      "agreements": 11,
+      "cohens_kappa": 0.3333333333333333,
+      "disagreements": 7,
+      "items": 18,
+      "raw_agreement": 0.6111111111111112,
+      "records": 6
+    },
+    "sms_spam": {
+      "agreements": 5,
+      "cohens_kappa": 0.7000000000000001,
+      "disagreements": 1,
+      "items": 6,
+      "raw_agreement": 0.8333333333333334,
+      "records": 2
+    }
+  },
+  "by_predicate": {
+    "banking_card_related": {
+      "agreements": 2,
+      "cohens_kappa": 0.07692307692307689,
+      "disagreements": 4,
+      "items": 6,
+      "raw_agreement": 0.3333333333333333,
+      "records": 6
+    },
+    "banking_refund_or_reversal": {
+      "agreements": 5,
+      "cohens_kappa": 0.6000000000000001,
+      "disagreements": 1,
+      "items": 6,
+      "raw_agreement": 0.8333333333333334,
+      "records": 6
+    },
+    "banking_unauthorized_activity": {
+      "agreements": 4,
+      "cohens_kappa": 0.36842105263157887,
+      "disagreements": 2,
+      "items": 6,
+      "raw_agreement": 0.6666666666666666,
+      "records": 6
+    },
+    "beauty_hard_to_use": {
+      "agreements": 4,
+      "cohens_kappa": 0.21951219512195122,
+      "disagreements": 4,
+      "items": 8,
+      "raw_agreement": 0.5,
+      "records": 8
+    },
+    "beauty_malfunction": {
+      "agreements": 6,
+      "cohens_kappa": 0.6097560975609756,
+      "disagreements": 2,
+      "items": 8,
+      "raw_agreement": 0.75,
+      "records": 8
+    },
+    "sms_contact_action": {
+      "agreements": 1,
+      "cohens_kappa": 0.3333333333333333,
+      "disagreements": 1,
+      "items": 2,
+      "raw_agreement": 0.5,
+      "records": 2
+    },
+    "sms_prize_or_reward": {
+      "agreements": 2,
+      "cohens_kappa": 1.0,
+      "disagreements": 0,
+      "items": 2,
+      "raw_agreement": 1.0,
+      "records": 2
+    },
+    "sms_urgency_pressure": {
+      "agreements": 2,
+      "cohens_kappa": null,
+      "disagreements": 0,
+      "items": 2,
+      "raw_agreement": 1.0,
+      "records": 2
+    }
+  },
+  "by_workload": {
+    "m51_banking_card_unauthorized_refund": {
+      "agreements": 11,
+      "cohens_kappa": 0.3333333333333333,
+      "disagreements": 7,
+      "items": 18,
+      "raw_agreement": 0.6111111111111112,
+      "records": 6
+    },
+    "m51_beauty_failure_usability": {
+      "agreements": 10,
+      "cohens_kappa": 0.4074074074074074,
+      "disagreements": 6,
+      "items": 16,
+      "raw_agreement": 0.625,
+      "records": 8
+    },
+    "m51_sms_prize_urgency_contact": {
+      "agreements": 5,
+      "cohens_kappa": 0.7000000000000001,
+      "disagreements": 1,
+      "items": 6,
+      "raw_agreement": 0.8333333333333334,
+      "records": 2
+    }
+  },
+  "cohens_kappa_five_category": 0.409282700421941,
+  "cohens_kappa_items_both_binary": 0.5409836065573771,
+  "confusion_matrix_rows_reviewer_1_columns_reviewer_2": {
+    "AMBIGUOUS": {
+      "AMBIGUOUS": 1,
+      "FALSE": 4,
+      "INSUFFICIENT_EVIDENCE": 1,
+      "INVALID_ITEM": 0,
+      "TRUE": 1
+    },
+    "FALSE": {
+      "AMBIGUOUS": 0,
+      "FALSE": 16,
+      "INSUFFICIENT_EVIDENCE": 0,
+      "INVALID_ITEM": 0,
+      "TRUE": 3
+    },
+    "INSUFFICIENT_EVIDENCE": {
+      "AMBIGUOUS": 0,
+      "FALSE": 0,
+      "INSUFFICIENT_EVIDENCE": 0,
+      "INVALID_ITEM": 0,
+      "TRUE": 0
+    },
+    "INVALID_ITEM": {
+      "AMBIGUOUS": 0,
+      "FALSE": 0,
+      "INSUFFICIENT_EVIDENCE": 0,
+      "INVALID_ITEM": 0,
+      "TRUE": 0
+    },
+    "TRUE": {
+      "AMBIGUOUS": 1,
+      "FALSE": 4,
+      "INSUFFICIENT_EVIDENCE": 0,
+      "INVALID_ITEM": 0,
+      "TRUE": 9
+    }
+  },
+  "direct_true_false_disagreements": 7,
+  "disagreement_kinds": {
+    "AGREE": 26,
+    "DIRECT_TRUE_FALSE": 7,
+    "INVOLVES_AMBIGUOUS_OR_INSUFFICIENT_EVIDENCE": 7
+  },
+  "disagreements": 14,
+  "disagreements_involving_ambiguous_or_insufficient_evidence": 7,
+  "exact_agreements": 26,
+  "judgment_counts": {
+    "reviewer_1": {
+      "AMBIGUOUS": 7,
+      "FALSE": 19,
+      "TRUE": 14
+    },
+    "reviewer_2": {
+      "AMBIGUOUS": 2,
+      "FALSE": 24,
+      "INSUFFICIENT_EVIDENCE": 1,
+      "TRUE": 13
+    }
+  },
+  "query_level": {
+    "different_query_truth": 7,
+    "records": 16,
+    "reviewer_1_query_truth_counts": {
+      "FALSE": 9,
+      "TRUE": 2,
+      "UNRESOLVED": 5
+    },
+    "reviewer_2_query_truth_counts": {
+      "FALSE": 15,
+      "TRUE": 1
+    },
+    "same_query_truth": 9
+  },
+  "raw_agreement": 0.65,
+  "record_cluster_bootstrap": {
+    "cohens_kappa_95pct_interval": [
+      0.24403470715835132,
+      0.5578947368421052
+    ],
+    "interpretation": "Describes resampling variability over these 16 diagnostically selected records only; it is not a population estimate.",
+    "iterations": 2000,
+    "raw_agreement_95pct_interval": [
+      0.5277777777777778,
+      0.7674418604651163
+    ],
+    "resampling_unit": "source record (items within a record are dependent)",
+    "seed": 53611
+  },
+  "records": 16,
+  "review_items": 40,
+  "sample_caveat": "40 predicate items are clustered in 16 records chosen for disagreement, instability, and a few controls. They are not 40 independent random queries.",
+  "unit_of_matching": "review_item_id (never spreadsheet row position)"
+}

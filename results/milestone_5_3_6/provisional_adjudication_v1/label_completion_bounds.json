@@ -1,0 +1,773 @@
+[
+  {
+    "completed_items": [
+      "m534review_28de6ea9a153e32591346028",
+      "m534review_421e021edf5776b2cb05f24a",
+      "m534review_60af96dc5973869422a808a8",
+      "m534review_7905d6ed8d05520a5053a006",
+      "m534review_a416c4db948e25b887993b1a",
+      "m534review_bb4d6ffa52389877c1453259",
+      "m534review_df4afb9a1d7a0526c5d74f7f"
+    ],
+    "completions_enumerated": 128,
+    "conclusion_values_reachable": {
+      "any_selective_policy_net_gain_vs_batch": [
+        false,
+        true
+      ],
+      "any_selective_policy_net_loss_vs_batch": [
+        false,
+        true
+      ],
+      "m532_separate_vs_batch_net": [
+        "NEGATIVE",
+        "POSITIVE"
+      ],
+      "m533_always_separate_vs_batch_net": [
+        "NEGATIVE",
+        "POSITIVE"
+      ],
+      "m533_cost_risk_aware_vs_batch_net": [
+        "NEGATIVE",
+        "POSITIVE"
+      ],
+      "m533_fixed_margin_0_05_vs_batch_net": [
+        "NEGATIVE",
+        "POSITIVE"
+      ],
+      "m533_stability_aware_vs_batch_net": [
+        "NEGATIVE",
+        "POSITIVE"
+      ],
+      "predicate_separate_vs_batch": [
+        "NEGATIVE",
+        "POSITIVE"
+      ]
+    },
+    "conclusions_invariant_under_completion": {
+      "any_selective_policy_net_gain_vs_batch": false,
+      "any_selective_policy_net_loss_vs_batch": false,
+      "m532_separate_vs_batch_net": false,
+      "m533_always_separate_vs_batch_net": false,
+      "m533_cost_risk_aware_vs_batch_net": false,
+      "m533_fixed_margin_0_05_vs_batch_net": false,
+      "m533_stability_aware_vs_batch_net": false,
+      "predicate_separate_vs_batch": false
+    },
+    "label_status": "REVIEWER_1_INDEPENDENT_UNADJUDICATED",
+    "method": "exhaustive TRUE/FALSE completion of every non-binary or unlabelled item; every completion makes all queries determinate",
+    "metric_bounds": {
+      "m532_always_batch_correct": {
+        "max": 41,
+        "min": 28
+      },
+      "m532_always_batch_scored": {
+        "max": 48,
+        "min": 48
+      },
+      "m532_always_separate_correct": {
+        "max": 42,
+        "min": 27
+      },
+      "m532_always_separate_net_vs_batch": {
+        "max": 2,
+        "min": -2
+      },
+      "m532_always_separate_scored": {
+        "max": 48,
+        "min": 48
+      },
+      "m532_scored_records": {
+        "max": 16,
+        "min": 16
+      },
+      "m533_always_batch_correct": {
+        "max": 26,
+        "min": 16
+      },
+      "m533_always_separate_correct": {
+        "max": 27,
+        "min": 15
+      },
+      "m533_always_separate_net_vs_batch": {
+        "max": 2,
+        "min": -2
+      },
+      "m533_cost_risk_aware_correct": {
+        "max": 27,
+        "min": 15
+      },
+      "m533_cost_risk_aware_net_vs_batch": {
+        "max": 2,
+        "min": -2
+      },
+      "m533_cost_risk_aware_net_vs_separate": {
+        "max": 0,
+        "min": 0
+      },
+      "m533_fixed_margin_0_05_correct": {
+        "max": 26,
+        "min": 14
+      },
+      "m533_fixed_margin_0_05_net_vs_batch": {
+        "max": 1,
+        "min": -3
+      },
+      "m533_fixed_margin_0_05_net_vs_separate": {
+        "max": -1,
+        "min": -1
+      },
+      "m533_scored_observations": {
+        "max": 30,
+        "min": 30
+      },
+      "m533_scored_records": {
+        "max": 10,
+        "min": 10
+      },
+      "m533_stability_aware_correct": {
+        "max": 27,
+        "min": 15
+      },
+      "m533_stability_aware_net_vs_batch": {
+        "max": 2,
+        "min": -2
+      },
+      "m533_stability_aware_net_vs_separate": {
+        "max": 0,
+        "min": 0
+      },
+      "predicate_batch_matches": {
+        "max": 94,
+        "min": 75
+      },
+      "predicate_batch_scored": {
+        "max": 120,
+        "min": 120
+      },
+      "predicate_separate_matches": {
+        "max": 95,
+        "min": 74
+      },
+      "predicate_separate_minus_batch_matches": {
+        "max": 2,
+        "min": -2
+      },
+      "predicate_separate_scored": {
+        "max": 120,
+        "min": 120
+      }
+    },
+    "scenario": "reviewer_1"
+  },
+  {
+    "completed_items": [
+      "m534review_37234666a4cba7b56525bfa4",
+      "m534review_a416c4db948e25b887993b1a",
+      "m534review_df4afb9a1d7a0526c5d74f7f"
+    ],
+    "completions_enumerated": 8,
+    "conclusion_values_reachable": {
+      "any_selective_policy_net_gain_vs_batch": [
+        true
+      ],
+      "any_selective_policy_net_loss_vs_batch": [
+        false
+      ],
+      "m532_separate_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_always_separate_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_cost_risk_aware_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_fixed_margin_0_05_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_stability_aware_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "predicate_separate_vs_batch": [
+        "POSITIVE",
+        "ZERO"
+      ]
+    },
+    "conclusions_invariant_under_completion": {
+      "any_selective_policy_net_gain_vs_batch": true,
+      "any_selective_policy_net_loss_vs_batch": true,
+      "m532_separate_vs_batch_net": true,
+      "m533_always_separate_vs_batch_net": true,
+      "m533_cost_risk_aware_vs_batch_net": true,
+      "m533_fixed_margin_0_05_vs_batch_net": true,
+      "m533_stability_aware_vs_batch_net": true,
+      "predicate_separate_vs_batch": false
+    },
+    "label_status": "REVIEWER_2_INDEPENDENT_UNADJUDICATED",
+    "method": "exhaustive TRUE/FALSE completion of every non-binary or unlabelled item; every completion makes all queries determinate",
+    "metric_bounds": {
+      "m532_always_batch_correct": {
+        "max": 34,
+        "min": 34
+      },
+      "m532_always_batch_scored": {
+        "max": 48,
+        "min": 48
+      },
+      "m532_always_separate_correct": {
+        "max": 38,
+        "min": 38
+      },
+      "m532_always_separate_net_vs_batch": {
+        "max": 4,
+        "min": 4
+      },
+      "m532_always_separate_scored": {
+        "max": 48,
+        "min": 48
+      },
+      "m532_scored_records": {
+        "max": 16,
+        "min": 16
+      },
+      "m533_always_batch_correct": {
+        "max": 16,
+        "min": 16
+      },
+      "m533_always_separate_correct": {
+        "max": 20,
+        "min": 20
+      },
+      "m533_always_separate_net_vs_batch": {
+        "max": 4,
+        "min": 4
+      },
+      "m533_cost_risk_aware_correct": {
+        "max": 18,
+        "min": 18
+      },
+      "m533_cost_risk_aware_net_vs_batch": {
+        "max": 2,
+        "min": 2
+      },
+      "m533_cost_risk_aware_net_vs_separate": {
+        "max": -2,
+        "min": -2
+      },
+      "m533_fixed_margin_0_05_correct": {
+        "max": 19,
+        "min": 19
+      },
+      "m533_fixed_margin_0_05_net_vs_batch": {
+        "max": 3,
+        "min": 3
+      },
+      "m533_fixed_margin_0_05_net_vs_separate": {
+        "max": -1,
+        "min": -1
+      },
+      "m533_scored_observations": {
+        "max": 30,
+        "min": 30
+      },
+      "m533_scored_records": {
+        "max": 10,
+        "min": 10
+      },
+      "m533_stability_aware_correct": {
+        "max": 20,
+        "min": 20
+      },
+      "m533_stability_aware_net_vs_batch": {
+        "max": 4,
+        "min": 4
+      },
+      "m533_stability_aware_net_vs_separate": {
+        "max": 0,
+        "min": 0
+      },
+      "predicate_batch_matches": {
+        "max": 86,
+        "min": 79
+      },
+      "predicate_batch_scored": {
+        "max": 120,
+        "min": 120
+      },
+      "predicate_separate_matches": {
+        "max": 89,
+        "min": 80
+      },
+      "predicate_separate_minus_batch_matches": {
+        "max": 4,
+        "min": 0
+      },
+      "predicate_separate_scored": {
+        "max": 120,
+        "min": 120
+      }
+    },
+    "scenario": "reviewer_2"
+  },
+  {
+    "completed_items": [
+      "m534review_28de6ea9a153e32591346028",
+      "m534review_37234666a4cba7b56525bfa4",
+      "m534review_a416c4db948e25b887993b1a",
+      "m534review_bb4d6ffa52389877c1453259",
+      "m534review_df4afb9a1d7a0526c5d74f7f"
+    ],
+    "completions_enumerated": 32,
+    "conclusion_values_reachable": {
+      "any_selective_policy_net_gain_vs_batch": [
+        true
+      ],
+      "any_selective_policy_net_loss_vs_batch": [
+        false
+      ],
+      "m532_separate_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_always_separate_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_cost_risk_aware_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_fixed_margin_0_05_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_stability_aware_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "predicate_separate_vs_batch": [
+        "NEGATIVE",
+        "POSITIVE"
+      ]
+    },
+    "conclusions_invariant_under_completion": {
+      "any_selective_policy_net_gain_vs_batch": true,
+      "any_selective_policy_net_loss_vs_batch": true,
+      "m532_separate_vs_batch_net": true,
+      "m533_always_separate_vs_batch_net": true,
+      "m533_cost_risk_aware_vs_batch_net": true,
+      "m533_fixed_margin_0_05_vs_batch_net": true,
+      "m533_stability_aware_vs_batch_net": true,
+      "predicate_separate_vs_batch": false
+    },
+    "label_status": "PROVISIONAL_ADJUDICATED_NOT_APPROVED",
+    "method": "exhaustive TRUE/FALSE completion of every non-binary or unlabelled item; every completion makes all queries determinate",
+    "metric_bounds": {
+      "m532_always_batch_correct": {
+        "max": 34,
+        "min": 31
+      },
+      "m532_always_batch_scored": {
+        "max": 48,
+        "min": 48
+      },
+      "m532_always_separate_correct": {
+        "max": 38,
+        "min": 35
+      },
+      "m532_always_separate_net_vs_batch": {
+        "max": 4,
+        "min": 4
+      },
+      "m532_always_separate_scored": {
+        "max": 48,
+        "min": 48
+      },
+      "m532_scored_records": {
+        "max": 16,
+        "min": 16
+      },
+      "m533_always_batch_correct": {
+        "max": 16,
+        "min": 13
+      },
+      "m533_always_separate_correct": {
+        "max": 20,
+        "min": 17
+      },
+      "m533_always_separate_net_vs_batch": {
+        "max": 4,
+        "min": 4
+      },
+      "m533_cost_risk_aware_correct": {
+        "max": 18,
+        "min": 15
+      },
+      "m533_cost_risk_aware_net_vs_batch": {
+        "max": 2,
+        "min": 2
+      },
+      "m533_cost_risk_aware_net_vs_separate": {
+        "max": -2,
+        "min": -2
+      },
+      "m533_fixed_margin_0_05_correct": {
+        "max": 19,
+        "min": 16
+      },
+      "m533_fixed_margin_0_05_net_vs_batch": {
+        "max": 3,
+        "min": 3
+      },
+      "m533_fixed_margin_0_05_net_vs_separate": {
+        "max": -1,
+        "min": -1
+      },
+      "m533_scored_observations": {
+        "max": 30,
+        "min": 30
+      },
+      "m533_scored_records": {
+        "max": 10,
+        "min": 10
+      },
+      "m533_stability_aware_correct": {
+        "max": 20,
+        "min": 17
+      },
+      "m533_stability_aware_net_vs_batch": {
+        "max": 4,
+        "min": 4
+      },
+      "m533_stability_aware_net_vs_separate": {
+        "max": 0,
+        "min": 0
+      },
+      "predicate_batch_matches": {
+        "max": 91,
+        "min": 78
+      },
+      "predicate_batch_scored": {
+        "max": 120,
+        "min": 120
+      },
+      "predicate_separate_matches": {
+        "max": 92,
+        "min": 77
+      },
+      "predicate_separate_minus_batch_matches": {
+        "max": 2,
+        "min": -2
+      },
+      "predicate_separate_scored": {
+        "max": 120,
+        "min": 120
+      }
+    },
+    "scenario": "combined_provisional"
+  },
+  {
+    "completed_items": [
+      "m534review_28de6ea9a153e32591346028",
+      "m534review_37234666a4cba7b56525bfa4",
+      "m534review_a416c4db948e25b887993b1a",
+      "m534review_bb4d6ffa52389877c1453259",
+      "m534review_df4afb9a1d7a0526c5d74f7f"
+    ],
+    "completions_enumerated": 32,
+    "conclusion_values_reachable": {
+      "any_selective_policy_net_gain_vs_batch": [
+        true
+      ],
+      "any_selective_policy_net_loss_vs_batch": [
+        false
+      ],
+      "m532_separate_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_always_separate_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_cost_risk_aware_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_fixed_margin_0_05_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_stability_aware_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "predicate_separate_vs_batch": [
+        "POSITIVE",
+        "ZERO"
+      ]
+    },
+    "conclusions_invariant_under_completion": {
+      "any_selective_policy_net_gain_vs_batch": true,
+      "any_selective_policy_net_loss_vs_batch": true,
+      "m532_separate_vs_batch_net": true,
+      "m533_always_separate_vs_batch_net": true,
+      "m533_cost_risk_aware_vs_batch_net": true,
+      "m533_fixed_margin_0_05_vs_batch_net": true,
+      "m533_stability_aware_vs_batch_net": true,
+      "predicate_separate_vs_batch": false
+    },
+    "label_status": "SENSITIVITY_SCENARIO_NOT_A_LABEL",
+    "method": "exhaustive TRUE/FALSE completion of every non-binary or unlabelled item; every completion makes all queries determinate",
+    "metric_bounds": {
+      "m532_always_batch_correct": {
+        "max": 34,
+        "min": 31
+      },
+      "m532_always_batch_scored": {
+        "max": 48,
+        "min": 48
+      },
+      "m532_always_separate_correct": {
+        "max": 38,
+        "min": 35
+      },
+      "m532_always_separate_net_vs_batch": {
+        "max": 4,
+        "min": 4
+      },
+      "m532_always_separate_scored": {
+        "max": 48,
+        "min": 48
+      },
+      "m532_scored_records": {
+        "max": 16,
+        "min": 16
+      },
+      "m533_always_batch_correct": {
+        "max": 16,
+        "min": 13
+      },
+      "m533_always_separate_correct": {
+        "max": 20,
+        "min": 17
+      },
+      "m533_always_separate_net_vs_batch": {
+        "max": 4,
+        "min": 4
+      },
+      "m533_cost_risk_aware_correct": {
+        "max": 18,
+        "min": 15
+      },
+      "m533_cost_risk_aware_net_vs_batch": {
+        "max": 2,
+        "min": 2
+      },
+      "m533_cost_risk_aware_net_vs_separate": {
+        "max": -2,
+        "min": -2
+      },
+      "m533_fixed_margin_0_05_correct": {
+        "max": 19,
+        "min": 16
+      },
+      "m533_fixed_margin_0_05_net_vs_batch": {
+        "max": 3,
+        "min": 3
+      },
+      "m533_fixed_margin_0_05_net_vs_separate": {
+        "max": -1,
+        "min": -1
+      },
+      "m533_scored_observations": {
+        "max": 30,
+        "min": 30
+      },
+      "m533_scored_records": {
+        "max": 10,
+        "min": 10
+      },
+      "m533_stability_aware_correct": {
+        "max": 20,
+        "min": 17
+      },
+      "m533_stability_aware_net_vs_batch": {
+        "max": 4,
+        "min": 4
+      },
+      "m533_stability_aware_net_vs_separate": {
+        "max": 0,
+        "min": 0
+      },
+      "predicate_batch_matches": {
+        "max": 92,
+        "min": 79
+      },
+      "predicate_batch_scored": {
+        "max": 120,
+        "min": 120
+      },
+      "predicate_separate_matches": {
+        "max": 95,
+        "min": 80
+      },
+      "predicate_separate_minus_batch_matches": {
+        "max": 4,
+        "min": 0
+      },
+      "predicate_separate_scored": {
+        "max": 120,
+        "min": 120
+      }
+    },
+    "scenario": "card_broad_reading_true"
+  },
+  {
+    "completed_items": [
+      "m534review_12f2859a28864e84e041e5d2",
+      "m534review_28de6ea9a153e32591346028",
+      "m534review_37234666a4cba7b56525bfa4",
+      "m534review_4680db1376f00e3719a99fef",
+      "m534review_a416c4db948e25b887993b1a",
+      "m534review_aef4e86fa77f6af3ba217800",
+      "m534review_bb4d6ffa52389877c1453259",
+      "m534review_df4afb9a1d7a0526c5d74f7f"
+    ],
+    "completions_enumerated": 256,
+    "conclusion_values_reachable": {
+      "any_selective_policy_net_gain_vs_batch": [
+        true
+      ],
+      "any_selective_policy_net_loss_vs_batch": [
+        false
+      ],
+      "m532_separate_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_always_separate_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_cost_risk_aware_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_fixed_margin_0_05_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "m533_stability_aware_vs_batch_net": [
+        "POSITIVE"
+      ],
+      "predicate_separate_vs_batch": [
+        "NEGATIVE",
+        "POSITIVE",
+        "ZERO"
+      ]
+    },
+    "conclusions_invariant_under_completion": {
+      "any_selective_policy_net_gain_vs_batch": true,
+      "any_selective_policy_net_loss_vs_batch": true,
+      "m532_separate_vs_batch_net": true,
+      "m533_always_separate_vs_batch_net": true,
+      "m533_cost_risk_aware_vs_batch_net": true,
+      "m533_fixed_margin_0_05_vs_batch_net": true,
+      "m533_stability_aware_vs_batch_net": true,
+      "predicate_separate_vs_batch": false
+    },
+    "label_status": "SENSITIVITY_SCENARIO_NOT_A_LABEL",
+    "method": "exhaustive TRUE/FALSE completion of every non-binary or unlabelled item; every completion makes all queries determinate",
+    "metric_bounds": {
+      "m532_always_batch_correct": {
+        "max": 34,
+        "min": 31
+      },
+      "m532_always_batch_scored": {
+        "max": 48,
+        "min": 48
+      },
+      "m532_always_separate_correct": {
+        "max": 38,
+        "min": 35
+      },
+      "m532_always_separate_net_vs_batch": {
+        "max": 4,
+        "min": 4
+      },
+      "m532_always_separate_scored": {
+        "max": 48,
+        "min": 48
+      },
+      "m532_scored_records": {
+        "max": 16,
+        "min": 16
+      },
+      "m533_always_batch_correct": {
+        "max": 16,
+        "min": 13
+      },
+      "m533_always_separate_correct": {
+        "max": 20,
+        "min": 17
+      },
+      "m533_always_separate_net_vs_batch": {
+        "max": 4,
+        "min": 4
+      },
+      "m533_cost_risk_aware_correct": {
+        "max": 18,
+        "min": 15
+      },
+      "m533_cost_risk_aware_net_vs_batch": {
+        "max": 2,
+        "min": 2
+      },
+      "m533_cost_risk_aware_net_vs_separate": {
+        "max": -2,
+        "min": -2
+      },
+      "m533_fixed_margin_0_05_correct": {
+        "max": 19,
+        "min": 16
+      },
+      "m533_fixed_margin_0_05_net_vs_batch": {
+        "max": 3,
+        "min": 3
+      },
+      "m533_fixed_margin_0_05_net_vs_separate": {
+        "max": -1,
+        "min": -1
+      },
+      "m533_scored_observations": {
+        "max": 30,
+        "min": 30
+      },
+      "m533_scored_records": {
+        "max": 10,
+        "min": 10
+      },
+      "m533_stability_aware_correct": {
+        "max": 20,
+        "min": 17
+      },
+      "m533_stability_aware_net_vs_batch": {
+        "max": 4,
+        "min": 4
+      },
+      "m533_stability_aware_net_vs_separate": {
+        "max": 0,
+        "min": 0
+      },
+      "predicate_batch_matches": {
+        "max": 95,
+        "min": 75
+      },
+      "predicate_batch_scored": {
+        "max": 120,
+        "min": 120
+      },
+      "predicate_separate_matches": {
+        "max": 95,
+        "min": 77
+      },
+      "predicate_separate_minus_batch_matches": {
+        "max": 6,
+        "min": -4
+      },
+      "predicate_separate_scored": {
+        "max": 120,
+        "min": 120
+      }
+    },
+    "scenario": "card_rubric_ambiguity"
+  }
+]

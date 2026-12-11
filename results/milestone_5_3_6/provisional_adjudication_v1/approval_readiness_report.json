@@ -1,0 +1,34 @@
+{
+  "agreement_items_awaiting_confirmation": 26,
+  "approved_gold_ledger_built": false,
+  "approved_gold_ledger_fingerprint": null,
+  "disputed_items_awaiting_approval": 14,
+  "how_to_approve": "python experiments/milestone_5_3_6/run_adjudication.py approve  (interactive terminal only; records hash-chained events in experiments/milestone_5_3_6/approvals/approval_events.jsonl)",
+  "interpretation_sensitive_items_awaiting_confirmation": [
+    "m534review_12f2859a28864e84e041e5d2",
+    "m534review_4680db1376f00e3719a99fef",
+    "m534review_aef4e86fa77f6af3ba217800"
+  ],
+  "items_requiring_human_approval": 40,
+  "label_status_counts": {
+    "ADJUDICATION_SELECTED_PROVISIONAL": 14,
+    "HUMAN_APPROVED": 0,
+    "REVIEWER_AGREEMENT": 26,
+    "UNRESOLVED": 0
+  },
+  "ledger_blockers": [
+    "no validated human approval events exist",
+    "reviewer_1: no reviewer attestation (reviewer identity missing); its judgments cannot be cited as validated submissions",
+    "reviewer_2: no reviewer attestation (reviewer identity missing); its judgments cannot be cited as validated submissions"
+  ],
+  "requirements": [
+    "A human adjudicator reviews each item and explicitly confirms, revises, marks unresolved, or defers it for rubric ambiguity.",
+    "Each decision records a real adjudicator identifier and the actual time of entry.",
+    "AI-drafted text may be adopted only explicitly, and is then recorded as AI_DRAFT_ADOPTED_BY_ADJUDICATOR, never as human-authored.",
+    "The three interpretation-sensitive card items need an explicit statement of how the frozen wording applies; ambiguity keeps them provisional.",
+    "Each reviewer records an attestation with a real identifier before their judgments can be cited as ledger submissions; Reviewer 1 also lacks rationales, which the ledger contract requires and which are not invented."
+  ],
+  "rubric_ambiguities_reported": [],
+  "status": "NO_HUMAN_APPROVALS_RECORDED",
+  "trusted_gold_labels_constructed": false
+}

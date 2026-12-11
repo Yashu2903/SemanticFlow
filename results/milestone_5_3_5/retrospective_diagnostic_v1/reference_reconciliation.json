@@ -1,0 +1,31 @@
+{
+  "comparisons": 1825,
+  "discrepancies": [],
+  "reference_inputs_not_in_repository": [
+    "m532_repeatability_independent_analysis.json (replaced by the durable M5.3.2 session through verify_replay_source_session)",
+    "primary_trial_results(3).csv (replaced by the hash-verified and natively re-derived M5.3.3 v2 primary_trial_results.csv)"
+  ],
+  "reference_members": [
+    "RETROSPECTIVE_HUMAN_LABEL_DIAGNOSTIC_REPORT.md",
+    "m532_predicate_decision_overlay.csv",
+    "m532_query_decision_overlay.csv",
+    "m533_paired_policy_changes.csv",
+    "m533_policy_trial_overlay.csv",
+    "per_record_query_outcomes.csv",
+    "predicate_summary.csv",
+    "query_policy_summary.csv",
+    "semanticflow_m534_retrospective_reproduce.py",
+    "summary.json"
+  ],
+  "reference_package": "experiments/milestone_5_3_5/reference/semanticflow_m534_human_retrospective_diagnostic.zip",
+  "reference_package_extracted_to_disk": false,
+  "reference_package_sha256": "5d158e907a3deba3004325c75527993689e5cf2b6ea36bfb394c8048d3c81176",
+  "reference_reproduction_script_sha256": "65428cdcc2637b9a3297234eb33c1a684bdc4f0f7f1ae7a1cdbf59f79ca70599",
+  "reference_script_executed": false,
+  "row_level_checks": {
+    "m532_predicate_rows": 240,
+    "m532_query_rows": 96,
+    "m533_query_rows": 150
+  },
+  "status": "CONSISTENT"
+}

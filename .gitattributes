@@ -5,6 +5,7 @@ results/milestone_5_3/offline_evidence_acquisition_v1/** -text whitespace=cr-at-
 # Frozen CSV evidence and submitted human review are byte-pinned by manifests.
 results/milestone_5_3_3/** -text whitespace=cr-at-eol
 experiments/milestone_5_3_5/inputs/human_reviewed_labels.csv -text whitespace=cr-at-eol
+results/milestone_5_3_5/** -text whitespace=cr-at-eol
 # M5.3.1 frozen configuration records LF-byte source hashes. Keep those inputs
 # portable on Windows without changing the historical manifests.
 configs/milestone_5_1/workloads.yaml text eol=lf

@@ -1,0 +1,20 @@
+{
+  "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+  "limitations": [
+    "These are unadjudicated human labels from a single submitted sheet with no reviewer identity, rationale, timestamp, second review, or approval event.",
+    "The 16 records were diagnostically selected (disagreement, instability, and a small control sample); they do not represent production traffic.",
+    "Three repeated executions of one record are dependent observations, not three independent records; the record is the independent unit.",
+    "Only 11 of 16 records have determinate query truth; unresolved records are excluded from binary match-rate denominators.",
+    "M5.3.3 policy replays cover 10 reviewed records, of which 6 are scorable.",
+    "M5.3.3 policies are counterfactual replays of recorded M5.3.2 actions, not new executions; selective-policy costs are token-priced replay estimates.",
+    "No policy shows a demonstrated semantic-correctness advantage in the scored subset.",
+    "The findings cannot establish population-level superiority or equivalence.",
+    "Adjudication could materially change the observed results (see label_sensitivity.csv)."
+  ],
+  "not_supported": [
+    "approved-gold accuracy",
+    "statistically established superiority, inferiority, or equivalence",
+    "population error rates or production cost-quality claims",
+    "any prospective M5.3.4 result"
+  ]
+}

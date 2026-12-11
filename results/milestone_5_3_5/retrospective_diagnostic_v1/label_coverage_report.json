@@ -1,0 +1,78 @@
+{
+  "adjudication_records": 0,
+  "binary_review_items": 33,
+  "determinate_query_truth_records": 11,
+  "false_dominant_records_with_non_binary_co_predicates": [
+    "sms_spam:edd2e7d3f20c1da5bcf22c05"
+  ],
+  "inserted_into_approved_gold_ledger": false,
+  "judgment_counts": {
+    "AMBIGUOUS": 7,
+    "FALSE": 19,
+    "TRUE": 14
+  },
+  "judgment_counts_by_dataset": {
+    "amazon_all_beauty": {
+      "AMBIGUOUS": 3,
+      "FALSE": 6,
+      "TRUE": 7
+    },
+    "banking77_queries": {
+      "AMBIGUOUS": 3,
+      "FALSE": 10,
+      "TRUE": 5
+    },
+    "sms_spam": {
+      "AMBIGUOUS": 1,
+      "FALSE": 3,
+      "TRUE": 2
+    }
+  },
+  "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+  "m532_coverage": {
+    "covered_records": 16,
+    "repetitions_per_record": 3,
+    "scored_records": 11
+  },
+  "m533_coverage": {
+    "covered_records": 10,
+    "covered_records_with_determinate_truth": 6,
+    "reason_uncovered": "M5.3.3 replays only its held-out evaluation partition; development-partition records fitted the stability profile and have no policy replay rows",
+    "reviewed_records_by_m533_partition": {
+      "development": 6,
+      "evaluation": 10
+    }
+  },
+  "non_binary_review_items": 7,
+  "query_truth_counts": {
+    "FALSE": 9,
+    "TRUE": 2,
+    "UNRESOLVED": 5
+  },
+  "query_truth_rule": "AND: any FALSE predicate makes the query FALSE; TRUE requires every predicate TRUE; otherwise UNRESOLVED (never silently FALSE)",
+  "rationales_supplied": false,
+  "reviewer_identity_supplied": false,
+  "submitted_judgments": 40,
+  "timestamps_supplied": false,
+  "trusted_gold_labels_constructed": false,
+  "unique_records": 16,
+  "unresolved_query_truth_records": 5,
+  "unresolved_records_and_non_binary_predicates": {
+    "amazon_all_beauty:3473a685decadeeb582704f6": [
+      "beauty_hard_to_use"
+    ],
+    "amazon_all_beauty:86394cec0368ddbb05cc6e80": [
+      "beauty_malfunction"
+    ],
+    "amazon_all_beauty:fcc00364c739b87322cd1aeb": [
+      "beauty_malfunction"
+    ],
+    "banking77_queries:844d512f74d95220db6b6a43": [
+      "banking_card_related",
+      "banking_refund_or_reversal"
+    ],
+    "banking77_queries:b9fd85c3074e70e2db58e0ac": [
+      "banking_unauthorized_activity"
+    ]
+  }
+}

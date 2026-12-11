@@ -1,0 +1,89 @@
+{
+  "experiment_id": "semanticflow-m5.3.5-retrospective-human-label-diagnostic-v1",
+  "frozen_v3_review_source": {
+    "approved_gold_items": 0,
+    "artifact_manifest_sha256": "d816d2b291de0e5fb98955acc55404ce624369d299b554728858b1ada0c86ee3",
+    "blinded_sheet_sha256": "de9d9c56e5294062cb7526e1db2909d02ca7c410d6df562cc6f2d71f1069e88a",
+    "items_fingerprint": "1922f3713a177fd295e59a85a7d917b577f18b2c37a267ea271ef14984d9dbdf",
+    "path": "results/milestone_5_3_4/offline_preparation_v3",
+    "pending_adjudication_ledger_sha256": "76996dde3cb146c7c6b8473d042da94e697c782ae91726e030535d467ef69255",
+    "pending_adjudication_ledger_status": "PENDING_HUMAN_ADJUDICATION",
+    "review_manifest_sha256": "98d2cdc5f9217c947372381f65f5f59b505dc8f06db2afe80b8818ef41ed43d8"
+  },
+  "historical_artifacts_modified": false,
+  "human_review_input": {
+    "adjudication_records": [],
+    "approval_events": [],
+    "bytes": 41980,
+    "content_validated_against_trusted_source_text": true,
+    "judgment_column": "My judgement",
+    "label_status": "HUMAN_REVIEWED_UNADJUDICATED",
+    "matches_frozen_v3_items_fingerprint": true,
+    "path": "experiments/milestone_5_3_5/inputs/human_reviewed_labels.csv",
+    "pinned_sha256": "e0deb14d7b22589c84e3426c372db277f77f34190e3bdc1c8ad48c3b91a19876",
+    "preserved_unchanged": true,
+    "rationale": null,
+    "review_items_fingerprint": "1922f3713a177fd295e59a85a7d917b577f18b2c37a267ea271ef14984d9dbdf",
+    "reviewer_id": null,
+    "sha256": "e0deb14d7b22589c84e3426c372db277f77f34190e3bdc1c8ad48c3b91a19876",
+    "timestamp_utc": null
+  },
+  "m532_evidence": {
+    "authority_anchor_sha256": "83596306621ecd5ad47360defb763a3ef0d9b715f351774723f5521575e123e5",
+    "durable_authority_session_identity": "0c2511b7b8a96c0ae49e20ebf66a07b37e049db5996a7e3fa19c3d0f43fcbef6",
+    "http_attempts": 357,
+    "loader_matches_durable_authority_for_all_trials": true,
+    "path": "results/milestone_5_3_2/repeatability_session_01",
+    "physical_requests": 357,
+    "predicate_comparisons": 261,
+    "records": 32,
+    "replay_loader_session_identity": "9f1a1288604d6afb9b0244491f9d58c0149e32170f2ae89c2eb9482cc8286128",
+    "session_artifact_integrity": {
+      "expected": 9,
+      "matched": 9,
+      "mismatched": []
+    },
+    "source_action_universe_fingerprint": "b25707eed1a005f1450f38420c52140e5ef57f897e2af325e24e7bd53a888d6e",
+    "source_configuration_fingerprint": "055476d8ae133d557d0a41f03bd03f0753d9d28d023de96554b89e51f7c9918f",
+    "source_experiment_id": "semanticflow-m5.3.2-repeatability-v1",
+    "source_token_priced_cost_usd": 0.005265540000000004,
+    "trials": 96
+  },
+  "m533_evidence": {
+    "artifact_manifest_fingerprint": "72e365afffc73f4ffece783be3b56837644cdf52457f37ae7b44c523a060babf",
+    "artifact_manifest_sha256": "f7fa0bdf3611753f9c589baa581a14156c3fefb4154799fa58bfd949b4846352",
+    "development_profile_fingerprint": "904d4e1ee673af710019f4f9b2c9671e20b247ca41274f7487b3d26e22a57a9a",
+    "development_records": 16,
+    "evaluation_records": 16,
+    "experiment_fingerprint": "a0533ba0a392fe3d433eaa442221b9153c57508474f450fc61ebcfa0a88bf700",
+    "experiment_id": "semanticflow-m5.3.3-offline-corrected-v2",
+    "frozen_primary_trial_rows": 240,
+    "generated_artifact_integrity": {
+      "expected": 17,
+      "matched": 17,
+      "mismatched": []
+    },
+    "native_replay_matches_frozen_rows_exactly": true,
+    "native_replay_rows": 240,
+    "path": "results/milestone_5_3_3/offline_analysis_v2",
+    "record_partition_fingerprint": "127cac0f50fa1132219641d5208df156ce2e8fbf42325c621ab89a2f783d900a",
+    "replay_implementation_matches_v2_executed_source": true,
+    "source_artifact_integrity": {
+      "expected": 4,
+      "matched": 4,
+      "mismatched": []
+    },
+    "source_session_identity": "9f1a1288604d6afb9b0244491f9d58c0149e32170f2ae89c2eb9482cc8286128"
+  },
+  "provider_credentials_required": false,
+  "provider_requests_made": 0,
+  "reference_package": {
+    "reference_package": "experiments/milestone_5_3_5/reference/semanticflow_m534_human_retrospective_diagnostic.zip",
+    "reference_package_extracted_to_disk": false,
+    "reference_package_sha256": "5d158e907a3deba3004325c75527993689e5cf2b6ea36bfb394c8048d3c81176",
+    "reference_reproduction_script_sha256": "65428cdcc2637b9a3297234eb33c1a684bdc4f0f7f1ae7a1cdbf59f79ca70599",
+    "reference_script_executed": false,
+    "status": "CONSISTENT"
+  },
+  "schema_version": "m5.3.5-retrospective-diagnostic-v1"
+}

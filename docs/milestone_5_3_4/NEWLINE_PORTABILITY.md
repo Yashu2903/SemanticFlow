@@ -40,3 +40,11 @@ for name, digest in manifest["source_code_sha256"].items():
 ```
 
 The reproduction is offline and makes no provider requests.
+
+## Byte-pinned evidence exception
+
+The M5.3.3 generated CSV evidence and the submitted M5.3.5 human-review CSV use their recorded
+raw-byte SHA-256 values as provenance anchors. They are therefore declared `-text` rather than
+normalized. During integration, each affected file was restored only when its CRLF candidate
+matched the already-recorded manifest hash exactly. No manifest, label value, or review content
+was changed. The pre-restoration Git representation remains available in the parent commit.

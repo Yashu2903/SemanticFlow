@@ -81,3 +81,28 @@ files, and three M5.1 implementation files against their historical SHA-256 valu
 `text eol=lf` rules cover those sixteen paths after each LF candidate was shown to equal its
 already-recorded hash. This is a checkout contract only; the M5.1, M5.3.1, and M5.5.6 manifests
 and evidence remain unchanged.
+
+## Clean-checkout contract for frozen M5.1-M5.3.4 outputs
+
+The frozen M5.1 selection results, M5.3.1 session, M5.3.2 offline analysis and preflight, M5.3.3
+v1/v2 analyses, and M5.3.4 v1-v3 preparations were generated on Windows: JSON and Markdown were
+written with CRLF, CSV and JSONL with LF. Downstream manifests pin those raw bytes, while the Git
+blobs hold LF-normalized text. A Linux checkout therefore produced LF JSON that failed the 327
+recorded CRLF pins covered below (including the pinned M5.3.4 v3 manifest and rubric and the
+M5.3.3 v2 manifest), and a Windows `autocrlf` checkout produced CRLF CSVs that failed their LF pins. The
+earlier `results/milestone_5_3_3/** -text` rule kept the M5.3.3 JSON manifests in their LF blob
+form on every platform, so their CRLF pins failed everywhere.
+
+Extension-scoped rules for exactly those directories now check out JSON/Markdown as CRLF and
+CSV as LF; exact-path rules do the same for the CRLF-pinned
+`docs/milestone_5_3_experimental_design.md` and eleven dataset sidecars pinned by the M5.4
+manifests. Before the rules were added, every tracked file in those directories was checked
+against every SHA-256 recorded for it in a tracked manifest: all JSON/Markdown pins matched only
+the CRLF form and all CSV/JSONL pins matched the LF form, with no conflicting pin. After the
+change, all 729 recorded CRLF pins in the repository hold on Windows, and on a fresh Linux checkout every
+M5.x pin holds while no previously satisfied LF or raw-blob pin regressed.
+`git add --renormalize .` stages no blob change; no manifest or hash was rewritten.
+
+Milestone 1-4 artifacts are not covered: their run manifests pin CRLF bytes, while the later M4.6
+`historical_integrity.json` files pin LF bytes for the same files, so no checkout satisfies both.
+They are left unchanged and documented in [testing and reproducibility](../REPRODUCIBILITY.md).

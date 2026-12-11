@@ -29,9 +29,15 @@ Python 3.11 or newer is required.
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -e ".[dev]"
-pytest -q
+pytest -q -m "not controlled_evidence"
 ruff check .
 ```
+
+That is the public suite CI runs from a clean checkout. Tests marked `controlled_evidence`
+re-derive research results from unpublished historical sessions, raw third-party downloads, or
+restricted adjudication inputs; they run only with `--controlled-evidence` after every input
+verifies against its recorded SHA-256. A green public suite does not reproduce those analyses. See
+[testing and reproducibility](docs/REPRODUCIBILITY.md).
 
 ## Dataset acquisition, preparation, and validation
 

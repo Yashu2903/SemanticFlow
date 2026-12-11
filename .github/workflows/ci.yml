@@ -4,8 +4,25 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
-  test:
+  lint:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install "ruff>=0.9,<1"
+      - run: ruff check .
+
+  public-tests:
+    # Clean-checkout suite. Tests marked controlled_evidence need unpublished historical
+    # sessions, raw third-party downloads, or restricted inputs and are deselected here; they
+    # run only in the controlled workflow described in docs/REPRODUCIBILITY.md.
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
@@ -14,6 +31,19 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -e ".[dev]"
-      - run: pytest -q
-      - run: ruff check .
-
+      - name: Public test suite
+        run: |
+          set -o pipefail
+          pytest -q -m "not controlled_evidence" | tee pytest-public.log
+      - name: Report the public test boundary
+        if: always()
+        run: |
+          {
+            echo "### Public test suite"
+            grep -E "^[0-9]+ (passed|failed)|(passed|failed|error).* in [0-9.]+s" pytest-public.log | tail -n 1 || true
+            echo
+            grep "^controlled evidence:" pytest-public.log || true
+            echo
+            echo "Controlled-evidence reproduction is not run in public CI; a green run does"
+            echo "not reproduce the analyses listed above. See docs/REPRODUCIBILITY.md."
+          } >> "$GITHUB_STEP_SUMMARY"

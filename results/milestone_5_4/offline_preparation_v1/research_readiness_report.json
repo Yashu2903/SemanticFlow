@@ -1,0 +1,110 @@
+{
+  "existing_300_independently_qualified": 0,
+  "existing_300_records": {
+    "exposure_counts": {
+      "CONFIRMED_DEVELOPMENT_EXPOSURE": 110,
+      "UNKNOWN_EXPOSURE": 190
+    },
+    "independently_qualified": 0,
+    "qualification_counts": {
+      "CONFIRMED_EXPOSED": 110,
+      "DIAGNOSTIC_ONLY": 190
+    },
+    "records": 300
+  },
+  "experiment_id": "semanticflow-m5.4-independent-prospective-evaluation-draft-v1",
+  "gates": [
+    {
+      "gate": "candidate holdout sampled and validated",
+      "status": "PASS"
+    },
+    {
+      "gate": "researcher attestation: raw source files were not browsed outside prepared snapshots and the holdout texts have not been inspected",
+      "status": "REQUIRED_NOT_RECORDED"
+    },
+    {
+      "gate": "holdout frozen by recorded decision",
+      "status": "NOT_FROZEN"
+    },
+    {
+      "gate": "rubric v4 calibrated and frozen",
+      "status": "DRAFT_PENDING_CALIBRATION"
+    },
+    {
+      "gate": "two-reviewer calibration completed",
+      "status": "PACKAGE_READY_NOT_STARTED"
+    },
+    {
+      "gate": "sample size adequate at planning assumptions",
+      "status": "PASS"
+    },
+    {
+      "gate": "exploratory pilot executed (discordance check)",
+      "status": "NOT_AUTHORIZED"
+    },
+    {
+      "gate": "protocol frozen",
+      "status": "DRAFT"
+    },
+    {
+      "gate": "live durable event-log integration validated",
+      "status": "NOT_VALIDATED"
+    },
+    {
+      "gate": "exact live authorization with hard spending cap",
+      "status": "ABSENT"
+    },
+    {
+      "gate": "live execution code path",
+      "status": "DISABLED"
+    }
+  ],
+  "historical_m536_gold_ledger": "PROVISIONAL: no human approval events recorded; Reviewer 1 rationales missing",
+  "live_execution_enabled": false,
+  "new_holdout_by_cohort": {
+    "exploratory_pilot": {
+      "exposure_counts": {
+        "VERIFIED_ABSENT_FROM_DOCUMENTED_EXPOSURE": 60
+      },
+      "independently_qualified": 60,
+      "qualification_counts": {
+        "QUALIFIED_FOR_INDEPENDENT_EVALUATION": 60
+      },
+      "records": 60
+    },
+    "representative_confirmatory": {
+      "exposure_counts": {
+        "VERIFIED_ABSENT_FROM_DOCUMENTED_EXPOSURE": 450
+      },
+      "independently_qualified": 450,
+      "qualification_counts": {
+        "QUALIFIED_FOR_INDEPENDENT_EVALUATION": 450
+      },
+      "records": 450
+    },
+    "reviewer_calibration": {
+      "exposure_counts": {
+        "VERIFIED_ABSENT_FROM_DOCUMENTED_EXPOSURE": 60
+      },
+      "independently_qualified": 60,
+      "qualification_counts": {
+        "QUALIFIED_FOR_INDEPENDENT_EVALUATION": 60
+      },
+      "records": 60
+    },
+    "targeted_stress_diagnostic": {
+      "exposure_counts": {
+        "VERIFIED_ABSENT_FROM_DOCUMENTED_EXPOSURE": 150
+      },
+      "independently_qualified": 0,
+      "qualification_counts": {
+        "DIAGNOSTIC_ONLY": 150
+      },
+      "records": 150
+    }
+  },
+  "new_holdout_prepared": true,
+  "new_holdout_required": true,
+  "provider_requests_made": 0,
+  "status": "OFFLINE_PREPARATION_DRAFT_NOT_READY_FOR_LIVE_EXECUTION"
+}

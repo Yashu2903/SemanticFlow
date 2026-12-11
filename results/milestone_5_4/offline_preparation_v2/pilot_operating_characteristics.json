@@ -1,0 +1,366 @@
+{
+  "conservative_alternative_without_larger_pilot": {
+    "assumed_discordance": 0.04870291331009749,
+    "basis": "upper bound a zero-event 60-record pilot can certify",
+    "required_effective_records_no_difference": 1018
+  },
+  "current_60_record_pilot": {
+    "current_rule": "expand if observed discordance > 0.0206, i.e. at least 2 discordant of 60",
+    "exact_bounds_by_observed_count": [
+      {
+        "observed_discordant": 0,
+        "one_sided_95_lower": 0.0,
+        "one_sided_95_upper": 0.04870291331009749,
+        "one_sided_97_5_upper": 0.059629492286166916,
+        "records": 60
+      },
+      {
+        "observed_discordant": 1,
+        "one_sided_95_lower": 0.0008545229269492083,
+        "one_sided_95_upper": 0.07663999493450516,
+        "one_sided_97_5_upper": 0.08939905005748774,
+        "records": 60
+      },
+      {
+        "observed_discordant": 2,
+        "one_sided_95_lower": 0.005954897130241443,
+        "one_sided_95_upper": 0.10123589492416263,
+        "one_sided_97_5_upper": 0.11528104441925269,
+        "records": 60
+      },
+      {
+        "observed_discordant": 3,
+        "one_sided_95_lower": 0.013765157568282893,
+        "one_sided_95_upper": 0.12418721047743664,
+        "one_sided_97_5_upper": 0.1392432467210733,
+        "records": 60
+      },
+      {
+        "observed_discordant": 4,
+        "one_sided_95_lower": 0.023090540791087744,
+        "one_sided_95_upper": 0.14609720545071236,
+        "one_sided_97_5_upper": 0.16198675519772932,
+        "records": 60
+      },
+      {
+        "observed_discordant": 5,
+        "one_sided_95_lower": 0.033410632369750504,
+        "one_sided_95_upper": 0.16726307642509047,
+        "one_sided_97_5_upper": 0.18385778337658654,
+        "records": 60
+      },
+      {
+        "observed_discordant": 6,
+        "one_sided_95_lower": 0.044452967768945584,
+        "one_sided_95_upper": 0.18785738198898388,
+        "one_sided_97_5_upper": 0.20505773670806543,
+        "records": 60
+      }
+    ],
+    "per_workload_zero_event_upper_95": 0.13910834066826516,
+    "records": 60,
+    "records_per_workload": 20,
+    "scenarios": [
+      {
+        "current_size_adequate_at_this_rate": true,
+        "probability_current_rule_allows_current_size": 0.9634552162987368,
+        "probability_current_rule_incorrectly_allows": 0.0,
+        "probability_current_rule_triggers_expansion": 0.03654478370126324,
+        "probability_current_rule_unnecessarily_expands": 0.03654478370126324,
+        "probability_every_workload_shows_zero": 0.7402609576967047,
+        "probability_one_discordant": 0.22319425860203204,
+        "probability_two_or_more_discordant": 0.03654478370126321,
+        "probability_zero_discordant": 0.7402609576967047,
+        "revised_gate_outcome_probabilities": {
+          "MORE_PILOT_EVIDENCE_REQUIRED": 0.9858868000778237,
+          "PROCEED_TO_DESIGN_REVIEW": 0.0,
+          "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.01410467893568025,
+          "STATISTICAL_DESIGN_NOT_SUPPORTED": 8.52098647840556e-06
+        },
+        "true_discordance": 0.005
+      },
+      {
+        "current_size_adequate_at_this_rate": true,
+        "probability_current_rule_allows_current_size": 0.8787667286882084,
+        "probability_current_rule_incorrectly_allows": 0.0,
+        "probability_current_rule_triggers_expansion": 0.12123327131179162,
+        "probability_current_rule_unnecessarily_expands": 0.12123327131179162,
+        "probability_every_workload_shows_zero": 0.5471566423907614,
+        "probability_one_discordant": 0.33161008629744687,
+        "probability_two_or_more_discordant": 0.12123327131179168,
+        "probability_zero_discordant": 0.5471566423907614,
+        "revised_gate_outcome_probabilities": {
+          "MORE_PILOT_EVIDENCE_REQUIRED": 0.9457586653139363,
+          "PROCEED_TO_DESIGN_REVIEW": 0.0,
+          "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.05411343254001563,
+          "STATISTICAL_DESIGN_NOT_SUPPORTED": 0.00012790214602041226
+        },
+        "true_discordance": 0.01
+      },
+      {
+        "current_size_adequate_at_this_rate": false,
+        "probability_current_rule_allows_current_size": 0.6619039296620817,
+        "probability_current_rule_incorrectly_allows": 0.6619039296620817,
+        "probability_current_rule_triggers_expansion": 0.33809607033791833,
+        "probability_current_rule_unnecessarily_expands": 0.0,
+        "probability_every_workload_shows_zero": 0.29755314269212085,
+        "probability_one_discordant": 0.36435078696996087,
+        "probability_two_or_more_discordant": 0.3380960703379184,
+        "probability_zero_discordant": 0.29755314269212074,
+        "revised_gate_outcome_probabilities": {
+          "MORE_PILOT_EVIDENCE_REQUIRED": 0.8106185365885721,
+          "PROCEED_TO_DESIGN_REVIEW": 0.0,
+          "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.18757660208620355,
+          "STATISTICAL_DESIGN_NOT_SUPPORTED": 0.0018048613251854958
+        },
+        "true_discordance": 0.02
+      },
+      {
+        "current_size_adequate_at_this_rate": false,
+        "probability_current_rule_allows_current_size": 0.4592107971028674,
+        "probability_current_rule_incorrectly_allows": 0.4592107971028674,
+        "probability_current_rule_triggers_expansion": 0.5407892028971326,
+        "probability_current_rule_unnecessarily_expands": 0.0,
+        "probability_every_workload_shows_zero": 0.16080666902157684,
+        "probability_one_discordant": 0.2984041280812906,
+        "probability_two_or_more_discordant": 0.5407892028971326,
+        "probability_zero_discordant": 0.16080666902157686,
+        "revised_gate_outcome_probabilities": {
+          "MORE_PILOT_EVIDENCE_REQUIRED": 0.643790670142818,
+          "PROCEED_TO_DESIGN_REVIEW": 0.0,
+          "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.34811829771665215,
+          "STATISTICAL_DESIGN_NOT_SUPPORTED": 0.008091032140474642
+        },
+        "true_discordance": 0.03
+      },
+      {
+        "current_size_adequate_at_this_rate": false,
+        "probability_current_rule_allows_current_size": 0.1915533747352286,
+        "probability_current_rule_incorrectly_allows": 0.1915533747352286,
+        "probability_current_rule_triggers_expansion": 0.8084466252647714,
+        "probability_current_rule_unnecessarily_expands": 0.0,
+        "probability_every_workload_shows_zero": 0.04606979898695207,
+        "probability_one_discordant": 0.1454835757482765,
+        "probability_two_or_more_discordant": 0.8084466252647714,
+        "probability_zero_discordant": 0.04606979898695208,
+        "revised_gate_outcome_probabilities": {
+          "MORE_PILOT_EVIDENCE_REQUIRED": 0.3446939807860318,
+          "PROCEED_TO_DESIGN_REVIEW": 0.0,
+          "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.6061350511216131,
+          "STATISTICAL_DESIGN_NOT_SUPPORTED": 0.0491709680922732
+        },
+        "true_discordance": 0.05
+      },
+      {
+        "current_size_adequate_at_this_rate": false,
+        "probability_current_rule_allows_current_size": 0.013777078966011214,
+        "probability_current_rule_incorrectly_allows": 0.013777078966011214,
+        "probability_current_rule_triggers_expansion": 0.9862229210339888,
+        "probability_current_rule_unnecessarily_expands": 0.0,
+        "probability_every_workload_shows_zero": 0.0017970102999144296,
+        "probability_one_discordant": 0.011980068666096758,
+        "probability_two_or_more_discordant": 0.9862229210339888,
+        "probability_zero_discordant": 0.0017970102999144305,
+        "revised_gate_outcome_probabilities": {
+          "MORE_PILOT_EVIDENCE_REQUIRED": 0.04039945377955771,
+          "PROCEED_TO_DESIGN_REVIEW": 0.0,
+          "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.5736242272282688,
+          "STATISTICAL_DESIGN_NOT_SUPPORTED": 0.3859763189920198
+        },
+        "true_discordance": 0.1
+      }
+    ]
+  },
+  "current_rule_assessment": "With 60 records the v1 rule expand if observed discordance > 0.0206, i.e. at least 2 discordant of 60. Zero or one discordant record leaves exact one-sided 95% upper bounds of 0.0487 and 0.0766, above the 0.0133 the planned cohort supports, so allowing the current size on such counts is not justified. At a true 2% discordance (inadequate design) it still allows the current size with probability 0.662.",
+  "pilot_size_for_80pct_probability_of_proceed": {
+    "0.00167": {
+      "adverse_1_to_3": 1290,
+      "neutral": 360
+    },
+    "0.00250": {
+      "adverse_1_to_3": 2190,
+      "neutral": 480
+    },
+    "0.00500": {
+      "adverse_1_to_3": null,
+      "neutral": 900
+    }
+  },
+  "planned_design_supported_discordance": {
+    "adverse_1_to_3": 0.006013183593750001,
+    "neutral_1_to_1": 0.013311767578125001
+  },
+  "quantity": "record-level decision discordance of cost_risk_aware versus always_separate on the same observed actions (needs no human labels)",
+  "recommended_pilot_operating_characteristics": {
+    "current_rule": "expand if observed discordance > 0.0206, i.e. at least 8 discordant of 360",
+    "exact_bounds_by_observed_count": [
+      {
+        "observed_discordant": 0,
+        "one_sided_95_lower": 0.0,
+        "one_sided_95_upper": 0.008286950875235653,
+        "one_sided_97_5_upper": 0.010194566882012406,
+        "records": 360
+      },
+      {
+        "observed_discordant": 1,
+        "one_sided_95_lower": 0.0001424712233100145,
+        "one_sided_95_upper": 0.013109079419950043,
+        "one_sided_97_5_upper": 0.015378874001262349,
+        "records": 360
+      },
+      {
+        "observed_discordant": 2,
+        "one_sided_95_lower": 0.0009880008825040587,
+        "one_sided_95_upper": 0.017384265586503217,
+        "one_sided_97_5_upper": 0.01992347559988416,
+        "records": 360
+      },
+      {
+        "observed_discordant": 3,
+        "one_sided_95_lower": 0.002275107160200518,
+        "one_sided_95_upper": 0.0213961050045094,
+        "one_sided_97_5_upper": 0.024159142212782536,
+        "records": 360
+      },
+      {
+        "observed_discordant": 4,
+        "one_sided_95_lower": 0.003803978986951506,
+        "one_sided_95_upper": 0.025244874406884936,
+        "one_sided_97_5_upper": 0.02820304836194925,
+        "records": 360
+      },
+      {
+        "observed_discordant": 5,
+        "one_sided_95_lower": 0.005488152883678543,
+        "one_sided_95_upper": 0.028979724822427333,
+        "one_sided_97_5_upper": 0.03211275835643648,
+        "records": 360
+      },
+      {
+        "observed_discordant": 6,
+        "one_sided_95_lower": 0.0072825991089853215,
+        "one_sided_95_upper": 0.0326290691901133,
+        "one_sided_97_5_upper": 0.03592161070158838,
+        "records": 360
+      }
+    ],
+    "per_workload_zero_event_upper_95": 0.024655401055656376,
+    "records": 360,
+    "records_per_workload": 120,
+    "scenarios": [
+      {
+        "current_size_adequate_at_this_rate": true,
+        "probability_current_rule_allows_current_size": 0.9994642314569303,
+        "probability_current_rule_incorrectly_allows": 0.0,
+        "probability_current_rule_triggers_expansion": 0.0005357685430696923,
+        "probability_current_rule_unnecessarily_expands": 0.0005357685430696923,
+        "probability_every_workload_shows_zero": 0.16455423674261888,
+        "probability_one_discordant": 0.29768605641877105,
+        "probability_two_or_more_discordant": 0.5377597068386102,
+        "probability_zero_discordant": 0.16455423674261882,
+        "revised_gate_outcome_probabilities": {
+          "MORE_PILOT_EVIDENCE_REQUIRED": 0.536644761811657,
+          "PROCEED_TO_DESIGN_REVIEW": 0.4622402931613907,
+          "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.00111494502674999,
+          "STATISTICAL_DESIGN_NOT_SUPPORTED": 0.0
+        },
+        "true_discordance": 0.005
+      },
+      {
+        "current_size_adequate_at_this_rate": true,
+        "probability_current_rule_allows_current_size": 0.9699338046812164,
+        "probability_current_rule_incorrectly_allows": 0.0,
+        "probability_current_rule_triggers_expansion": 0.03006619531878363,
+        "probability_current_rule_unnecessarily_expands": 0.03006619531878363,
+        "probability_every_workload_shows_zero": 0.026833050939885753,
+        "probability_one_discordant": 0.09757473069048159,
+        "probability_two_or_more_discordant": 0.8755922183696326,
+        "probability_zero_discordant": 0.026833050939885767,
+        "revised_gate_outcome_probabilities": {
+          "MORE_PILOT_EVIDENCE_REQUIRED": 0.8524127639948081,
+          "PROCEED_TO_DESIGN_REVIEW": 0.12440778163036756,
+          "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.023179454300095555,
+          "STATISTICAL_DESIGN_NOT_SUPPORTED": 7.441486478202973e-11
+        },
+        "true_discordance": 0.01
+      },
+      {
+        "current_size_adequate_at_this_rate": false,
+        "probability_current_rule_allows_current_size": 0.5686444691406788,
+        "probability_current_rule_incorrectly_allows": 0.5686444691406788,
+        "probability_current_rule_triggers_expansion": 0.4313555308593212,
+        "probability_current_rule_unnecessarily_expands": 0.0,
+        "probability_every_workload_shows_zero": 0.000694044391846131,
+        "probability_one_discordant": 0.005099101654379104,
+        "probability_two_or_more_discordant": 0.9942068539537747,
+        "probability_zero_discordant": 0.0006940443918461311,
+        "revised_gate_outcome_probabilities": {
+          "MORE_PILOT_EVIDENCE_REQUIRED": 0.6967164374590805,
+          "PROCEED_TO_DESIGN_REVIEW": 0.005793146046225248,
+          "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.2974899656824803,
+          "STATISTICAL_DESIGN_NOT_SUPPORTED": 4.508117490266087e-07
+        },
+        "true_discordance": 0.02
+      },
+      {
+        "current_size_adequate_at_this_rate": false,
+        "probability_current_rule_allows_current_size": 0.1525860596142029,
+        "probability_current_rule_incorrectly_allows": 0.1525860596142029,
+        "probability_current_rule_triggers_expansion": 0.8474139403857971,
+        "probability_current_rule_unnecessarily_expands": 0.0,
+        "probability_every_workload_shows_zero": 1.729116821711656e-05,
+        "probability_one_discordant": 0.00019252022344828427,
+        "probability_two_or_more_discordant": 0.9997901886083346,
+        "probability_zero_discordant": 1.7291168217116578e-05,
+        "revised_gate_outcome_probabilities": {
+          "MORE_PILOT_EVIDENCE_REQUIRED": 0.2755154440212635,
+          "PROCEED_TO_DESIGN_REVIEW": 0.00020981139166540114,
+          "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.7242262985082002,
+          "STATISTICAL_DESIGN_NOT_SUPPORTED": 4.844607822469053e-05
+        },
+        "true_discordance": 0.03
+      },
+      {
+        "current_size_adequate_at_this_rate": false,
+        "probability_current_rule_allows_current_size": 0.002409838442964496,
+        "probability_current_rule_incorrectly_allows": 0.002409838442964496,
+        "probability_current_rule_triggers_expansion": 0.9975901615570355,
+        "probability_current_rule_unnecessarily_expands": 0.0,
+        "probability_every_workload_shows_zero": 9.56088080686244e-09,
+        "probability_one_discordant": 1.8115353107737082e-07,
+        "probability_two_or_more_discordant": 0.9999998092855882,
+        "probability_zero_discordant": 9.56088080686244e-09,
+        "revised_gate_outcome_probabilities": {
+          "MORE_PILOT_EVIDENCE_REQUIRED": 0.00918354014199169,
+          "PROCEED_TO_DESIGN_REVIEW": 1.90714411884234e-07,
+          "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.982231789775361,
+          "STATISTICAL_DESIGN_NOT_SUPPORTED": 0.008584479367172585
+        },
+        "true_discordance": 0.05
+      },
+      {
+        "current_size_adequate_at_this_rate": false,
+        "probability_current_rule_allows_current_size": 1.247874137355609e-09,
+        "probability_current_rule_incorrectly_allows": 1.247874137355609e-09,
+        "probability_current_rule_triggers_expansion": 0.9999999987521259,
+        "probability_current_rule_unnecessarily_expands": 0.0,
+        "probability_every_workload_shows_zero": 3.367467385175968e-17,
+        "probability_one_discordant": 1.346986954070226e-15,
+        "probability_two_or_more_discordant": 0.9999999999999987,
+        "probability_zero_discordant": 3.3674673851759676e-17,
+        "revised_gate_outcome_probabilities": {
+          "MORE_PILOT_EVIDENCE_REQUIRED": 1.7492315586024142e-08,
+          "PROCEED_TO_DESIGN_REVIEW": 0.0,
+          "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.21243739162775127,
+          "STATISTICAL_DESIGN_NOT_SUPPORTED": 0.7875625908776347
+        },
+        "true_discordance": 0.1
+      }
+    ]
+  },
+  "recommended_separately_sampled_pilot_records": 360,
+  "repeated_observations": "one execution per pilot record; the record is the unit. Any repetition sub-study is reported separately and never counted as additional records.",
+  "schema_version": "m5.4.1-pilot-operating-characteristics-v1",
+  "sixty_records_can_reach_proceed": false,
+  "workload_stratification": "20 records per workload; a zero-event workload has an exact one-sided 95% upper bound of 0.1391, so workload-level adequacy cannot be shown by the pilot; workload lower bounds only detect clear excess."
+}

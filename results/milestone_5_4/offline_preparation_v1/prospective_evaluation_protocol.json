@@ -1,0 +1,163 @@
+{
+  "abstentions": "A policy abstention counts as incorrect in the primary analysis and is reported separately; a sensitivity analysis excludes abstained records for every policy.",
+  "cohorts": {
+    "exploratory_pilot": "exploratory only; estimates discordance; never pooled",
+    "representative_confirmatory": "confirmatory; the only cohort for the primary hypothesis",
+    "reviewer_calibration": "reviewer calibration only; never executed or evaluated",
+    "targeted_stress_diagnostic": "diagnostic only; analysed separately; never pooled"
+  },
+  "confidence_intervals": {
+    "iterations": 10000,
+    "method": "record bootstrap stratified by workload",
+    "seed": 54002,
+    "unit": "record"
+  },
+  "data": {
+    "holdout_fingerprint": "829d538a88bd34834b3038f5fb1855c6d3313a4540914708b636c51393e930c6",
+    "sampling_procedure_fingerprint": "f63178435ae4d87cf88c9de21ec5f4319286f2db729b45ea2a4cc200f4e0b344"
+  },
+  "development_profile": {
+    "development_profile_fingerprint": "904d4e1ee673af710019f4f9b2c9671e20b247ca41274f7487b3d26e22a57a9a",
+    "experiment_fingerprint": "a0533ba0a392fe3d433eaa442221b9153c57508474f450fc61ebcfa0a88bf700",
+    "refit_on_holdout": false,
+    "source": "results/milestone_5_3_3/offline_analysis_v2/frozen_experiment_config.json"
+  },
+  "execution_order": "records interleaved by a seeded shuffle (seed 54002); batch-first versus separate-first alternates by record to balance order and drift",
+  "experiment_id": "semanticflow-m5.4-independent-prospective-evaluation-draft-v1",
+  "human_labels": {
+    "adjudication": "hash-chained human approval log; no automatic approval",
+    "metadata": "reviewer ID, submission time, judgment, rationale per item",
+    "reviewers": "two independent blinded reviewers per item",
+    "rubric": "m5.4-semantic-rubric-v4-draft",
+    "rubric_fingerprint": "47b314484a9e3631cafd492e30aa299c46e95b2942b290e06a532dd14c9205df",
+    "rubric_status_required": "FROZEN by a recorded human decision after calibration"
+  },
+  "live_execution_enabled": false,
+  "metrics": {
+    "primary_correctness": "record-level query correctness vs frozen human query truth",
+    "primary_cost": "token-priced cost per record from provider-reported tokens",
+    "risk_and_tail": [
+      "90% CVaR of per-record cost",
+      "maximum per-record cost",
+      "false negatives among human-positive queries",
+      "worst-workload error rate",
+      "share of errors concentrated in the five highest-error records"
+    ],
+    "secondary": [
+      "physical requests per record",
+      "input and output tokens per record",
+      "predicate-level accuracy, precision, recall",
+      "false-negative and false-positive query counts",
+      "errors corrected and introduced relative to always_batch and always_separate",
+      "latency per record where recorded (descriptive)"
+    ]
+  },
+  "multiplicity": "secondary comparisons are descriptive with Holm-adjusted p-values",
+  "no_tuning_on_holdout": true,
+  "paired_comparisons": "Every comparison pairs identical records; errors corrected = comparator wrong and policy right; errors introduced = comparator right and policy wrong.",
+  "policies": [
+    {
+      "margin": null,
+      "max_verifications": 0,
+      "minimum_ordinal_score": 0.0,
+      "mode": "always_batch",
+      "name": "always_batch",
+      "role": "baseline",
+      "use_cost": false,
+      "use_query_impact": false,
+      "use_stability": false,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    },
+    {
+      "margin": null,
+      "max_verifications": null,
+      "minimum_ordinal_score": 0.0,
+      "mode": "always_separate",
+      "name": "always_separate",
+      "role": "baseline_reference",
+      "use_cost": false,
+      "use_query_impact": false,
+      "use_stability": false,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    },
+    {
+      "margin": 0.05,
+      "max_verifications": 2,
+      "minimum_ordinal_score": 0.0,
+      "mode": "selective",
+      "name": "fixed_margin_0_05",
+      "role": "baseline_selective",
+      "use_cost": false,
+      "use_query_impact": false,
+      "use_stability": false,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    },
+    {
+      "margin": 0.1,
+      "max_verifications": 2,
+      "minimum_ordinal_score": 0.0,
+      "mode": "selective",
+      "name": "stability_aware",
+      "role": "adaptive_secondary",
+      "use_cost": false,
+      "use_query_impact": true,
+      "use_stability": true,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    },
+    {
+      "margin": 0.1,
+      "max_verifications": 2,
+      "minimum_ordinal_score": 0.6,
+      "mode": "selective",
+      "name": "cost_risk_aware",
+      "role": "adaptive_primary",
+      "use_cost": true,
+      "use_query_impact": true,
+      "use_stability": true,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    }
+  ],
+  "policy_implementation": "unchanged M5.3.3 replay (m533_stability.replay_policies) over observed batch and separate actions; development profile frozen from M5.3.3 and never refit",
+  "policy_specification_fingerprint": "5b12ad879100ee895c97d059ccfe0e1ff83f1fa4436fba5604cf8bcb4eb46b6b",
+  "primary_hypothesis": {
+    "co_primary_endpoints": [
+      {
+        "estimand": "P(correct | cost_risk_aware) - P(correct | always_separate) over representative records with determinate human query truth",
+        "interval": "Tango score interval for paired proportions; record bootstrap stratified by workload as sensitivity",
+        "name": "correctness_non_inferiority",
+        "test": "paired difference, one-sided lower 97.5% bound > -margin"
+      },
+      {
+        "estimand": "mean cost per record (cost_risk_aware) / mean cost per record (always_separate)",
+        "name": "cost_reduction",
+        "test": "upper 95% record-bootstrap bound of the ratio < 1"
+      }
+    ],
+    "stated_before_execution": true,
+    "statement": "On the representative confirmatory cohort, cost_risk_aware is non-inferior to always_separate in record-level query correctness against frozen human labels (margin 0.02) AND has lower mean token-priced cost per record than always_separate.",
+    "success": "both co-primary endpoints met (intersection-union; no alpha split)"
+  },
+  "protocol_fingerprint": "10744aad8354a38c572a7426b95de012bb34309c55e325f7717ad71ca7fca07c",
+  "repetition_protocol": "one execution per authorized action; the record is the unit; any repeatability sub-study is exploratory and separate",
+  "research_question": "Can selective verification and semantic execution optimization reduce LLM execution cost while preserving semantic correctness on independently evaluated records?",
+  "sample_size": {
+    "design_sufficient_at_planning_values": true,
+    "planned_effective_records_after_unresolved": 405,
+    "planned_representative_records": 450,
+    "pre_registered_decision_rule": "If the exploratory pilot shows policy decision discordance above 0.0206, the representative cohort must be enlarged before the protocol is frozen; the rule uses model decisions only, never human labels or correctness.",
+    "records_required_at_planning_values": 393
+  },
+  "schema_version": "m5.4-prospective-protocol-draft-v1",
+  "secondary_hypotheses": [
+    "Correctness of every policy versus always_batch: errors corrected, errors introduced, net change (descriptive; superiority not powered).",
+    "stability_aware and fixed_margin_0_05 versus always_separate on the same endpoints.",
+    "Request and token counts per record by policy."
+  ],
+  "status": "DRAFT_NOT_FROZEN_NOT_AUTHORIZED",
+  "unresolved_labels": "Records whose three-valued AND query truth is UNRESOLVED are excluded from correctness denominators and reported as coverage; best- and worst-case completions bound their effect. AMBIGUOUS is never treated as FALSE."
+}

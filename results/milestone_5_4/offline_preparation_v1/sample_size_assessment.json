@@ -1,0 +1,181 @@
+{
+  "cost": {
+    "caveat": "diagnostically selected M5.3.3 evaluation records; replayed costs",
+    "mean_cost_always_separate_usd": 2.6103e-05,
+    "mean_cost_cost_risk_aware_usd": 1.8153625e-05,
+    "mean_relative_change": -0.3045387503352105,
+    "records": 16,
+    "records_for_95pct_half_width_of_5pct_of_separate_cost": 333,
+    "records_to_detect_mean_reduction_at_power": 19,
+    "sd_record_cost_difference_usd": 1.2141970880354434e-05,
+    "source": "results/milestone_5_3_3/offline_analysis_v2/primary_trial_results.csv"
+  },
+  "cost_assessment": "Detecting the cost reduction needs about 19 records; estimating it to within +/-5% of separate-execution cost needs about 333. The planned 405 effective representative records cover both, but the precision target has little slack.",
+  "design_sufficient_at_planning_values": true,
+  "detectable_margin_at_planned_n": {
+    "0.0025": 0.006960594436065746,
+    "0.01": 0.013921188872131491,
+    "0.02": 0.019687534107325766,
+    "0.05": 0.031128724645699643
+  },
+  "grid": [
+    {
+      "discordance": 0.0025,
+      "margin": 0.01,
+      "planned_design_sufficient": true,
+      "records_required": 197,
+      "records_required_after_unresolved_inflation": 219
+    },
+    {
+      "discordance": 0.0025,
+      "margin": 0.02,
+      "planned_design_sufficient": true,
+      "records_required": 50,
+      "records_required_after_unresolved_inflation": 56
+    },
+    {
+      "discordance": 0.0025,
+      "margin": 0.03,
+      "planned_design_sufficient": true,
+      "records_required": 22,
+      "records_required_after_unresolved_inflation": 25
+    },
+    {
+      "discordance": 0.007324,
+      "margin": 0.01,
+      "planned_design_sufficient": false,
+      "records_required": 575,
+      "records_required_after_unresolved_inflation": 639
+    },
+    {
+      "discordance": 0.007324,
+      "margin": 0.02,
+      "planned_design_sufficient": true,
+      "records_required": 144,
+      "records_required_after_unresolved_inflation": 160
+    },
+    {
+      "discordance": 0.007324,
+      "margin": 0.03,
+      "planned_design_sufficient": true,
+      "records_required": 64,
+      "records_required_after_unresolved_inflation": 72
+    },
+    {
+      "discordance": 0.01,
+      "margin": 0.01,
+      "planned_design_sufficient": false,
+      "records_required": 785,
+      "records_required_after_unresolved_inflation": 873
+    },
+    {
+      "discordance": 0.01,
+      "margin": 0.02,
+      "planned_design_sufficient": true,
+      "records_required": 197,
+      "records_required_after_unresolved_inflation": 219
+    },
+    {
+      "discordance": 0.01,
+      "margin": 0.03,
+      "planned_design_sufficient": true,
+      "records_required": 88,
+      "records_required_after_unresolved_inflation": 98
+    },
+    {
+      "discordance": 0.02,
+      "margin": 0.01,
+      "planned_design_sufficient": false,
+      "records_required": 1570,
+      "records_required_after_unresolved_inflation": 1745
+    },
+    {
+      "discordance": 0.02,
+      "margin": 0.02,
+      "planned_design_sufficient": true,
+      "records_required": 393,
+      "records_required_after_unresolved_inflation": 437
+    },
+    {
+      "discordance": 0.02,
+      "margin": 0.03,
+      "planned_design_sufficient": true,
+      "records_required": 175,
+      "records_required_after_unresolved_inflation": 195
+    },
+    {
+      "discordance": 0.05,
+      "margin": 0.01,
+      "planned_design_sufficient": false,
+      "records_required": 3925,
+      "records_required_after_unresolved_inflation": 4362
+    },
+    {
+      "discordance": 0.05,
+      "margin": 0.02,
+      "planned_design_sufficient": false,
+      "records_required": 982,
+      "records_required_after_unresolved_inflation": 1092
+    },
+    {
+      "discordance": 0.05,
+      "margin": 0.03,
+      "planned_design_sufficient": false,
+      "records_required": 437,
+      "records_required_after_unresolved_inflation": 486
+    }
+  ],
+  "maximum_discordance_supported_by_design": 0.020639888172962917,
+  "per_workload": {
+    "detectable_margin_at_planning_discordance": 0.034099809349633414,
+    "effective_records": 135,
+    "role": "secondary, descriptive; the primary test pools workloads with stratification"
+  },
+  "planned_effective_records_after_unresolved": 405,
+  "planned_representative_records": 450,
+  "planning_discordance": 0.02,
+  "planning_discordance_rationale": "about 2.7 times the Wilson 95% upper bound of representative Stage D decision discordance, to allow for new records, new labels, and run-to-run instability",
+  "planning_evidence": {
+    "caveat": "Model-versus-model decision changes from one execution, not human-label correctness; a policy's correctness discordance cannot exceed its decision discordance on the same observations. Records belong to the exposed M5.1 snapshot and are used only as planning evidence.",
+    "per_workload": {
+      "m51_banking_card_unauthorized_refund": {
+        "batch_vs_separate_changed_decisions": 1,
+        "model_positive_queries": 3,
+        "records": 400
+      },
+      "m51_beauty_failure_usability": {
+        "batch_vs_separate_changed_decisions": 2,
+        "model_positive_queries": 22,
+        "records": 400
+      },
+      "m51_sms_prize_urgency_contact": {
+        "batch_vs_separate_changed_decisions": 0,
+        "model_positive_queries": 11,
+        "records": 400
+      }
+    },
+    "pooled_changed_decisions": 3,
+    "pooled_discordance": 0.0025,
+    "pooled_discordance_wilson_95_upper": 0.007324463700332475,
+    "pooled_model_positive_rate": 0.03,
+    "pooled_records": 1200,
+    "population": "M5.1 Stage D: 400 uniformly sampled held-out records per workload",
+    "sha256": "39aaa46f2793d93765cc1620376e48ea7118870190a5a192fbe3f29d0a5d3cab",
+    "source": "results/milestone_5_1/stage_d_results/query_level_agreement.csv"
+  },
+  "planning_unresolved_label_rate": 0.1,
+  "positive_query_precision": {
+    "assessment": "Too few positives for precise recall; recall and false-negative behaviour are studied descriptively and in the enriched stress cohort, never pooled.",
+    "expected_model_positive_queries_in_representative_cohort": 13.5
+  },
+  "pre_registered_decision_rule": "If the exploratory pilot shows policy decision discordance above 0.0206, the representative cohort must be enlarged before the protocol is frozen; the rule uses model decisions only, never human labels or correctness.",
+  "primary_test": "paired non-inferiority of cost_risk_aware versus always_separate in record-level query correctness, margin 0.02, one-sided alpha 0.025, power 0.8",
+  "prior_plan_not_assumed_sufficient": "The earlier 300-record plan was not reused as a sample size; this analysis derives the requirement independently.",
+  "records_required_at_planning_values": 393,
+  "superiority_over_batch": {
+    "assessment": "Not testable: at representative discordance the expected number of records on which policies differ is about one or two, so correctness superiority (or inferiority) cannot be established with any feasible sample. Reported descriptively only.",
+    "expected_discordant_records_at_observed_rate": 1.0125
+  },
+  "unit_of_analysis": "record (one execution per action; repetitions are not units)",
+  "zero_adverse_discordance_upper_bound_97_5pct": 0.009066989017641913
+}

@@ -1,0 +1,30 @@
+{
+  "dataset_guidance_extended": [
+    "amazon_all_beauty",
+    "banking77_queries"
+  ],
+  "from": "m5.3.4-semantic-rubric-v3",
+  "model_prompt_identity_changed": false,
+  "notable_semantic_decisions": [
+    "Card fees, extra cards, and card or card-funded top-ups count as card-related (TRUE): the 'including' list is illustrative. This matches Reviewer 2's reading of the three disputed v3 card items, but the historical labels are not changed.",
+    "An unrecognized payment with no stated method is FALSE for card_related: card involvement is not entailed.",
+    "Breakage during use is a malfunction, not a usability difficulty.",
+    "Observed short wear is a malfunction; disliked appearance is not."
+  ],
+  "predicate_instruction_changes": [],
+  "predicates_with_case_rules": [
+    "beauty_hard_to_use",
+    "beauty_malfunction",
+    "banking_card_related"
+  ],
+  "query_semantics_changed": false,
+  "to": "m5.4-semantic-rubric-v4-draft",
+  "unchanged_predicates": [
+    "banking_refund_or_reversal",
+    "banking_unauthorized_activity",
+    "sms_contact_action",
+    "sms_prize_or_reward",
+    "sms_urgency_pressure"
+  ],
+  "v3_rubric_file_unchanged": true
+}

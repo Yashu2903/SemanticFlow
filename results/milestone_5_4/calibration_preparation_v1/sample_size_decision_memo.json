@@ -1,0 +1,1019 @@
+{
+  "common_constraints": [
+    "the choice is recorded by the researcher before any confirmatory outcome is analysed (A4)",
+    "no option changes the frozen candidate holdout in place; any new records need a new versioned snapshot",
+    "pilot records are never pooled into the confirmatory analysis",
+    "workload-stratified design; not weighted to real-world traffic"
+  ],
+  "method": {
+    "cross_check_against_v2_at_450": {
+      "d_1pct_adverse_1_to_3": true,
+      "d_1pct_neutral": true,
+      "d_2pct_neutral": true,
+      "stage_d_point_neutral": true,
+      "stage_d_upper_adverse_1_to_3": true,
+      "stage_d_upper_all_adverse": true,
+      "stage_d_upper_neutral": true
+    },
+    "non_inferiority_margin": 0.02,
+    "power": "exact enumeration (m541_statistics.PowerFunction.recruited); reused, not new",
+    "scenario_basis": "Stage D decision discordance of cost_risk_aware versus always_separate (2/1,200; exact 97.5% upper bound 0.0060) bounds correctness discordance from above. Its direction is unidentified, so neutral, 1:3 adverse, and all-adverse splits are assumptions. It is not human-grounded correctness evidence.",
+    "target_power": 0.8,
+    "test": "one-sided Tango score test at delta0 = -0.02 (M5.4.1, validated)",
+    "unresolved_rates": [
+      0.1,
+      0.2
+    ]
+  },
+  "options": [
+    {
+      "assumed_unresolved_label_rate": 0.1,
+      "confirmatory_claim_possible": true,
+      "expected_effective_records": 405.0,
+      "expected_effective_records_at_20pct_unresolved": 360.0,
+      "human_labeling": {
+        "illustrative_hours_two_reviewers_combined": {
+          "at_0.5_minutes_per_judgment_ASSUMPTION": 29.3,
+          "at_1.0_minutes_per_judgment_ASSUMPTION": 58.7
+        },
+        "representative": {
+          "independent_judgments_two_reviewers": 2400,
+          "predicate_items": 1200,
+          "records": 450
+        },
+        "reviewer_calibration": {
+          "independent_judgments": 320,
+          "predicate_items": 160
+        },
+        "targeted_stress_diagnostic": {
+          "independent_judgments": 800,
+          "predicate_items": 400
+        },
+        "total_independent_judgments": 3520
+      },
+      "maximum_supported_discordance_80pct_power_at_10pct_unresolved": {
+        "adverse_1_to_3": 0.0059875488281250005,
+        "all_adverse": 0.00379150390625,
+        "neutral_1_to_1": 0.013001708984375
+      },
+      "name": "Retain 450 representative records",
+      "option": "A",
+      "paired_noninferiority_power": [
+        {
+          "discordance": 0.001667,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9963109140538573,
+          "power_at_20pct_unresolved": 0.9840408973571618,
+          "scenario": "stage_d_point_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9412096668255835,
+          "power_at_20pct_unresolved": 0.8898059795160443,
+          "scenario": "stage_d_upper_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": -0.0030035,
+          "power_at_10pct_unresolved": 0.7989614372471596,
+          "power_at_20pct_unresolved": 0.7127284830904964,
+          "scenario": "stage_d_upper_adverse_1_to_3",
+          "share_of_discordant_records_where_policy_is_correct": 0.25
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": -0.006007,
+          "power_at_10pct_unresolved": 0.5608493608501609,
+          "power_at_20pct_unresolved": 0.49240090104912126,
+          "scenario": "stage_d_upper_all_adverse",
+          "share_of_discordant_records_where_policy_is_correct": 0.0
+        },
+        {
+          "discordance": 0.01,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.861987990164656,
+          "power_at_20pct_unresolved": 0.799099867602935,
+          "scenario": "d_1pct_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.01,
+          "paired_difference": -0.005,
+          "power_at_10pct_unresolved": 0.5703826242675155,
+          "power_at_20pct_unresolved": 0.4900202244334109,
+          "scenario": "d_1pct_adverse_1_to_3",
+          "share_of_discordant_records_where_policy_is_correct": 0.25
+        },
+        {
+          "discordance": 0.02,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.6758296117461069,
+          "power_at_20pct_unresolved": 0.6137361144810214,
+          "scenario": "d_2pct_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        }
+      ],
+      "physical_execution": {
+        "exploratory_pilot": {
+          "forecast_token_priced_cost_usd": 0.003226,
+          "maximum_http_attempts": 660,
+          "maximum_reserved_cost_usd": 0.00543,
+          "physical_actions": 220,
+          "records": 60
+        },
+        "representative": {
+          "forecast_token_priced_cost_usd": 0.024197,
+          "maximum_http_attempts": 4950,
+          "maximum_reserved_cost_usd": 0.040724,
+          "physical_actions": 1650,
+          "records": 450
+        },
+        "targeted_stress_diagnostic": {
+          "forecast_token_priced_cost_usd": 0.008066,
+          "maximum_http_attempts": 1650,
+          "maximum_reserved_cost_usd": 0.013575,
+          "physical_actions": 550,
+          "records": 150
+        },
+        "total_maximum_http_attempts": 7260,
+        "total_physical_actions": 2420
+      },
+      "provider_budget_usd": {
+        "basis": "per-record means of the M5.4 v1 budget forecast (reconciled M5.3.1 live per-action costs; reservation = maximum x 1.15; 3 attempts per action). A forecast, not a spending cap.",
+        "forecast_token_priced_cost": 0.035489,
+        "maximum_reserved_cost": 0.059729
+      },
+      "representative_per_workload": 150,
+      "representative_recruited": 450,
+      "sampling_and_independence": "No new sampling; uses the frozen candidate holdout (fingerprint 829d538a...).",
+      "statistical_limitations": [
+        "power 0.56 if the Stage D upper bound holds and every discordant record favours always-separate",
+        "power 0.68 at the v1 planning value of 2% discordance"
+      ],
+      "suitable_only_if": [
+        "a recorded justification, made before any confirmatory outcome, that prospective discordance is at most 1.30% with no true difference, or at most 0.60% if discordant records favour always-separate 3:1",
+        "the 60-record pilot cannot supply that justification (it can never reach PROCEED_TO_DESIGN_REVIEW); only the historical Stage D decision discordance (0.17%, exact 97.5% upper bound 0.60%) supports it, and that is decision disagreement on exposed records, not correctness evidence"
+      ]
+    },
+    {
+      "additional_records_per_workload": 42,
+      "assumed_unresolved_label_rate": 0.1,
+      "confirmatory_claim_possible": true,
+      "expected_effective_records": 518.4,
+      "expected_effective_records_at_20pct_unresolved": 460.8,
+      "human_labeling": {
+        "illustrative_hours_two_reviewers_combined": {
+          "at_0.5_minutes_per_judgment_ASSUMPTION": 34.9,
+          "at_1.0_minutes_per_judgment_ASSUMPTION": 69.9
+        },
+        "representative": {
+          "independent_judgments_two_reviewers": 3072,
+          "predicate_items": 1536,
+          "records": 576
+        },
+        "reviewer_calibration": {
+          "independent_judgments": 320,
+          "predicate_items": 160
+        },
+        "targeted_stress_diagnostic": {
+          "independent_judgments": 800,
+          "predicate_items": 400
+        },
+        "total_independent_judgments": 4192
+      },
+      "m541_recommended_recruited": 576,
+      "maximum_supported_discordance_80pct_power_at_10pct_unresolved": {
+        "adverse_1_to_3": 0.008436279296875002,
+        "all_adverse": 0.005760498046875001,
+        "neutral_1_to_1": 0.020061035156250004
+      },
+      "name": "Expand the representative cohort to 576 (2% discordance, no difference)",
+      "option": "B1",
+      "paired_noninferiority_power": [
+        {
+          "discordance": 0.001667,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9998574144293945,
+          "power_at_20pct_unresolved": 0.9994028819631745,
+          "scenario": "stage_d_point_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9855872450072531,
+          "power_at_20pct_unresolved": 0.9694483036696566,
+          "scenario": "stage_d_upper_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": -0.0030035,
+          "power_at_10pct_unresolved": 0.9174370847018191,
+          "power_at_20pct_unresolved": 0.870026836972748,
+          "scenario": "stage_d_upper_adverse_1_to_3",
+          "share_of_discordant_records_where_policy_is_correct": 0.25
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": -0.006007,
+          "power_at_10pct_unresolved": 0.7774330963061267,
+          "power_at_20pct_unresolved": 0.6977345405671276,
+          "scenario": "stage_d_upper_all_adverse",
+          "share_of_discordant_records_where_policy_is_correct": 0.0
+        },
+        {
+          "discordance": 0.01,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9446267854879298,
+          "power_at_20pct_unresolved": 0.9086663972978345,
+          "scenario": "d_1pct_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.01,
+          "paired_difference": -0.005,
+          "power_at_10pct_unresolved": 0.7117562110023194,
+          "power_at_20pct_unresolved": 0.6413093519092594,
+          "scenario": "d_1pct_adverse_1_to_3",
+          "share_of_discordant_records_where_policy_is_correct": 0.25
+        },
+        {
+          "discordance": 0.02,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.8008911762667456,
+          "power_at_20pct_unresolved": 0.7438666621551132,
+          "scenario": "d_2pct_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        }
+      ],
+      "physical_execution": {
+        "exploratory_pilot": {
+          "forecast_token_priced_cost_usd": 0.003226,
+          "maximum_http_attempts": 660,
+          "maximum_reserved_cost_usd": 0.00543,
+          "physical_actions": 220,
+          "records": 60
+        },
+        "representative": {
+          "forecast_token_priced_cost_usd": 0.030973,
+          "maximum_http_attempts": 6336,
+          "maximum_reserved_cost_usd": 0.052127,
+          "physical_actions": 2112,
+          "records": 576
+        },
+        "targeted_stress_diagnostic": {
+          "forecast_token_priced_cost_usd": 0.008066,
+          "maximum_http_attempts": 1650,
+          "maximum_reserved_cost_usd": 0.013575,
+          "physical_actions": 550,
+          "records": 150
+        },
+        "total_maximum_http_attempts": 8646,
+        "total_physical_actions": 2882
+      },
+      "provider_budget_usd": {
+        "basis": "per-record means of the M5.4 v1 budget forecast (reconciled M5.3.1 live per-action costs; reservation = maximum x 1.15; 3 attempts per action). A forecast, not a spending cap.",
+        "forecast_token_priced_cost": 0.042265,
+        "maximum_reserved_cost": 0.071132
+      },
+      "representative_per_workload": 192,
+      "representative_recruited": 576,
+      "sampling_and_independence": "Requires a new versioned holdout. Recommended append-only expansion: draw the extra representative records from seeded ranks beyond the ranks examined for v1, so no calibration, pilot, or stress record changes cohort. Drawing from the unselected v1 ranking window would under-represent lexicon-rich texts (boundary and stress picks were removed from it). Every new record needs the same exposure, prior-snapshot, and near-duplicate screening, and a recorded human decision before any representative outcome is analysed.",
+      "sized_for": "2% discordance, no difference",
+      "source_data_availability": {
+        "m51_banking_card_unauthorized_refund": {
+          "eligibility_yield_in_examined_ranks": 0.8207831325301205,
+          "eligible_records_in_examined_ranks": 2180,
+          "ranked_candidates_examined_for_v1": 2656,
+          "raw_valid_records": 13083,
+          "rough_estimate_of_further_eligible_records": 8558,
+          "unexamined_raw_records": 10427
+        },
+        "m51_beauty_failure_usability": {
+          "eligibility_yield_in_examined_ranks": 0.7777381377095969,
+          "eligible_records_in_examined_ranks": 2180,
+          "ranked_candidates_examined_for_v1": 2803,
+          "raw_valid_records": 700808,
+          "rough_estimate_of_further_eligible_records": 542865,
+          "unexamined_raw_records": 698005
+        },
+        "m51_sms_prize_urgency_contact": {
+          "eligibility_yield_in_examined_ranks": 0.6918438590923517,
+          "eligible_records_in_examined_ranks": 2180,
+          "ranked_candidates_examined_for_v1": 3151,
+          "raw_valid_records": 5574,
+          "rough_estimate_of_further_eligible_records": 1676,
+          "unexamined_raw_records": 2423
+        }
+      },
+      "statistical_limitations": [
+        "adequacy still rests on an assumed discordance and direction; a larger discordance or a stronger adverse split lowers power"
+      ]
+    },
+    {
+      "additional_records_per_workload": 66,
+      "assumed_unresolved_label_rate": 0.1,
+      "confirmatory_claim_possible": true,
+      "expected_effective_records": 583.2,
+      "expected_effective_records_at_20pct_unresolved": 518.4,
+      "human_labeling": {
+        "illustrative_hours_two_reviewers_combined": {
+          "at_0.5_minutes_per_judgment_ASSUMPTION": 38.1,
+          "at_1.0_minutes_per_judgment_ASSUMPTION": 76.3
+        },
+        "representative": {
+          "independent_judgments_two_reviewers": 3456,
+          "predicate_items": 1728,
+          "records": 648
+        },
+        "reviewer_calibration": {
+          "independent_judgments": 320,
+          "predicate_items": 160
+        },
+        "targeted_stress_diagnostic": {
+          "independent_judgments": 800,
+          "predicate_items": 400
+        },
+        "total_independent_judgments": 4576
+      },
+      "m541_recommended_recruited": 646,
+      "maximum_supported_discordance_80pct_power_at_10pct_unresolved": {
+        "adverse_1_to_3": 0.009465332031250002,
+        "all_adverse": 0.006134033203125,
+        "neutral_1_to_1": 0.023990478515625004
+      },
+      "name": "Expand the representative cohort to 648 (Stage D upper bound, every discordance adverse)",
+      "option": "B2",
+      "paired_noninferiority_power": [
+        {
+          "discordance": 0.001667,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9999605431196222,
+          "power_at_20pct_unresolved": 0.9998141329390995,
+          "scenario": "stage_d_point_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9933580039463538,
+          "power_at_20pct_unresolved": 0.9848955095829628,
+          "scenario": "stage_d_upper_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": -0.0030035,
+          "power_at_10pct_unresolved": 0.9458328286571194,
+          "power_at_20pct_unresolved": 0.913767034455803,
+          "scenario": "stage_d_upper_adverse_1_to_3",
+          "share_of_discordant_records_where_policy_is_correct": 0.25
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": -0.006007,
+          "power_at_10pct_unresolved": 0.8114624394029853,
+          "power_at_20pct_unresolved": 0.7637655491179265,
+          "scenario": "stage_d_upper_all_adverse",
+          "share_of_discordant_records_where_policy_is_correct": 0.0
+        },
+        {
+          "discordance": 0.01,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9684578702135306,
+          "power_at_20pct_unresolved": 0.944054699447406,
+          "scenario": "d_1pct_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.01,
+          "paired_difference": -0.005,
+          "power_at_10pct_unresolved": 0.7719471700259461,
+          "power_at_20pct_unresolved": 0.7087806830298292,
+          "scenario": "d_1pct_adverse_1_to_3",
+          "share_of_discordant_records_where_policy_is_correct": 0.25
+        },
+        {
+          "discordance": 0.02,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.8515648172885645,
+          "power_at_20pct_unresolved": 0.800753528708062,
+          "scenario": "d_2pct_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        }
+      ],
+      "physical_execution": {
+        "exploratory_pilot": {
+          "forecast_token_priced_cost_usd": 0.003226,
+          "maximum_http_attempts": 660,
+          "maximum_reserved_cost_usd": 0.00543,
+          "physical_actions": 220,
+          "records": 60
+        },
+        "representative": {
+          "forecast_token_priced_cost_usd": 0.034844,
+          "maximum_http_attempts": 7128,
+          "maximum_reserved_cost_usd": 0.058643,
+          "physical_actions": 2376,
+          "records": 648
+        },
+        "targeted_stress_diagnostic": {
+          "forecast_token_priced_cost_usd": 0.008066,
+          "maximum_http_attempts": 1650,
+          "maximum_reserved_cost_usd": 0.013575,
+          "physical_actions": 550,
+          "records": 150
+        },
+        "total_maximum_http_attempts": 9438,
+        "total_physical_actions": 3146
+      },
+      "provider_budget_usd": {
+        "basis": "per-record means of the M5.4 v1 budget forecast (reconciled M5.3.1 live per-action costs; reservation = maximum x 1.15; 3 attempts per action). A forecast, not a spending cap.",
+        "forecast_token_priced_cost": 0.046136,
+        "maximum_reserved_cost": 0.077648
+      },
+      "representative_per_workload": 216,
+      "representative_recruited": 648,
+      "sampling_and_independence": "Requires a new versioned holdout. Recommended append-only expansion: draw the extra representative records from seeded ranks beyond the ranks examined for v1, so no calibration, pilot, or stress record changes cohort. Drawing from the unselected v1 ranking window would under-represent lexicon-rich texts (boundary and stress picks were removed from it). Every new record needs the same exposure, prior-snapshot, and near-duplicate screening, and a recorded human decision before any representative outcome is analysed.",
+      "sized_for": "Stage D upper bound, every discordance adverse",
+      "source_data_availability": {
+        "m51_banking_card_unauthorized_refund": {
+          "eligibility_yield_in_examined_ranks": 0.8207831325301205,
+          "eligible_records_in_examined_ranks": 2180,
+          "ranked_candidates_examined_for_v1": 2656,
+          "raw_valid_records": 13083,
+          "rough_estimate_of_further_eligible_records": 8558,
+          "unexamined_raw_records": 10427
+        },
+        "m51_beauty_failure_usability": {
+          "eligibility_yield_in_examined_ranks": 0.7777381377095969,
+          "eligible_records_in_examined_ranks": 2180,
+          "ranked_candidates_examined_for_v1": 2803,
+          "raw_valid_records": 700808,
+          "rough_estimate_of_further_eligible_records": 542865,
+          "unexamined_raw_records": 698005
+        },
+        "m51_sms_prize_urgency_contact": {
+          "eligibility_yield_in_examined_ranks": 0.6918438590923517,
+          "eligible_records_in_examined_ranks": 2180,
+          "ranked_candidates_examined_for_v1": 3151,
+          "raw_valid_records": 5574,
+          "rough_estimate_of_further_eligible_records": 1676,
+          "unexamined_raw_records": 2423
+        }
+      },
+      "statistical_limitations": [
+        "adequacy still rests on an assumed discordance and direction; a larger discordance or a stronger adverse split lowers power"
+      ]
+    },
+    {
+      "additional_records_per_workload": 79,
+      "assumed_unresolved_label_rate": 0.1,
+      "confirmatory_claim_possible": true,
+      "expected_effective_records": 618.3,
+      "expected_effective_records_at_20pct_unresolved": 549.6,
+      "human_labeling": {
+        "illustrative_hours_two_reviewers_combined": {
+          "at_0.5_minutes_per_judgment_ASSUMPTION": 39.9,
+          "at_1.0_minutes_per_judgment_ASSUMPTION": 79.7
+        },
+        "representative": {
+          "independent_judgments_two_reviewers": 3664,
+          "predicate_items": 1832,
+          "records": 687
+        },
+        "reviewer_calibration": {
+          "independent_judgments": 320,
+          "predicate_items": 160
+        },
+        "targeted_stress_diagnostic": {
+          "independent_judgments": 800,
+          "predicate_items": 400
+        },
+        "total_independent_judgments": 4784
+      },
+      "m541_recommended_recruited": 685,
+      "maximum_supported_discordance_80pct_power_at_10pct_unresolved": {
+        "adverse_1_to_3": 0.01011474609375,
+        "all_adverse": 0.006318359375000001,
+        "neutral_1_to_1": 0.026096191406250004
+      },
+      "name": "Expand the representative cohort to 687 (1% discordance, 1:3 adverse)",
+      "option": "B3",
+      "paired_noninferiority_power": [
+        {
+          "discordance": 0.001667,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9999894604630826,
+          "power_at_20pct_unresolved": 0.9999223030107888,
+          "scenario": "stage_d_point_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9962529157127277,
+          "power_at_20pct_unresolved": 0.9902397290774765,
+          "scenario": "stage_d_upper_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": -0.0030035,
+          "power_at_10pct_unresolved": 0.9612274784194496,
+          "power_at_20pct_unresolved": 0.9310028138350315,
+          "scenario": "stage_d_upper_adverse_1_to_3",
+          "share_of_discordant_records_where_policy_is_correct": 0.25
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": -0.006007,
+          "power_at_10pct_unresolved": 0.8285666305405088,
+          "power_at_20pct_unresolved": 0.7627786400605568,
+          "scenario": "stage_d_upper_all_adverse",
+          "share_of_discordant_records_where_policy_is_correct": 0.0
+        },
+        {
+          "discordance": 0.01,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9775278799917942,
+          "power_at_20pct_unresolved": 0.9580493681543036,
+          "scenario": "d_1pct_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.01,
+          "paired_difference": -0.005,
+          "power_at_10pct_unresolved": 0.8059280496064881,
+          "power_at_20pct_unresolved": 0.7437196145286198,
+          "scenario": "d_1pct_adverse_1_to_3",
+          "share_of_discordant_records_where_policy_is_correct": 0.25
+        },
+        {
+          "discordance": 0.02,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.87454293029476,
+          "power_at_20pct_unresolved": 0.8271894133384657,
+          "scenario": "d_2pct_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        }
+      ],
+      "physical_execution": {
+        "exploratory_pilot": {
+          "forecast_token_priced_cost_usd": 0.003226,
+          "maximum_http_attempts": 660,
+          "maximum_reserved_cost_usd": 0.00543,
+          "physical_actions": 220,
+          "records": 60
+        },
+        "representative": {
+          "forecast_token_priced_cost_usd": 0.036941,
+          "maximum_http_attempts": 7557,
+          "maximum_reserved_cost_usd": 0.062172,
+          "physical_actions": 2519,
+          "records": 687
+        },
+        "targeted_stress_diagnostic": {
+          "forecast_token_priced_cost_usd": 0.008066,
+          "maximum_http_attempts": 1650,
+          "maximum_reserved_cost_usd": 0.013575,
+          "physical_actions": 550,
+          "records": 150
+        },
+        "total_maximum_http_attempts": 9867,
+        "total_physical_actions": 3289
+      },
+      "provider_budget_usd": {
+        "basis": "per-record means of the M5.4 v1 budget forecast (reconciled M5.3.1 live per-action costs; reservation = maximum x 1.15; 3 attempts per action). A forecast, not a spending cap.",
+        "forecast_token_priced_cost": 0.048233,
+        "maximum_reserved_cost": 0.081177
+      },
+      "representative_per_workload": 229,
+      "representative_recruited": 687,
+      "sampling_and_independence": "Requires a new versioned holdout. Recommended append-only expansion: draw the extra representative records from seeded ranks beyond the ranks examined for v1, so no calibration, pilot, or stress record changes cohort. Drawing from the unselected v1 ranking window would under-represent lexicon-rich texts (boundary and stress picks were removed from it). Every new record needs the same exposure, prior-snapshot, and near-duplicate screening, and a recorded human decision before any representative outcome is analysed.",
+      "sized_for": "1% discordance, 1:3 adverse",
+      "source_data_availability": {
+        "m51_banking_card_unauthorized_refund": {
+          "eligibility_yield_in_examined_ranks": 0.8207831325301205,
+          "eligible_records_in_examined_ranks": 2180,
+          "ranked_candidates_examined_for_v1": 2656,
+          "raw_valid_records": 13083,
+          "rough_estimate_of_further_eligible_records": 8558,
+          "unexamined_raw_records": 10427
+        },
+        "m51_beauty_failure_usability": {
+          "eligibility_yield_in_examined_ranks": 0.7777381377095969,
+          "eligible_records_in_examined_ranks": 2180,
+          "ranked_candidates_examined_for_v1": 2803,
+          "raw_valid_records": 700808,
+          "rough_estimate_of_further_eligible_records": 542865,
+          "unexamined_raw_records": 698005
+        },
+        "m51_sms_prize_urgency_contact": {
+          "eligibility_yield_in_examined_ranks": 0.6918438590923517,
+          "eligible_records_in_examined_ranks": 2180,
+          "ranked_candidates_examined_for_v1": 3151,
+          "raw_valid_records": 5574,
+          "rough_estimate_of_further_eligible_records": 1676,
+          "unexamined_raw_records": 2423
+        }
+      },
+      "statistical_limitations": [
+        "adequacy still rests on an assumed discordance and direction; a larger discordance or a stronger adverse split lowers power"
+      ]
+    },
+    {
+      "assumed_unresolved_label_rate": 0.1,
+      "confirmatory_claim_possible": true,
+      "confirmatory_size_note": "The confirmatory size stays 450 only if the pilot gate returns PROCEED_TO_DESIGN_REVIEW; otherwise the recorded decision moves to Option B or D. Power and workload figures shown are for 450.",
+      "expected_effective_records": 405.0,
+      "expected_effective_records_at_20pct_unresolved": 360.0,
+      "human_labeling": {
+        "illustrative_hours_two_reviewers_combined": {
+          "at_0.5_minutes_per_judgment_ASSUMPTION": 29.3,
+          "at_1.0_minutes_per_judgment_ASSUMPTION": 58.7
+        },
+        "representative": {
+          "independent_judgments_two_reviewers": 2400,
+          "predicate_items": 1200,
+          "records": 450
+        },
+        "reviewer_calibration": {
+          "independent_judgments": 320,
+          "predicate_items": 160
+        },
+        "targeted_stress_diagnostic": {
+          "independent_judgments": 800,
+          "predicate_items": 400
+        },
+        "total_independent_judgments": 3520
+      },
+      "maximum_supported_discordance_80pct_power_at_10pct_unresolved": {
+        "adverse_1_to_3": 0.0059875488281250005,
+        "all_adverse": 0.00379150390625,
+        "neutral_1_to_1": 0.013001708984375
+      },
+      "name": "Larger independent pilot (360 records), then a recorded sizing decision",
+      "option": "C",
+      "paired_noninferiority_power": [
+        {
+          "discordance": 0.001667,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9963109140538573,
+          "power_at_20pct_unresolved": 0.9840408973571618,
+          "scenario": "stage_d_point_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9412096668255835,
+          "power_at_20pct_unresolved": 0.8898059795160443,
+          "scenario": "stage_d_upper_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": -0.0030035,
+          "power_at_10pct_unresolved": 0.7989614372471596,
+          "power_at_20pct_unresolved": 0.7127284830904964,
+          "scenario": "stage_d_upper_adverse_1_to_3",
+          "share_of_discordant_records_where_policy_is_correct": 0.25
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": -0.006007,
+          "power_at_10pct_unresolved": 0.5608493608501609,
+          "power_at_20pct_unresolved": 0.49240090104912126,
+          "scenario": "stage_d_upper_all_adverse",
+          "share_of_discordant_records_where_policy_is_correct": 0.0
+        },
+        {
+          "discordance": 0.01,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.861987990164656,
+          "power_at_20pct_unresolved": 0.799099867602935,
+          "scenario": "d_1pct_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.01,
+          "paired_difference": -0.005,
+          "power_at_10pct_unresolved": 0.5703826242675155,
+          "power_at_20pct_unresolved": 0.4900202244334109,
+          "scenario": "d_1pct_adverse_1_to_3",
+          "share_of_discordant_records_where_policy_is_correct": 0.25
+        },
+        {
+          "discordance": 0.02,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.6758296117461069,
+          "power_at_20pct_unresolved": 0.6137361144810214,
+          "scenario": "d_2pct_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        }
+      ],
+      "physical_execution": {
+        "exploratory_pilot": {
+          "forecast_token_priced_cost_usd": 0.019358,
+          "maximum_http_attempts": 3960,
+          "maximum_reserved_cost_usd": 0.032579,
+          "physical_actions": 1320,
+          "records": 360
+        },
+        "representative": {
+          "forecast_token_priced_cost_usd": 0.024197,
+          "maximum_http_attempts": 4950,
+          "maximum_reserved_cost_usd": 0.040724,
+          "physical_actions": 1650,
+          "records": 450
+        },
+        "targeted_stress_diagnostic": {
+          "forecast_token_priced_cost_usd": 0.008066,
+          "maximum_http_attempts": 1650,
+          "maximum_reserved_cost_usd": 0.013575,
+          "physical_actions": 550,
+          "records": 150
+        },
+        "total_maximum_http_attempts": 10560,
+        "total_physical_actions": 3520
+      },
+      "pilot": {
+        "exact_bounds_by_observed_discordant": [
+          {
+            "observed_discordant": 0,
+            "one_sided_95_lower": 0.0,
+            "one_sided_95_upper": 0.008286950875235653,
+            "one_sided_97_5_upper": 0.010194566882012406,
+            "records": 360
+          },
+          {
+            "observed_discordant": 1,
+            "one_sided_95_lower": 0.0001424712233100145,
+            "one_sided_95_upper": 0.013109079419950043,
+            "one_sided_97_5_upper": 0.015378874001262349,
+            "records": 360
+          },
+          {
+            "observed_discordant": 2,
+            "one_sided_95_lower": 0.0009880008825040587,
+            "one_sided_95_upper": 0.017384265586503217,
+            "one_sided_97_5_upper": 0.01992347559988416,
+            "records": 360
+          },
+          {
+            "observed_discordant": 3,
+            "one_sided_95_lower": 0.002275107160200518,
+            "one_sided_95_upper": 0.0213961050045094,
+            "one_sided_97_5_upper": 0.024159142212782536,
+            "records": 360
+          },
+          {
+            "observed_discordant": 4,
+            "one_sided_95_lower": 0.003803978986951506,
+            "one_sided_95_upper": 0.025244874406884936,
+            "one_sided_97_5_upper": 0.02820304836194925,
+            "records": 360
+          },
+          {
+            "observed_discordant": 5,
+            "one_sided_95_lower": 0.005488152883678543,
+            "one_sided_95_upper": 0.028979724822427333,
+            "one_sided_97_5_upper": 0.03211275835643648,
+            "records": 360
+          },
+          {
+            "observed_discordant": 6,
+            "one_sided_95_lower": 0.0072825991089853215,
+            "one_sided_95_upper": 0.0326290691901133,
+            "one_sided_97_5_upper": 0.03592161070158838,
+            "records": 360
+          }
+        ],
+        "gate_outcome_probabilities_by_true_discordance": [
+          {
+            "MORE_PILOT_EVIDENCE_REQUIRED": 0.536644761811657,
+            "PROCEED_TO_DESIGN_REVIEW": 0.4622402931613907,
+            "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.00111494502674999,
+            "STATISTICAL_DESIGN_NOT_SUPPORTED": 0.0,
+            "true_discordance": 0.005
+          },
+          {
+            "MORE_PILOT_EVIDENCE_REQUIRED": 0.8524127639948081,
+            "PROCEED_TO_DESIGN_REVIEW": 0.12440778163036756,
+            "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.023179454300095555,
+            "STATISTICAL_DESIGN_NOT_SUPPORTED": 7.441486478202973e-11,
+            "true_discordance": 0.01
+          },
+          {
+            "MORE_PILOT_EVIDENCE_REQUIRED": 0.6967164374590805,
+            "PROCEED_TO_DESIGN_REVIEW": 0.005793146046225248,
+            "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.2974899656824803,
+            "STATISTICAL_DESIGN_NOT_SUPPORTED": 4.508117490266087e-07,
+            "true_discordance": 0.02
+          },
+          {
+            "MORE_PILOT_EVIDENCE_REQUIRED": 0.2755154440212635,
+            "PROCEED_TO_DESIGN_REVIEW": 0.00020981139166540114,
+            "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.7242262985082002,
+            "STATISTICAL_DESIGN_NOT_SUPPORTED": 4.844607822469053e-05,
+            "true_discordance": 0.03
+          },
+          {
+            "MORE_PILOT_EVIDENCE_REQUIRED": 0.00918354014199169,
+            "PROCEED_TO_DESIGN_REVIEW": 1.90714411884234e-07,
+            "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.982231789775361,
+            "STATISTICAL_DESIGN_NOT_SUPPORTED": 0.008584479367172585,
+            "true_discordance": 0.05
+          },
+          {
+            "MORE_PILOT_EVIDENCE_REQUIRED": 1.7492315586024142e-08,
+            "PROCEED_TO_DESIGN_REVIEW": 0.0,
+            "REPRESENTATIVE_SAMPLE_EXPANSION_REQUIRED": 0.21243739162775127,
+            "STATISTICAL_DESIGN_NOT_SUPPORTED": 0.7875625908776347,
+            "true_discordance": 0.1
+          }
+        ],
+        "labeling": {
+          "execution_only_minimum": "Decision discordance needs no human labels. Without labels the gate keeps the 10% planning unresolved rate and the neutral or conservative direction assumption.",
+          "optional_full_labeling": {
+            "independent_judgments_two_reviewers": 1920,
+            "predicate_items": 960,
+            "records": 360
+          }
+        },
+        "per_workload": 120,
+        "pilot_size_for_80pct_probability_of_proceed": {
+          "0.00167": {
+            "adverse_1_to_3": 1290,
+            "neutral": 360
+          },
+          "0.00250": {
+            "adverse_1_to_3": 2190,
+            "neutral": 480
+          },
+          "0.00500": {
+            "adverse_1_to_3": null,
+            "neutral": 900
+          }
+        },
+        "quantity_measured": "record-level decision discordance of cost_risk_aware versus always_separate on the same observed actions (needs no human labels)",
+        "records": 360,
+        "source": "results/milestone_5_4/offline_preparation_v2/pilot_operating_characteristics.json"
+      },
+      "provider_budget_usd": {
+        "basis": "per-record means of the M5.4 v1 budget forecast (reconciled M5.3.1 live per-action costs; reservation = maximum x 1.15; 3 attempts per action). A forecast, not a spending cap.",
+        "forecast_token_priced_cost": 0.051621,
+        "maximum_reserved_cost": 0.086878
+      },
+      "representative_per_workload": 150,
+      "representative_recruited": 450,
+      "sampling_and_independence": "Requires a new holdout version with a separately sampled pilot cohort (the existing 60 never-executed pilot records may be included by decision). Contamination controls: pilot records are disjoint from the representative cohort; only the pilot is executed first; the gate is evaluated and its outcome recorded and hash-pinned before any representative record is executed or labelled; pilot labels and outcomes are never pooled into the confirmatory analysis (amendment A4).",
+      "statistical_limitations": [
+        "even 360 pilot records proceed only with modest probability unless true discordance is near the Stage D point estimate (see gate_outcome_probabilities_by_true_discordance)",
+        "pilot discordance is decision disagreement; its correctness direction remains unidentified unless discordant records are labelled"
+      ]
+    },
+    {
+      "analysis": "Report the paired difference with the Tango score interval and the cost ratio with its bootstrap interval descriptively; no non-inferiority claim. The power rows are shown for reference only.",
+      "assumed_unresolved_label_rate": 0.1,
+      "confirmatory_claim_possible": false,
+      "expected_effective_records": 405.0,
+      "expected_effective_records_at_20pct_unresolved": 360.0,
+      "human_labeling": {
+        "illustrative_hours_two_reviewers_combined": {
+          "at_0.5_minutes_per_judgment_ASSUMPTION": 29.3,
+          "at_1.0_minutes_per_judgment_ASSUMPTION": 58.7
+        },
+        "representative": {
+          "independent_judgments_two_reviewers": 2400,
+          "predicate_items": 1200,
+          "records": 450
+        },
+        "reviewer_calibration": {
+          "independent_judgments": 320,
+          "predicate_items": 160
+        },
+        "targeted_stress_diagnostic": {
+          "independent_judgments": 800,
+          "predicate_items": 400
+        },
+        "total_independent_judgments": 3520
+      },
+      "maximum_supported_discordance_80pct_power_at_10pct_unresolved": {
+        "adverse_1_to_3": 0.0059875488281250005,
+        "all_adverse": 0.00379150390625,
+        "neutral_1_to_1": 0.013001708984375
+      },
+      "name": "Treat the planned study as exploratory",
+      "option": "D",
+      "paired_noninferiority_power": [
+        {
+          "discordance": 0.001667,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9963109140538573,
+          "power_at_20pct_unresolved": 0.9840408973571618,
+          "scenario": "stage_d_point_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.9412096668255835,
+          "power_at_20pct_unresolved": 0.8898059795160443,
+          "scenario": "stage_d_upper_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": -0.0030035,
+          "power_at_10pct_unresolved": 0.7989614372471596,
+          "power_at_20pct_unresolved": 0.7127284830904964,
+          "scenario": "stage_d_upper_adverse_1_to_3",
+          "share_of_discordant_records_where_policy_is_correct": 0.25
+        },
+        {
+          "discordance": 0.006007,
+          "paired_difference": -0.006007,
+          "power_at_10pct_unresolved": 0.5608493608501609,
+          "power_at_20pct_unresolved": 0.49240090104912126,
+          "scenario": "stage_d_upper_all_adverse",
+          "share_of_discordant_records_where_policy_is_correct": 0.0
+        },
+        {
+          "discordance": 0.01,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.861987990164656,
+          "power_at_20pct_unresolved": 0.799099867602935,
+          "scenario": "d_1pct_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        },
+        {
+          "discordance": 0.01,
+          "paired_difference": -0.005,
+          "power_at_10pct_unresolved": 0.5703826242675155,
+          "power_at_20pct_unresolved": 0.4900202244334109,
+          "scenario": "d_1pct_adverse_1_to_3",
+          "share_of_discordant_records_where_policy_is_correct": 0.25
+        },
+        {
+          "discordance": 0.02,
+          "paired_difference": 0.0,
+          "power_at_10pct_unresolved": 0.6758296117461069,
+          "power_at_20pct_unresolved": 0.6137361144810214,
+          "scenario": "d_2pct_neutral",
+          "share_of_discordant_records_where_policy_is_correct": 0.5
+        }
+      ],
+      "physical_execution": {
+        "exploratory_pilot": {
+          "forecast_token_priced_cost_usd": 0.003226,
+          "maximum_http_attempts": 660,
+          "maximum_reserved_cost_usd": 0.00543,
+          "physical_actions": 220,
+          "records": 60
+        },
+        "representative": {
+          "forecast_token_priced_cost_usd": 0.024197,
+          "maximum_http_attempts": 4950,
+          "maximum_reserved_cost_usd": 0.040724,
+          "physical_actions": 1650,
+          "records": 450
+        },
+        "targeted_stress_diagnostic": {
+          "forecast_token_priced_cost_usd": 0.008066,
+          "maximum_http_attempts": 1650,
+          "maximum_reserved_cost_usd": 0.013575,
+          "physical_actions": 550,
+          "records": 150
+        },
+        "total_maximum_http_attempts": 7260,
+        "total_physical_actions": 2420
+      },
+      "provider_budget_usd": {
+        "basis": "per-record means of the M5.4 v1 budget forecast (reconciled M5.3.1 live per-action costs; reservation = maximum x 1.15; 3 attempts per action). A forecast, not a spending cap.",
+        "forecast_token_priced_cost": 0.035489,
+        "maximum_reserved_cost": 0.059729
+      },
+      "representative_per_workload": 150,
+      "representative_recruited": 450,
+      "sampling_and_independence": "No new sampling. A later confirmatory study would need a fresh holdout not used here.",
+      "statistical_limitations": [
+        "no confirmatory conclusion about non-inferiority is possible",
+        "results could motivate, but not replace, a later confirmatory study on a fresh holdout"
+      ]
+    }
+  ],
+  "recommendation": {
+    "provenance": "AI-drafted recommendation by the coding assistant for the researcher's consideration; it is not a decision and records no approval.",
+    "text": "For a confirmatory claim, Option B3 (687 recruited) keeps power at or above 0.80 in every examined scenario at 10% unresolved labels (lowest 0.806, d_1pct_adverse_1_to_3); at 20% unresolved its lowest power is 0.744. Option C keeps Option A's labeling load (the pilot needs no labels) but adds pilot executions, and its 360-record pilot proceeds with probability 0.46 at 0.5% true discordance and 0.12 at 1%, so an inconclusive gate is likely unless discordance is near the Stage D point estimate. Option A rests on an unvalidated assumption. If labeling capacity is the binding constraint, Option D avoids an unsupported confirmatory claim."
+  },
+  "requires_explicit_researcher_selection": true,
+  "schema_version": "m5.4.2-sample-size-decision-memo-v1",
+  "selected_option": null,
+  "status": "DECISION_REQUIRED_NO_OPTION_SELECTED"
+}

@@ -1,0 +1,69 @@
+{
+  "authorization": {
+    "holdout_frozen": "NOT_FROZEN",
+    "live_authorization_with_hard_cap": "ABSENT",
+    "pilot_execution": "NOT_AUTHORIZED",
+    "protocol_frozen": "DRAFT (amendments A1-A6 require human approval)",
+    "researcher_raw_source_and_holdout_attestation": "REQUIRED_NOT_RECORDED",
+    "reviewer_calibration": "PACKAGE_READY_NOT_STARTED",
+    "rubric_v4": "DRAFT_PENDING_CALIBRATION"
+  },
+  "engineering_readiness": {
+    "holdout_membership_changed": false,
+    "holdout_passes_corrected_integrity_checks": true,
+    "live_durable_event_log_integration": "NOT_VALIDATED (carried over from M5.3.4)",
+    "live_execution_code_path": "DISABLED",
+    "statistical_implementation_validated": true,
+    "transaction_safe_generation": true,
+    "v1_artifacts_unchanged": true
+  },
+  "gates_before_m5_5": [
+    "Researcher attestation of raw-source/holdout exposure (only the researcher can make it).",
+    "Human approval of amendments A1-A6 (statistical procedure, sample-size status, pilot gate, separation rules, reservation rule).",
+    "Decision on pilot size: separately sampled pilot (new holdout version) or conservative confirmatory size, recorded before any confirmatory outcome.",
+    "Reviewer calibration with two genuine reviewers and a recorded rubric v4 freeze.",
+    "Holdout freeze by recorded decision (v1 fingerprint 829d538a...).",
+    "Authorized exploratory pilot and its gate outcome recorded.",
+    "Protocol freeze with final cohort, rubric fingerprint, and budget.",
+    "Live durable event-log integration validated.",
+    "Exact live authorization with hard request, attempt, and dollar caps.",
+    "Labeling capacity confirmed for the chosen sizes."
+  ],
+  "human_approvals_recorded_by_m541": 0,
+  "live_execution_enabled": false,
+  "provider_requests_made": 0,
+  "schema_version": "m5.4.1-research-readiness-v1",
+  "statistical_planning_readiness": {
+    "is_450_sufficient": "CONDITIONAL_NOT_ESTABLISHED",
+    "recommended_separately_sampled_pilot_records": 360,
+    "sample_size_status": "CONFIRMATORY_SAMPLE_SIZE_NOT_YET_VALIDATED",
+    "sixty_record_pilot_adequate": false,
+    "validated_correctness_evidence": false
+  },
+  "status": "NOT_READY_FOR_M5_5_LIVE_EXECUTION",
+  "v1_preservation": {
+    "files": 20,
+    "line_endings": {
+      "files_with_crlf": 21,
+      "finding": "M5.4 v1 wrote text artifacts in platform text mode, so on Windows they carry CRLF line endings and their hashes depend on the operating system that generated them. M5.4.1 writes explicit LF bytes (platform-independent). v1 is preserved as is; comparisons with v1 normalize line endings and say so.",
+      "text_files": 21
+    },
+    "manifest_sha256": "e7838e155086037ea9ee22bff1c9eb10bc369e9e54d581bcefa205bd56c8697c",
+    "modified_by_m541": false,
+    "note": "v1 artifacts verify byte-for-byte against their manifest. The M5.4 code was corrected in M5.4.1, so regenerating v1 with current code is not expected to reproduce the v1 implementation hashes; v1 is preserved, never regenerated.",
+    "output": "results/milestone_5_4/offline_preparation_v1",
+    "v1_implementation_files_changed_since_v1": [
+      "src/semanticflow/optimizer/m54_independence.py",
+      "src/semanticflow/optimizer/m54_protocol.py",
+      "src/semanticflow/optimizer/m54_sampling.py"
+    ],
+    "verification": {
+      "external_artifact_mismatches": [],
+      "generated_artifact_mismatches": [],
+      "manifest_fingerprint_valid": true,
+      "source_artifact_mismatches": [],
+      "status": "PASS",
+      "unexpected_files": []
+    }
+  }
+}

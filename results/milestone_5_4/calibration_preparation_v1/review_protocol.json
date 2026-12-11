@@ -1,0 +1,263 @@
+{
+  "allowed_judgments": [
+    "TRUE",
+    "FALSE",
+    "AMBIGUOUS",
+    "INSUFFICIENT_EVIDENCE",
+    "INVALID_ITEM"
+  ],
+  "blinding": {
+    "model_outputs_shown": false,
+    "other_reviewer_judgments_shown": false,
+    "policy_outputs_shown": false,
+    "provisional_or_historical_labels_shown": false,
+    "representative_pilot_or_stress_records_included": false
+  },
+  "distribution_rule": "Distribute only the variant the researcher selects in the SMS overlap decision. Give each reviewer only their own slot's workbook.",
+  "freeze": "rubric v4 is frozen only by a recorded human decision (validate_freeze_decision)",
+  "gates": {
+    "allowed_judgments_equal": true,
+    "focus_predicates_equal": true,
+    "gates": {
+      "distinct_reviewers_required": 2,
+      "minimum_kappa_per_focus_predicate": 0.6,
+      "minimum_overall_kappa": 0.6,
+      "minimum_raw_agreement_per_focus_predicate": 0.8
+    },
+    "gates_equal_frozen_draft_protocol": true,
+    "items": true,
+    "source": "results/milestone_5_4/offline_preparation_v1/reviewer_calibration_package/calibration_protocol.json"
+  },
+  "independence_rules": [
+    "reviewers work alone and do not discuss items until both submissions are recorded",
+    "no model predictions, policy results, provisional labels, or other reviewer's judgments are shown or consulted",
+    "no AI assistant is used to make or word a judgment or rationale",
+    "calibration records are never used as evaluation records"
+  ],
+  "intake": "m54_calibration.validate_workbook_submission / validate_csv_submission",
+  "rubric": {
+    "fingerprint": "47b314484a9e3631cafd492e30aa299c46e95b2942b290e06a532dd14c9205df",
+    "frozen_v3_rubric_modified": false,
+    "predicate_instructions_changed_from_v3": false,
+    "source": "results/milestone_5_4/offline_preparation_v1/rubric/rubric_v4_draft.json",
+    "status": "DRAFT_PENDING_CALIBRATION",
+    "version": "m5.4-semantic-rubric-v4-draft"
+  },
+  "schema_version": "m5.4.2-reviewer-calibration-v1",
+  "submission_requirements": [
+    "one workbook (or filled CSV import template) per reviewer slot",
+    "the reviewer's own identifier (not a slot name, role, or automated agent)",
+    "the actual UTC submission time, not before the package date and not in the future",
+    "the independence attestation answered I CONFIRM",
+    "a judgment from the five allowed values and a non-empty rationale for every item",
+    "no locked cell changed; item, package, and submission identities intact"
+  ],
+  "variants": {
+    "A_current_calibration_set": {
+      "directory": "reviewer_packages/variant_A_current_calibration_set",
+      "item_content_identical_across_slots": true,
+      "item_set_fingerprint": "00a0210210815239dd48b7a97f88681313f3ceb4047b1f58ad0ba6e58f95dfce",
+      "items": 160,
+      "items_by_predicate": {
+        "banking_card_related": 20,
+        "banking_refund_or_reversal": 20,
+        "banking_unauthorized_activity": 20,
+        "beauty_hard_to_use": 20,
+        "beauty_malfunction": 20,
+        "sms_contact_action": 20,
+        "sms_prize_or_reward": 20,
+        "sms_urgency_pressure": 20
+      },
+      "items_by_workload": {
+        "m51_banking_card_unauthorized_refund": 60,
+        "m51_beauty_failure_usability": 40,
+        "m51_sms_prize_urgency_contact": 60
+      },
+      "package_id": "m542cal_A_00a0210210815239",
+      "records": 60,
+      "reviewer_slots": {
+        "REVIEWER_1": {
+          "blinding_check": {
+            "forbidden_terms_found": [],
+            "item_columns": [
+              "review_order",
+              "calibration_item_id",
+              "workload_id",
+              "predicate_id",
+              "predicate_instruction",
+              "case_rules",
+              "original_content",
+              "judgment",
+              "rationale",
+              "interpretation_guidance",
+              "query_predicate_ids",
+              "query_semantics",
+              "dataset",
+              "evaluation_id",
+              "content_sha256",
+              "item_fingerprint",
+              "rubric_version"
+            ],
+            "item_columns_expected": true,
+            "passed": true,
+            "prefilled_judgments": 0,
+            "prefilled_rationales": 0,
+            "sheets": [
+              "README",
+              "Submission",
+              "Items",
+              "Labels",
+              "Rubric_v4"
+            ]
+          },
+          "import_template": "reviewer_packages/variant_A_current_calibration_set/reviewer_1/M5.4.2_import_template_REVIEWER_1.csv",
+          "submission_identity": "m542sub_6dd91efcbd44b4ff2d8242ac",
+          "workbook": "reviewer_packages/variant_A_current_calibration_set/reviewer_1/M5.4.2_calibration_workbook_REVIEWER_1.xlsx"
+        },
+        "REVIEWER_2": {
+          "blinding_check": {
+            "forbidden_terms_found": [],
+            "item_columns": [
+              "review_order",
+              "calibration_item_id",
+              "workload_id",
+              "predicate_id",
+              "predicate_instruction",
+              "case_rules",
+              "original_content",
+              "judgment",
+              "rationale",
+              "interpretation_guidance",
+              "query_predicate_ids",
+              "query_semantics",
+              "dataset",
+              "evaluation_id",
+              "content_sha256",
+              "item_fingerprint",
+              "rubric_version"
+            ],
+            "item_columns_expected": true,
+            "passed": true,
+            "prefilled_judgments": 0,
+            "prefilled_rationales": 0,
+            "sheets": [
+              "README",
+              "Submission",
+              "Items",
+              "Labels",
+              "Rubric_v4"
+            ]
+          },
+          "import_template": "reviewer_packages/variant_A_current_calibration_set/reviewer_2/M5.4.2_import_template_REVIEWER_2.csv",
+          "submission_identity": "m542sub_0fd356ab8ce1f991a7529482",
+          "workbook": "reviewer_packages/variant_A_current_calibration_set/reviewer_2/M5.4.2_calibration_workbook_REVIEWER_2.xlsx"
+        }
+      },
+      "variant": "A_current_calibration_set",
+      "workbook_byte_differences_between_slots": "reviewer_slot and submission_identity only"
+    },
+    "B_revised_calibration_candidate": {
+      "directory": "reviewer_packages/variant_B_revised_calibration_candidate",
+      "item_content_identical_across_slots": true,
+      "item_set_fingerprint": "20353c7a21f69088e88f88034aea0a521b0a9d7a4603ae1fa874271c4f2840be",
+      "items": 160,
+      "items_by_predicate": {
+        "banking_card_related": 20,
+        "banking_refund_or_reversal": 20,
+        "banking_unauthorized_activity": 20,
+        "beauty_hard_to_use": 20,
+        "beauty_malfunction": 20,
+        "sms_contact_action": 20,
+        "sms_prize_or_reward": 20,
+        "sms_urgency_pressure": 20
+      },
+      "items_by_workload": {
+        "m51_banking_card_unauthorized_refund": 60,
+        "m51_beauty_failure_usability": 40,
+        "m51_sms_prize_urgency_contact": 60
+      },
+      "package_id": "m542cal_B_20353c7a21f69088",
+      "records": 60,
+      "reviewer_slots": {
+        "REVIEWER_1": {
+          "blinding_check": {
+            "forbidden_terms_found": [],
+            "item_columns": [
+              "review_order",
+              "calibration_item_id",
+              "workload_id",
+              "predicate_id",
+              "predicate_instruction",
+              "case_rules",
+              "original_content",
+              "judgment",
+              "rationale",
+              "interpretation_guidance",
+              "query_predicate_ids",
+              "query_semantics",
+              "dataset",
+              "evaluation_id",
+              "content_sha256",
+              "item_fingerprint",
+              "rubric_version"
+            ],
+            "item_columns_expected": true,
+            "passed": true,
+            "prefilled_judgments": 0,
+            "prefilled_rationales": 0,
+            "sheets": [
+              "README",
+              "Submission",
+              "Items",
+              "Labels",
+              "Rubric_v4"
+            ]
+          },
+          "import_template": "reviewer_packages/variant_B_revised_calibration_candidate/reviewer_1/M5.4.2_import_template_REVIEWER_1.csv",
+          "submission_identity": "m542sub_0d26be5eae38388602dc8182",
+          "workbook": "reviewer_packages/variant_B_revised_calibration_candidate/reviewer_1/M5.4.2_calibration_workbook_REVIEWER_1.xlsx"
+        },
+        "REVIEWER_2": {
+          "blinding_check": {
+            "forbidden_terms_found": [],
+            "item_columns": [
+              "review_order",
+              "calibration_item_id",
+              "workload_id",
+              "predicate_id",
+              "predicate_instruction",
+              "case_rules",
+              "original_content",
+              "judgment",
+              "rationale",
+              "interpretation_guidance",
+              "query_predicate_ids",
+              "query_semantics",
+              "dataset",
+              "evaluation_id",
+              "content_sha256",
+              "item_fingerprint",
+              "rubric_version"
+            ],
+            "item_columns_expected": true,
+            "passed": true,
+            "prefilled_judgments": 0,
+            "prefilled_rationales": 0,
+            "sheets": [
+              "README",
+              "Submission",
+              "Items",
+              "Labels",
+              "Rubric_v4"
+            ]
+          },
+          "import_template": "reviewer_packages/variant_B_revised_calibration_candidate/reviewer_2/M5.4.2_import_template_REVIEWER_2.csv",
+          "submission_identity": "m542sub_c6617a4fb0c06cb4b1db3ec5",
+          "workbook": "reviewer_packages/variant_B_revised_calibration_candidate/reviewer_2/M5.4.2_calibration_workbook_REVIEWER_2.xlsx"
+        }
+      },
+      "variant": "B_revised_calibration_candidate",
+      "workbook_byte_differences_between_slots": "reviewer_slot and submission_identity only"
+    }
+  }
+}

@@ -47,3 +47,6 @@ results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl text e
 # CRLF representations; retain those bytes instead of normalizing the blobs.
 src/semanticflow/optimizer/m536_adjudication.py -text whitespace=cr-at-eol
 src/semanticflow/optimizer/m536_evaluation.py -text whitespace=cr-at-eol
+# M5.4 snapshots and generated artifacts are covered by integrity manifests.
+results/milestone_5_4/** -text whitespace=cr-at-eol
+data/prospective_m5_4/** -text whitespace=cr-at-eol

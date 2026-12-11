@@ -1,0 +1,167 @@
+{
+  "boundary_lexicons": {
+    "m51_banking_card_unauthorized_refund": [
+      "card",
+      "top up",
+      "top-up",
+      "topup",
+      "fee",
+      "charge",
+      "atm",
+      "payment"
+    ],
+    "m51_beauty_failure_usability": [
+      "apply",
+      "applic",
+      "broke",
+      "broken",
+      "hard to",
+      "difficult",
+      "didn't work",
+      "did not work",
+      "stick",
+      "fit",
+      "leak"
+    ],
+    "m51_sms_prize_urgency_contact": [
+      "call",
+      "claim",
+      "prize",
+      "won",
+      "urgent",
+      "now",
+      "txt",
+      "reply"
+    ]
+  },
+  "cohort_assignment": {
+    "exploratory_pilot": "next 20 eligible ranks (uniform), exploratory only",
+    "representative_confirmatory": "first 150 eligible ranks per workload (uniform)",
+    "reviewer_calibration": "next 10 eligible ranks (uniform) plus 10 boundary-lexicon records from the window",
+    "targeted_stress_diagnostic": "50 highest frozen M5.3.1 enrichment scores within the next 2000 eligible ranks, after calibration picks"
+  },
+  "eligibility_filters_in_order": [
+    "normalized text at least 20 characters",
+    "stable record ID absent from every prepared project snapshot",
+    "exact and normalized text hash absent from every prepared snapshot",
+    "stable record ID not referenced in any repository file",
+    "text not quoted verbatim in documentation, prompts, configuration, code, tests, or result reports",
+    "no simhash neighbour (Hamming <= 3) or word-trigram Jaccard >= 0.92 with a snapshot text of the same dataset",
+    "no exact, normalized, or near duplicate of an already selected holdout record",
+    "Amazon reviews: no product or author shared with an already selected record"
+  ],
+  "fingerprint": "f63178435ae4d87cf88c9de21ec5f4319286f2db729b45ea2a4cc200f4e0b344",
+  "holdout_fingerprint": "829d538a88bd34834b3038f5fb1855c6d3313a4540914708b636c51393e930c6",
+  "holdout_snapshot": "data/prospective_m5_4/candidate_holdout_v1.parquet",
+  "holdout_snapshot_manifest": {
+    "access_rule": "Do not browse confirmatory or stress texts outside blinded labeling; doing so is manual-inspection exposure and must be logged.",
+    "contains_model_outputs": false,
+    "holdout_fingerprint": "829d538a88bd34834b3038f5fb1855c6d3313a4540914708b636c51393e930c6",
+    "records": 720,
+    "row_content_fingerprint": "9c4cc6da47f73df4bb245d6d960da6d09bebe5dc35a6cb93ccab9d1ba659512d",
+    "schema_version": "m5.4-candidate-holdout-sampling-v1",
+    "status": "CANDIDATE_DRAFT_NOT_FROZEN"
+  },
+  "per_workload_accounting": {
+    "m51_banking_card_unauthorized_refund": {
+      "cohort_counts": {
+        "exploratory_pilot": 20,
+        "representative_confirmatory": 150,
+        "reviewer_calibration": 20,
+        "targeted_stress_diagnostic": 50
+      },
+      "duplicate_source_identities": 0,
+      "eligible_records_retained": 2180,
+      "exclusion_reasons": {
+        "duplicate_within_holdout": 1,
+        "exact_or_normalized_duplicate_of_snapshot_text": 1,
+        "in_prior_snapshot_by_id": 447,
+        "malformed_or_too_short": 26,
+        "near_duplicate_within_holdout": 1
+      },
+      "pool_normalized_duplicate_records": 60,
+      "ranked_candidates_examined": 2656,
+      "raw_valid_records": 13083,
+      "selected_records_with_pool_text_duplicates": 2
+    },
+    "m51_beauty_failure_usability": {
+      "cohort_counts": {
+        "exploratory_pilot": 20,
+        "representative_confirmatory": 150,
+        "reviewer_calibration": 20,
+        "targeted_stress_diagnostic": 50
+      },
+      "duplicate_source_identities": 7261,
+      "eligible_records_retained": 2180,
+      "exclusion_reasons": {
+        "duplicate_source_identity": 23,
+        "duplicate_within_holdout": 1,
+        "in_prior_snapshot_by_id": 5,
+        "malformed_or_too_short": 287,
+        "shares_product_or_author_with_selected_record": 307
+      },
+      "pool_normalized_duplicate_records": 70607,
+      "ranked_candidates_examined": 2803,
+      "raw_valid_records": 700808,
+      "selected_records_with_pool_text_duplicates": 5
+    },
+    "m51_sms_prize_urgency_contact": {
+      "cohort_counts": {
+        "exploratory_pilot": 20,
+        "representative_confirmatory": 150,
+        "reviewer_calibration": 20,
+        "targeted_stress_diagnostic": 50
+      },
+      "duplicate_source_identities": 0,
+      "eligible_records_retained": 2180,
+      "exclusion_reasons": {
+        "duplicate_within_holdout": 101,
+        "exact_or_normalized_duplicate_of_snapshot_text": 68,
+        "in_prior_snapshot_by_id": 681,
+        "malformed_or_too_short": 113,
+        "near_duplicate_of_snapshot_text:simhash": 1,
+        "near_duplicate_of_snapshot_text:word_trigram_jaccard": 3,
+        "near_duplicate_within_holdout": 4
+      },
+      "pool_normalized_duplicate_records": 444,
+      "ranked_candidates_examined": 3151,
+      "raw_valid_records": 5574,
+      "selected_records_with_pool_text_duplicates": 40
+    }
+  },
+  "ranking": "ascending SHA-256 of '<seed>:<source_record_id>' over every valid raw record",
+  "schema_version": "m5.4-candidate-holdout-sampling-v1",
+  "seed": 54001,
+  "sources": [
+    {
+      "dataset": "amazon_all_beauty",
+      "matches_m5_and_m5_1_snapshot_manifests": true,
+      "raw_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+      "raw_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+      "source_url": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/All_Beauty.jsonl.gz",
+      "usage_rights": "Public research dataset; cite Hou et al. 2024 and McAuley Lab.",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "dataset": "banking77_queries",
+      "matches_m5_and_m5_1_snapshot_manifests": true,
+      "raw_path": "data/raw/milestone_5/banking77_combined.csv",
+      "raw_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+      "source_url": "https://github.com/PolyAI-LDN/task-specific-datasets (commit 9d08145)",
+      "usage_rights": "CC BY 4.0; cite Casanueva et al. 2020 and PolyAI.",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "dataset": "sms_spam",
+      "matches_m5_and_m5_1_snapshot_manifests": true,
+      "raw_path": "data/raw/milestone_5/SMSSpamCollection",
+      "raw_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+      "source_url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+      "usage_rights": "CC BY 4.0; cite Almeida and Hidalgo 2011 and UCI.",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    }
+  ],
+  "uses_human_labels": false,
+  "uses_model_outputs": false,
+  "uses_optimizer_behaviour": false
+}

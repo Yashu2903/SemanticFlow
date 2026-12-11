@@ -1,0 +1,189 @@
+{
+  "audit_finding": "M5.4 _prepare_output() deleted an existing output directory before the replacement was generated and validated, and generate() wrote the external holdout snapshot outside that protection.",
+  "correction": "m54_protocol.generate and m541_protocol.generate_v2 both use m541_publication.staged_generate; nothing published is deleted or replaced.",
+  "determinism": "Artifacts contain no timestamps or staging paths; staging names are transient and excluded from every fingerprint. Two generations from identical inputs, code, and configuration are byte-identical.",
+  "exposure_scan_scope": {
+    "excluded_self_paths": [
+      "results/milestone_5_4",
+      "docs/milestone_5_4",
+      "data/prospective_m5_4",
+      "experiments/milestone_5_4",
+      "src/semanticflow/optimizer/m54_",
+      "tests/unit/test_m54_",
+      "tests/integration/test_m54_",
+      "src/semanticflow/optimizer/m541_",
+      "tests/unit/test_m541_",
+      "tests/integration/test_m541_"
+    ],
+    "scan_roots": [
+      "results",
+      "docs",
+      "configs",
+      "experiments",
+      "src",
+      "tests",
+      "data/labels"
+    ],
+    "staging_and_quarantine": "results/milestone_5_4/.staging and .quarantine and data/prospective_m5_4/.staging lie under self paths; staging never contains holdout text except the parquet snapshot, which is binary and outside the text scan"
+  },
+  "guarantees": [
+    "Outputs are staged under <parent>/.staging and external snapshots next to their final path; published artifacts are untouched until verification passes.",
+    "Published result directories and snapshots are immutable: identical content is kept, different content is refused (FileExistsError).",
+    "The external snapshot is published and re-verified before the result directory; a crash in between leaves a complete immutable snapshot and no result directory.",
+    "Result directories are published by a single rename on one filesystem.",
+    "verify_published reports INCOMPLETE for a directory without a manifest or whose pinned external snapshot is missing; it is never accepted.",
+    "Orphaned staging from interrupted runs is moved to .quarantine, never published.",
+    "Failures raise GenerationFailure naming the stage; this run's staging is removed.",
+    "Source and implementation hashes are recomputed before publication and must be unchanged; the manifest carries the configuration fingerprint."
+  ],
+  "publication_protocol": "staged-verify-publish-v1",
+  "regression_tests": {
+    "tests/integration/test_m541_offline.py": [
+      "generation reproduces the committed v2 byte-for-byte",
+      "v1 artifacts and historical sources unchanged"
+    ],
+    "tests/integration/test_m54_offline.py": [
+      "regenerating M5.4 v1 cannot replace the frozen v1 directory"
+    ],
+    "tests/unit/test_m541_publication.py": [
+      "failure injected at every stage leaves published artifacts unchanged",
+      "attempted overwrite of a published version is refused",
+      "interrupted publication and orphaned staging are quarantined",
+      "verify-only reports incomplete output",
+      "valid deterministic rerun is UNCHANGED_EXISTING_IDENTICAL"
+    ]
+  },
+  "schema_version": "m5.4.1-artifact-regeneration-safety-v1",
+  "self_test_passed": true,
+  "self_test_results": [
+    {
+      "failure_reported_with_stage": true,
+      "files_left_after_failure": [],
+      "no_result_directory_presented_as_complete": true,
+      "passed": true,
+      "previously_published_unchanged": true,
+      "prior_manifest_verifies": true,
+      "scenario": "failure during source_loading",
+      "staging_cleaned": true
+    },
+    {
+      "failure_reported_with_stage": true,
+      "files_left_after_failure": [],
+      "no_result_directory_presented_as_complete": true,
+      "passed": true,
+      "previously_published_unchanged": true,
+      "prior_manifest_verifies": true,
+      "scenario": "failure during sampling",
+      "staging_cleaned": true
+    },
+    {
+      "failure_reported_with_stage": true,
+      "files_left_after_failure": [],
+      "no_result_directory_presented_as_complete": true,
+      "passed": true,
+      "previously_published_unchanged": true,
+      "prior_manifest_verifies": true,
+      "scenario": "failure during duplicate_validation",
+      "staging_cleaned": true
+    },
+    {
+      "failure_reported_with_stage": true,
+      "files_left_after_failure": [],
+      "no_result_directory_presented_as_complete": true,
+      "passed": true,
+      "previously_published_unchanged": true,
+      "prior_manifest_verifies": true,
+      "scenario": "failure during statistical_analysis",
+      "staging_cleaned": true
+    },
+    {
+      "failure_reported_with_stage": true,
+      "files_left_after_failure": [],
+      "no_result_directory_presented_as_complete": true,
+      "passed": true,
+      "previously_published_unchanged": true,
+      "prior_manifest_verifies": true,
+      "scenario": "failure during parquet_generation",
+      "staging_cleaned": true
+    },
+    {
+      "failure_reported_with_stage": true,
+      "files_left_after_failure": [],
+      "no_result_directory_presented_as_complete": true,
+      "passed": true,
+      "previously_published_unchanged": true,
+      "prior_manifest_verifies": true,
+      "scenario": "failure during artifact_generation",
+      "staging_cleaned": true
+    },
+    {
+      "failure_reported_with_stage": true,
+      "files_left_after_failure": [],
+      "no_result_directory_presented_as_complete": true,
+      "passed": true,
+      "previously_published_unchanged": true,
+      "prior_manifest_verifies": true,
+      "scenario": "failure during integrity_verification",
+      "staging_cleaned": true
+    },
+    {
+      "failure_reported_with_stage": true,
+      "files_left_after_failure": [],
+      "no_result_directory_presented_as_complete": true,
+      "passed": true,
+      "previously_published_unchanged": true,
+      "prior_manifest_verifies": true,
+      "scenario": "failure during external_snapshot_publication",
+      "staging_cleaned": true
+    },
+    {
+      "failure_reported_with_stage": true,
+      "files_left_after_failure": [
+        "snap_results_publication.bin"
+      ],
+      "no_result_directory_presented_as_complete": true,
+      "passed": true,
+      "previously_published_unchanged": true,
+      "prior_manifest_verifies": true,
+      "scenario": "failure during results_publication",
+      "staging_cleaned": true
+    },
+    {
+      "files_left_after_failure": [],
+      "passed": true,
+      "scenario": "attempted replacement of a published version"
+    },
+    {
+      "files_left_after_failure": [],
+      "passed": true,
+      "scenario": "identical deterministic rerun"
+    },
+    {
+      "files_left_after_failure": [],
+      "passed": true,
+      "scenario": "partially written directory without manifest"
+    },
+    {
+      "files_left_after_failure": [],
+      "passed": true,
+      "scenario": "orphaned staging from an interrupted run is quarantined, not published"
+    },
+    {
+      "files_left_after_failure": [],
+      "passed": true,
+      "scenario": "published results whose pinned external snapshot is missing"
+    }
+  ],
+  "self_test_sandbox": "temporary directory outside the repository; synthetic artifacts",
+  "stages": [
+    "source_loading",
+    "sampling",
+    "duplicate_validation",
+    "statistical_analysis",
+    "parquet_generation",
+    "artifact_generation",
+    "integrity_verification",
+    "external_snapshot_publication",
+    "results_publication"
+  ]
+}

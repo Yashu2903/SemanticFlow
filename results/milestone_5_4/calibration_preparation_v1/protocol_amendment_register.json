@@ -1,0 +1,107 @@
+{
+  "amendments": [
+    {
+      "alternatives": [
+        "an exact unconditional paired test (more conservative; needs a new implementation and validation)",
+        "Newcombe's hybrid score interval for paired proportions",
+        "record bootstrap as the primary interval (kept only as a sensitivity analysis)"
+      ],
+      "amendment_id": "A1",
+      "approval_basis": "proposed amendment; requires a recorded human approval",
+      "approval_recorded": false,
+      "exact_proposed_change": "Specify the one-sided Tango score test decision (score at -0.02 > z_0.975) and its validated implementation; method unchanged from v1.",
+      "human_approval_required": true,
+      "motivation": "The v1 draft named the Tango score interval but did not state the decision rule or a validated implementation. M5.4.1 implemented and validated it (7/7 checks; exact type-I error at the margin at most 0.0228 against a nominal 0.025).",
+      "recommendation_provenance": "AI-drafted recommendation by the coding assistant for the researcher's consideration; it is not a decision and records no approval.",
+      "recommended_choice": "approve A1",
+      "scientific_consequence": "The primary non-inferiority decision becomes a fixed, reproducible computation. The test is slightly conservative at the margin.",
+      "status_in_protocol_draft": "PROPOSED_REQUIRES_HUMAN_APPROVAL"
+    },
+    {
+      "alternatives": [
+        "keep the normal approximation (overstates power; not recommended)",
+        "adopt a fixed larger confirmatory size now (Option B of the sample-size memo)"
+      ],
+      "amendment_id": "A2",
+      "approval_basis": "proposed amendment; requires a recorded human approval",
+      "approval_recorded": false,
+      "exact_proposed_change": "Replace the normal-approximation sample-size justification with the exact Tango operating characteristics; status CONFIRMATORY_SAMPLE_SIZE_NOT_YET_VALIDATED; 450 retained provisionally.",
+      "human_approval_required": true,
+      "motivation": "Audit finding 1: v1 sized the study from batch-versus-separate disagreement with a normal approximation. Exact power at the v1 assumption (2% discordance, no difference, 450 recruited, 10% unresolved) is 0.676, not 0.80.",
+      "recommendation_provenance": "AI-drafted recommendation by the coding assistant for the researcher's consideration; it is not a decision and records no approval.",
+      "recommended_choice": "approve A2; it records the status and does not choose a size",
+      "scientific_consequence": "No confirmatory-power claim is made until the sample-size decision is recorded. 450 remains provisional.",
+      "status_in_protocol_draft": "PROPOSED_REQUIRES_HUMAN_APPROVAL"
+    },
+    {
+      "alternatives": [
+        "keep the point-estimate rule (not recommended)",
+        "a Bayesian or decision-theoretic gate (not prepared or validated)",
+        "no pilot; size conservatively (Option B)"
+      ],
+      "amendment_id": "A3",
+      "approval_basis": "proposed amendment; requires a recorded human approval",
+      "approval_recorded": false,
+      "exact_proposed_change": "Replace the 2.06% point-estimate pilot rule with the uncertainty-aware four-outcome gate; record that 60 pilot records cannot confirm adequacy and propose a separately sampled pilot (new holdout version) or a conservative confirmatory size.",
+      "human_approval_required": true,
+      "motivation": "Audit finding 2: the v1 pilot rule used a point estimate and would allow the 450 design with probability 0.662 when the true discordance is 2%. Sixty pilot records cannot bound discordance below what 450 supports.",
+      "recommendation_provenance": "AI-drafted recommendation by the coding assistant for the researcher's consideration; it is not a decision and records no approval.",
+      "recommended_choice": "approve A3 together with the sample-size decision",
+      "scientific_consequence": "With 60 records the gate can never return PROCEED_TO_DESIGN_REVIEW, so the study needs a larger separately sampled pilot, a conservative confirmatory size, or an exploratory designation (sample-size memo Options B-D).",
+      "status_in_protocol_draft": "PROPOSED_REQUIRES_HUMAN_APPROVAL"
+    },
+    {
+      "alternatives": [
+        "an internal pilot or blinded sample-size re-estimation (needs an alpha-control derivation that has not been prepared)"
+      ],
+      "amendment_id": "A4",
+      "approval_basis": "proposed amendment; requires a recorded human approval",
+      "approval_recorded": false,
+      "exact_proposed_change": "Pilot and confirmatory data stay separate; pilot decisions are recorded before any confirmatory outcome analysis; no sizing from representative labels.",
+      "human_approval_required": true,
+      "motivation": "Sizing from confirmatory representative labels, or pooling pilot records into the confirmatory analysis, would bias the primary test.",
+      "recommendation_provenance": "AI-drafted recommendation by the coding assistant for the researcher's consideration; it is not a decision and records no approval.",
+      "recommended_choice": "approve A4",
+      "scientific_consequence": "Pilot evidence informs only the design; the pilot decision is recorded before any confirmatory outcome is analysed; pilot records never enter the primary analysis.",
+      "status_in_protocol_draft": "PROPOSED_REQUIRES_HUMAN_APPROVAL"
+    },
+    {
+      "alternatives": [
+        "revert to simhash-only within the holdout (not recommended)"
+      ],
+      "amendment_id": "A5",
+      "approval_basis": "implemented without data change; requires human ratification as part of the protocol freeze",
+      "approval_recorded": false,
+      "exact_proposed_change": "Near-duplicate rule (simhash Hamming <= 3 OR word-trigram Jaccard >= 0.92) enforced within the holdout at sampling and validation; membership unchanged.",
+      "human_approval_required": true,
+      "motivation": "Audit finding 3: the within-holdout near-duplicate check lacked the trigram Jaccard rule. It is now enforced at sampling and validation.",
+      "recommendation_provenance": "AI-drafted recommendation by the coding assistant for the researcher's consideration; it is not a decision and records no approval.",
+      "recommended_choice": "ratify A5 when the protocol is frozen",
+      "scientific_consequence": "No data change: holdout membership is identical (fingerprint 829d538a...). Sampling and validation now apply the same rule.",
+      "status_in_protocol_draft": "IMPLEMENTED_NO_DATA_CHANGE"
+    },
+    {
+      "alternatives": [
+        "impute the unavailable outcome from observed costs (breaks the budget semantics)",
+        "enlarge reservations (changes the budget and action plan)"
+      ],
+      "amendment_id": "A6",
+      "approval_basis": "proposed amendment; requires a recorded human approval",
+      "approval_recorded": false,
+      "exact_proposed_change": "Prospective policy replay must take verification reservations from the prospective action plan; a verification exceeding its reservation is reported unavailable, never imputed.",
+      "human_approval_required": true,
+      "motivation": "In the Stage D replay one stability-aware outcome needed a verification whose cost exceeded its frozen M5.3.2 reservation. It was reported unavailable, not imputed. The rule makes this explicit for the prospective study.",
+      "recommendation_provenance": "AI-drafted recommendation by the coding assistant for the researcher's consideration; it is not a decision and records no approval.",
+      "recommended_choice": "approve A6",
+      "scientific_consequence": "Policy outcomes that would exceed their reservation are reported as unavailable and counted as missing for that policy, never imputed. This can reduce the records available for a policy comparison.",
+      "status_in_protocol_draft": "PROPOSED_REQUIRES_HUMAN_APPROVAL"
+    }
+  ],
+  "approval_mechanism": "No approval event exists for any amendment. Approval must be recorded by the researcher (for example in the protocol-freeze decision); this register records none.",
+  "approvals_recorded": 0,
+  "schema_version": "m5.4.2-protocol-amendment-register-v1",
+  "source": "results/milestone_5_4/offline_preparation_v2/revised_prospective_protocol_draft.json",
+  "source_motivation": "docs/milestone_5_4/M5.4.1_STATISTICAL_AND_SAMPLING_CORRECTIONS.md",
+  "source_protocol_fingerprint": "f3acdd03ec2a5a67e48b481bef9f02d1ff50a2a337cd8dc8a54f0a0ecbb7d602",
+  "status": "AWAITING_HUMAN_DECISIONS"
+}

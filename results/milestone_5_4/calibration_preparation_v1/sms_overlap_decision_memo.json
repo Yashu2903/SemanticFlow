@@ -1,0 +1,127 @@
+{
+  "common": [
+    "neither option changes the representative holdout or its membership",
+    "the single representative-to-representative template pair is unaffected by either option and is not a calibration issue",
+    "calibration has not started, so either option can still be applied cleanly"
+  ],
+  "finding": {
+    "calibration_records_involved": [
+      "m54eval_3cc481e84c942dc2c2da3d73",
+      "m54eval_8dc4464939404c87e85dadc5",
+      "m54eval_ddf1b3701a8ecbcf9e85471b"
+    ],
+    "directed_pairs_with_calibration_records": 6,
+    "evaluated_records_affected": [
+      "m54eval_161227aa093c7fca77abb998",
+      "m54eval_c04985c0a0486302c2089df3"
+    ],
+    "evaluated_records_affected_by_cohort": {
+      "representative_confirmatory": 2
+    },
+    "near_duplicate_under_frozen_rules": false,
+    "risk": "Reviewers see the calibration texts before labelling; they would meet the same templated opening again in these evaluated records.",
+    "rule": "M5.4 quotation rule: the first 12 normalized words of one record occur verbatim in another; not the frozen near-duplicate rule (no pair reaches Jaccard 0.92 or simhash Hamming <= 3)",
+    "source": "results/milestone_5_4/offline_preparation_v2/holdout_integrity_verification.json"
+  },
+  "options": [
+    {
+      "consequences": [
+        "calibration can start with the existing v1 item set (160 items)",
+        "reviewers meet the shared SMS template opening during calibration and again in 2 representative records; their labels there may be anchored by the calibration discussion",
+        "excluding 2 of 450 records changes the effective size by 2 and can move the paired difference estimate by at most about 2/n"
+      ],
+      "name": "Retain the current calibration set; pre-register a sensitivity analysis",
+      "option": "1",
+      "package_id": "m542cal_A_00a0210210815239",
+      "preregistered_sensitivity_analysis": {
+        "excluded_evaluation_ids": [
+          "m54eval_161227aa093c7fca77abb998",
+          "m54eval_c04985c0a0486302c2089df3"
+        ],
+        "exclusion_set_fingerprint": "1f01c064ab213afca0de4585413311505bf496a99593409850415f45c37197ee",
+        "primary_analysis": "unchanged; includes every representative record",
+        "sensitivity": "repeat both co-primary endpoints excluding the affected representative records listed here; report both results; if the conclusions differ, the primary conclusion is reported as sensitive to template exposure"
+      },
+      "reviewer_package": "reviewer_packages/variant_A_current_calibration_set"
+    },
+    {
+      "candidate": "revised_calibration_candidate/revised_calibration_candidate_v2.parquet",
+      "consequences": [
+        "3 calibration records replaced; 151 of 160 items unchanged; 9 new items",
+        "remaining calibration-to-evaluated template overlap: 0 pairs",
+        "holdout snapshot and representative membership unchanged; the v1 calibration package stays preserved as a superseded draft",
+        "replacements follow the replaced records' own selection rules from the same frozen ranking window, so the calibration design is preserved",
+        "the candidate is a new versioned draft; it replaces nothing until the researcher selects it"
+      ],
+      "name": "Use the revised calibration candidate (shared-template records replaced)",
+      "option": "2",
+      "package_id": "m542cal_B_20353c7a21f69088",
+      "replacements": {
+        "m51_sms_prize_urgency_contact": {
+          "candidates_skipped": {
+            "already_chosen": 3,
+            "holdout_member": 30,
+            "shares_12_word_opening_with_holdout_or_replacement": 3
+          },
+          "replacements": [
+            {
+              "replaced_evaluation_id": "m54eval_3cc481e84c942dc2c2da3d73",
+              "replaced_rank_position": 254,
+              "replaced_selection_rule": "frozen_boundary_lexicon_in_rank_window",
+              "replacement_content_sha256": "926b950e1aaef748e253e61fc8ee0bdcdc8a432fbc56970e06f53133ad43619a",
+              "replacement_evaluation_id": "m54eval_831bb115fb0e2bd1fe852e7d",
+              "replacement_exposure_qualification": "QUALIFIED_FOR_INDEPENDENT_EVALUATION",
+              "replacement_rank_position": 459,
+              "replacement_record_id": "sms_spam:d8c596f11253d2db51fea54f",
+              "replacement_selection_rule": "m5.4.2_replacement_for_template_overlap:frozen_boundary_lexicon_in_rank_window",
+              "replacement_selection_score": 4.0,
+              "replacement_source_record_id": "sms:3529:926b950e1aaef748"
+            },
+            {
+              "replaced_evaluation_id": "m54eval_8dc4464939404c87e85dadc5",
+              "replaced_rank_position": 2548,
+              "replaced_selection_rule": "frozen_boundary_lexicon_in_rank_window",
+              "replacement_content_sha256": "55e1d274a381c29b9295538e80b066c1c8bea37ff88719347b9971e056643419",
+              "replacement_evaluation_id": "m54eval_78e71adabc2895678513f00f",
+              "replacement_exposure_qualification": "QUALIFIED_FOR_INDEPENDENT_EVALUATION",
+              "replacement_rank_position": 704,
+              "replacement_record_id": "sms_spam:c71c7df1a8123946c67c150d",
+              "replacement_selection_rule": "m5.4.2_replacement_for_template_overlap:frozen_boundary_lexicon_in_rank_window",
+              "replacement_selection_score": 4.0,
+              "replacement_source_record_id": "sms:2693:55e1d274a381c29b"
+            },
+            {
+              "replaced_evaluation_id": "m54eval_ddf1b3701a8ecbcf9e85471b",
+              "replaced_rank_position": 2832,
+              "replaced_selection_rule": "frozen_boundary_lexicon_in_rank_window",
+              "replacement_content_sha256": "5918ffcf66c16c10b45249610669eb520d6ef8dcc9fa2e3532d5c06bb0da251d",
+              "replacement_evaluation_id": "m54eval_73012910e1c4eca85cba2ac5",
+              "replacement_exposure_qualification": "QUALIFIED_FOR_INDEPENDENT_EVALUATION",
+              "replacement_rank_position": 1791,
+              "replacement_record_id": "sms_spam:e8fb7051fd37e89b91f09167",
+              "replacement_selection_rule": "m5.4.2_replacement_for_template_overlap:frozen_boundary_lexicon_in_rank_window",
+              "replacement_selection_score": 4.0,
+              "replacement_source_record_id": "sms:2207:5918ffcf66c16c10"
+            }
+          ],
+          "sampler_reproduction_checks": {
+            "boundary_picks_reproduce_frozen_calibration": true,
+            "eligible_prefix_reproduces_frozen_holdout": true,
+            "frozen_stress_records_inside_window": true,
+            "window_size": true
+          },
+          "window_records_available": 2000
+        }
+      },
+      "reviewer_package": "reviewer_packages/variant_B_revised_calibration_candidate"
+    }
+  ],
+  "recommendation": {
+    "provenance": "AI-drafted recommendation by the coding assistant for the researcher's consideration; it is not a decision and records no approval.",
+    "text": "Option 2 removes the exposure before calibration starts at the cost of replacing three calibration records; Option 1 keeps the existing set and relies on a sensitivity analysis. Either is defensible; Option 2 is cleaner."
+  },
+  "requires_explicit_researcher_selection": true,
+  "schema_version": "m5.4.2-sms-overlap-decision-memo-v1",
+  "selected_option": null,
+  "status": "DECISION_REQUIRED_NO_OPTION_SELECTED"
+}

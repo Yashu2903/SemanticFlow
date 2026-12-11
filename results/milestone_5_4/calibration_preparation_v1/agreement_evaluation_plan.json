@@ -1,0 +1,40 @@
+{
+  "after_gates": [
+    "every disagreement is adjudicated by a human (validate_calibration_adjudications)",
+    "the researcher records a rubric decision (validate_freeze_decision): FREEZE_RUBRIC_V4 only if the gates are met and every disagreement is adjudicated",
+    "meeting the gates never freezes the rubric automatically"
+  ],
+  "gates": {
+    "evaluation": "m54_rubric.calibration_agreement (unchanged)",
+    "focus_predicates": [
+      "banking_card_related",
+      "beauty_hard_to_use",
+      "beauty_malfunction"
+    ],
+    "note": "The frozen draft protocol requires kappa >= 0.60 overall AND for each focus predicate, and raw agreement >= 0.80 for each focus predicate.",
+    "thresholds": {
+      "distinct_reviewers_required": 2,
+      "minimum_kappa_per_focus_predicate": 0.6,
+      "minimum_overall_kappa": 0.6,
+      "minimum_raw_agreement_per_focus_predicate": 0.8
+    },
+    "verified_against": "results/milestone_5_4/offline_preparation_v1/reviewer_calibration_package/calibration_protocol.json"
+  },
+  "if_gates_fail": [
+    "the agreement report adds a rubric-calibration report grouping disputes by predicate and kind",
+    "a revised wording becomes a new rubric draft version and is calibrated on fresh calibration records; no confirmatory data are touched"
+  ],
+  "limitations": [
+    "20 records per workload give wide intervals; the gates screen for gross misunderstanding, and disagreement review is the main purpose",
+    "calibration judgments are never used as evaluation labels"
+  ],
+  "metrics": [
+    "raw agreement with exact 95% Clopper-Pearson interval (overall, by workload, by predicate)",
+    "Cohen's kappa over the five judgment categories (m536_adjudication.cohens_kappa)",
+    "unresolved-judgment rates (AMBIGUOUS, INSUFFICIENT_EVIDENCE, INVALID_ITEM) per reviewer, overall and by predicate",
+    "disagreement kinds: direct TRUE/FALSE conflicts, conflicts involving AMBIGUOUS or INSUFFICIENT_EVIDENCE, conflicts involving INVALID_ITEM",
+    "rubric-interpretation disagreements: disagreements on focus predicates or on items governed by v4 case rules, with both rationales"
+  ],
+  "schema_version": "m5.4.2-agreement-evaluation-plan-v1",
+  "unit": "predicate item, matched by calibration_item_id (never row position)"
+}

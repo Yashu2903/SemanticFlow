@@ -1,0 +1,1583 @@
+{
+  "definitions": {
+    "correctness_disagreement": "exactly one of the two methods matches human query truth; needs determinate, validated human truth",
+    "decision_disagreement": "the two methods return different query decisions on the same observed actions (model versus model; needs no human labels)",
+    "hybrid_disagreement": "batch and separate agree on the query but the selective policy, combining unverified batch and verified separate predicate decisions, differs",
+    "relationship": "On shared observations, equal query decisions imply equal correctness under any binary truth, so correctness discordance <= decision discordance. The direction (which method is right) is not identified by decisions."
+  },
+  "directional_correctness_evidence": {
+    "interpretation": "Provisional, unapproved labels on diagnostically selected records. These cells describe what was observed; they are not a population correctness-disagreement rate and do not identify the direction of differences on new records.",
+    "scenarios": {
+      "combined_provisional": {
+        "correctness_differs_while_decisions_agree": 0,
+        "label_scenario": "combined_provisional",
+        "label_status": "PROVISIONAL_NOT_APPROVED",
+        "record_level_comparison": {
+          "policy_more_often_correct": 0,
+          "reference_more_often_correct": 2,
+          "tied": 13
+        },
+        "records_unresolved": 1,
+        "records_with_determinate_truth": 15,
+        "records_without_labels": 16,
+        "trial_level_cells_dependent_repetitions": {
+          "both_correct": 33,
+          "both_incorrect": 10,
+          "policy_correct_reference_incorrect": 0,
+          "policy_incorrect_reference_correct": 2
+        }
+      },
+      "reviewer_1": {
+        "correctness_differs_while_decisions_agree": 0,
+        "label_scenario": "reviewer_1",
+        "label_status": "PROVISIONAL_NOT_APPROVED",
+        "record_level_comparison": {
+          "policy_more_often_correct": 1,
+          "reference_more_often_correct": 1,
+          "tied": 9
+        },
+        "records_unresolved": 5,
+        "records_with_determinate_truth": 11,
+        "records_without_labels": 16,
+        "trial_level_cells_dependent_repetitions": {
+          "both_correct": 26,
+          "both_incorrect": 5,
+          "policy_correct_reference_incorrect": 1,
+          "policy_incorrect_reference_correct": 1
+        }
+      },
+      "reviewer_2": {
+        "correctness_differs_while_decisions_agree": 0,
+        "label_scenario": "reviewer_2",
+        "label_status": "PROVISIONAL_NOT_APPROVED",
+        "record_level_comparison": {
+          "policy_more_often_correct": 0,
+          "reference_more_often_correct": 2,
+          "tied": 14
+        },
+        "records_unresolved": 0,
+        "records_with_determinate_truth": 16,
+        "records_without_labels": 16,
+        "trial_level_cells_dependent_repetitions": {
+          "both_correct": 36,
+          "both_incorrect": 10,
+          "policy_correct_reference_incorrect": 0,
+          "policy_incorrect_reference_correct": 2
+        }
+      }
+    },
+    "status": "PROVISIONAL_DIAGNOSTIC_NO_VALIDATED_CORRECTNESS_DISAGREEMENT_RATE"
+  },
+  "evidence_fingerprint": "e07f35ae2bf68e0a4d4c3f568c4152c49586bf97e9ee5be80ff83e1021bc9162",
+  "frozen_policy_replay": {
+    "development_profile_fingerprint": "904d4e1ee673af710019f4f9b2c9671e20b247ca41274f7487b3d26e22a57a9a",
+    "implementation": "m533_stability.replay_trial (unchanged), trust_verified_separate",
+    "profile_refit": false,
+    "prompt_compatibility": {
+      "compatible": true,
+      "m532_session_actions_checked": 357,
+      "m532_session_problems": [],
+      "stage_d_operators_checked": 11,
+      "stage_d_problems": [],
+      "statement": "Same model identifier, threshold, prompt template version, predicate instructions, and batch predicate grouping. Stage D ran earlier (M5.1) than the M5.3.2 session; provider-side drift between sessions cannot be excluded."
+    }
+  },
+  "human_truth_availability": {
+    "approved_gold_records": 0,
+    "m533_records_by_truth_status": {
+      "NO_HUMAN_TRUTH": 16,
+      "PROVISIONAL_HUMAN_LABELS_DETERMINATE": 15,
+      "PROVISIONAL_HUMAN_LABELS_UNRESOLVED": 1
+    },
+    "m536_approval_events_recorded": 0,
+    "stage_d_records_with_human_truth": 0
+  },
+  "m51_stage_d_replay": {
+    "counterfactual_coverage": "complete for every record and policy",
+    "human_truth": "NONE (no human labels exist for Stage D records)",
+    "limitations": [
+      "Records belong to the exposed M5.1 snapshot; usable as planning evidence only.",
+      "The M5.3.2/M5.3.3 policy design was motivated by Stage D batching false negatives, so Stage D is not independent of policy design.",
+      "Single historical execution; run-to-run instability and provider drift since M5.1 are not represented.",
+      "Decision disagreement only; correctness direction unknown.",
+      "Where a Stage D verification cost exceeds the frozen M5.3.2 reservation the frozen replay refuses it; such trials are reported unavailable, not imputed (prospective reservations must come from the prospective action plan)."
+    ],
+    "overlap_with_profile_development_records": 0,
+    "policies": {
+      "always_batch": {
+        "decision_discordance_exact_95_two_sided": [
+          0.0005158571322381178,
+          0.007288522609490504
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.006448592460510657,
+        "discordant_record_ids": [
+          "amazon_all_beauty:05bd55b2ed4a8e2cc44a8153",
+          "amazon_all_beauty:7fa2c31390599947ed9fad27",
+          "banking77_queries:79b1defb8d3744eecffa7361"
+        ],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 1.599020499999999e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              6.329251690484483e-05,
+              0.013849769962013515
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.011804304453987273,
+            "discordant_record_ids": [
+              "banking77_queries:79b1defb8d3744eecffa7361"
+            ],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.6438065e-05,
+            "policy": "always_batch",
+            "predicate_mismatches_with_separate_total": 6,
+            "record_level_decision_discordance": 0.0025,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 1,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 1,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0006060978093220815,
+              0.017944144605585348
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.01565517993646815,
+            "discordant_record_ids": [
+              "amazon_all_beauty:05bd55b2ed4a8e2cc44a8153",
+              "amazon_all_beauty:7fa2c31390599947ed9fad27"
+            ],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.5963675000000003e-05,
+            "policy": "always_batch",
+            "predicate_mismatches_with_separate_total": 4,
+            "record_level_decision_discordance": 0.005,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 2,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 2,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.009179804583665262
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.0074613555287996024,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.5568875000000008e-05,
+            "policy": "always_batch",
+            "predicate_mismatches_with_separate_total": 2,
+            "record_level_decision_discordance": 0.0,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "always_batch",
+        "predicate_mismatches_with_separate_total": 12,
+        "record_level_decision_discordance": 0.0025,
+        "records": 1200,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+        "records_with_any_query_decision_differing_from_separate": 3,
+        "records_with_complete_outcomes": 1200,
+        "trials": 1200,
+        "trials_with_query_decision_differing_from_separate": 3,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      },
+      "always_separate": {
+        "decision_discordance_exact_95_two_sided": [
+          0.0,
+          0.0030693461081002836
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.00249333003751867,
+        "discordant_record_ids": [],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 1.6307654999999993e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.009179804583665262
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.0074613555287996024,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.7847269999999982e-05,
+            "policy": "always_separate",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 6,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.009179804583665262
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.0074613555287996024,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.666360500000001e-05,
+            "policy": "always_separate",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 4,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.009179804583665262
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.0074613555287996024,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.4412090000000003e-05,
+            "policy": "always_separate",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 2,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "always_separate",
+        "predicate_mismatches_with_separate_total": 0,
+        "record_level_decision_discordance": 0.0,
+        "records": 1200,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 12,
+        "records_with_any_query_decision_differing_from_separate": 0,
+        "records_with_complete_outcomes": 1200,
+        "trials": 1200,
+        "trials_with_query_decision_differing_from_separate": 0,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      },
+      "cost_risk_aware": {
+        "decision_discordance_exact_95_two_sided": [
+          0.00020190483438775608,
+          0.006007480796117695
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.005237111805137645,
+        "discordant_record_ids": [
+          "amazon_all_beauty:7fa2c31390599947ed9fad27",
+          "banking77_queries:79b1defb8d3744eecffa7361"
+        ],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 1.605687999999999e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              6.329251690484483e-05,
+              0.013849769962013515
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.011804304453987273,
+            "discordant_record_ids": [
+              "banking77_queries:79b1defb8d3744eecffa7361"
+            ],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.6471875e-05,
+            "policy": "cost_risk_aware",
+            "predicate_mismatches_with_separate_total": 6,
+            "record_level_decision_discordance": 0.0025,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 1,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 1,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              6.329251690484483e-05,
+              0.013849769962013515
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.011804304453987273,
+            "discordant_record_ids": [
+              "amazon_all_beauty:7fa2c31390599947ed9fad27"
+            ],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.612989e-05,
+            "policy": "cost_risk_aware",
+            "predicate_mismatches_with_separate_total": 3,
+            "record_level_decision_discordance": 0.0025,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 1,
+            "records_with_any_query_decision_differing_from_separate": 1,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 1,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.009179804583665262
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.0074613555287996024,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.5568875000000008e-05,
+            "policy": "cost_risk_aware",
+            "predicate_mismatches_with_separate_total": 2,
+            "record_level_decision_discordance": 0.0,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "cost_risk_aware",
+        "predicate_mismatches_with_separate_total": 11,
+        "record_level_decision_discordance": 0.0016666666666666668,
+        "records": 1200,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 1,
+        "records_with_any_query_decision_differing_from_separate": 2,
+        "records_with_complete_outcomes": 1200,
+        "trials": 1200,
+        "trials_with_query_decision_differing_from_separate": 2,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      },
+      "fixed_margin_0_05": {
+        "decision_discordance_exact_95_two_sided": [
+          0.0,
+          0.0030693461081002836
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.00249333003751867,
+        "discordant_record_ids": [],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 1.6762024999999995e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.009179804583665262
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.0074613555287996024,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.726872e-05,
+            "policy": "fixed_margin_0_05",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 6,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.009179804583665262
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.0074613555287996024,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.6594094999999997e-05,
+            "policy": "fixed_margin_0_05",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 4,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.009179804583665262
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.0074613555287996024,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.6423260000000013e-05,
+            "policy": "fixed_margin_0_05",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 2,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "fixed_margin_0_05",
+        "predicate_mismatches_with_separate_total": 0,
+        "record_level_decision_discordance": 0.0,
+        "records": 1200,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 12,
+        "records_with_any_query_decision_differing_from_separate": 0,
+        "records_with_complete_outcomes": 1200,
+        "trials": 1200,
+        "trials_with_query_decision_differing_from_separate": 0,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      },
+      "stability_aware": {
+        "decision_discordance_exact_95_two_sided": [
+          0.0,
+          0.003071902093846708
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.0024954069487039326,
+        "discordant_record_ids": [],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 1.7318326939115926e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.009179804583665262
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.0074613555287996024,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.8101370000000007e-05,
+            "policy": "stability_aware",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 6,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.009202705423403425
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.007479985554768396,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.7023684210526313e-05,
+            "policy": "stability_aware",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 4,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 399,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 1,
+            "unavailable_reasons": {
+              "VERIFICATION_COST_EXCEEDED_FROZEN_RESERVATION": 1
+            }
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.009179804583665262
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.0074613555287996024,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.6829190000000014e-05,
+            "policy": "stability_aware",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 400,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 2,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 400,
+            "trials": 400,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "stability_aware",
+        "predicate_mismatches_with_separate_total": 0,
+        "record_level_decision_discordance": 0.0,
+        "records": 1200,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 12,
+        "records_with_any_query_decision_differing_from_separate": 0,
+        "records_with_complete_outcomes": 1199,
+        "trials": 1200,
+        "trials_with_query_decision_differing_from_separate": 0,
+        "unavailable_or_incomplete_trials": 1,
+        "unavailable_reasons": {
+          "VERIFICATION_COST_EXCEEDED_FROZEN_RESERVATION": 1
+        }
+      }
+    },
+    "population": "1,200 M5.1 Stage D held-out records (400 uniformly sampled per workload); one execution of the batch and every separate operator per record",
+    "reproduces_pinned_batch_vs_separate_count": true
+  },
+  "m533_repeatability_replay": {
+    "development_caveat": "the frozen profile was fitted on these records; in-sample, diagnostic only",
+    "development_partition_in_sample": {
+      "always_batch": {
+        "decision_discordance_exact_95_two_sided": [
+          0.0,
+          0.2059072142078227
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.17074972298248092,
+        "discordant_record_ids": [],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 1.6579499999999996e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.3694166475528192
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.3123439780663678,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.6710749999999996e-05,
+            "policy": "always_batch",
+            "predicate_mismatches_with_separate_total": 2,
+            "record_level_decision_discordance": 0.0,
+            "records": 8,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 8,
+            "trials": 24,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.5218237501049814
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.4507197283469411,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.61364e-05,
+            "policy": "always_batch",
+            "predicate_mismatches_with_separate_total": 2,
+            "record_level_decision_discordance": 0.0,
+            "records": 5,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 5,
+            "trials": 15,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.7075982261787133
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.6315968501359612,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.6968e-05,
+            "policy": "always_batch",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 3,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 3,
+            "trials": 9,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "always_batch",
+        "predicate_mismatches_with_separate_total": 4,
+        "record_level_decision_discordance": 0.0,
+        "records": 16,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+        "records_with_any_query_decision_differing_from_separate": 0,
+        "records_with_complete_outcomes": 16,
+        "trials": 48,
+        "trials_with_query_decision_differing_from_separate": 0,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      },
+      "always_separate": {
+        "decision_discordance_exact_95_two_sided": [
+          0.0,
+          0.2059072142078227
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.17074972298248092,
+        "discordant_record_ids": [],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 2.6509874999999997e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.3694166475528192
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.3123439780663678,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.181375e-05,
+            "policy": "always_separate",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 8,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 2,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 8,
+            "trials": 24,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.5218237501049814
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.4507197283469411,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.38728e-05,
+            "policy": "always_separate",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 5,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 2,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 5,
+            "trials": 15,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.7075982261787133
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.6315968501359612,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 4.3428e-05,
+            "policy": "always_separate",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 3,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 3,
+            "trials": 9,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "always_separate",
+        "predicate_mismatches_with_separate_total": 0,
+        "record_level_decision_discordance": 0.0,
+        "records": 16,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 4,
+        "records_with_any_query_decision_differing_from_separate": 0,
+        "records_with_complete_outcomes": 16,
+        "trials": 48,
+        "trials_with_query_decision_differing_from_separate": 0,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      },
+      "cost_risk_aware": {
+        "decision_discordance_exact_95_two_sided": [
+          0.0,
+          0.2059072142078227
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.17074972298248092,
+        "discordant_record_ids": [],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 1.7424749999999996e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.3694166475528192
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.3123439780663678,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.6710749999999996e-05,
+            "policy": "cost_risk_aware",
+            "predicate_mismatches_with_separate_total": 2,
+            "record_level_decision_discordance": 0.0,
+            "records": 8,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 8,
+            "trials": 24,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.5218237501049814
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.4507197283469411,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.8841199999999995e-05,
+            "policy": "cost_risk_aware",
+            "predicate_mismatches_with_separate_total": 2,
+            "record_level_decision_discordance": 0.0,
+            "records": 5,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 5,
+            "trials": 15,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.7075982261787133
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.6315968501359612,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.6968e-05,
+            "policy": "cost_risk_aware",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 3,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 3,
+            "trials": 9,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "cost_risk_aware",
+        "predicate_mismatches_with_separate_total": 4,
+        "record_level_decision_discordance": 0.0,
+        "records": 16,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+        "records_with_any_query_decision_differing_from_separate": 0,
+        "records_with_complete_outcomes": 16,
+        "trials": 48,
+        "trials_with_query_decision_differing_from_separate": 0,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      },
+      "fixed_margin_0_05": {
+        "decision_discordance_exact_95_two_sided": [
+          0.0,
+          0.2059072142078227
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.17074972298248092,
+        "discordant_record_ids": [],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 2.145325e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.3694166475528192
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.3123439780663678,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.1831249999999995e-05,
+            "policy": "fixed_margin_0_05",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 8,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 2,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 8,
+            "trials": 24,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.5218237501049814
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.4507197283469411,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.3539599999999994e-05,
+            "policy": "fixed_margin_0_05",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 5,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 2,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 5,
+            "trials": 15,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.7075982261787133
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.6315968501359612,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.6968e-05,
+            "policy": "fixed_margin_0_05",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 3,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 3,
+            "trials": 9,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "fixed_margin_0_05",
+        "predicate_mismatches_with_separate_total": 0,
+        "record_level_decision_discordance": 0.0,
+        "records": 16,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 4,
+        "records_with_any_query_decision_differing_from_separate": 0,
+        "records_with_complete_outcomes": 16,
+        "trials": 48,
+        "trials_with_query_decision_differing_from_separate": 0,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      },
+      "stability_aware": {
+        "decision_discordance_exact_95_two_sided": [
+          0.0,
+          0.2059072142078227
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.17074972298248092,
+        "discordant_record_ids": [],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 2.4097500000000004e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.3694166475528192
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.3123439780663678,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.5215749999999993e-05,
+            "policy": "stability_aware",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 8,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 2,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 8,
+            "trials": 24,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.5218237501049814
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.4507197283469411,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.6585999999999996e-05,
+            "policy": "stability_aware",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 5,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 2,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 5,
+            "trials": 15,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.7075982261787133
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.6315968501359612,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.6968e-05,
+            "policy": "stability_aware",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 3,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 3,
+            "trials": 9,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "stability_aware",
+        "predicate_mismatches_with_separate_total": 0,
+        "record_level_decision_discordance": 0.0,
+        "records": 16,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 4,
+        "records_with_any_query_decision_differing_from_separate": 0,
+        "records_with_complete_outcomes": 16,
+        "trials": 48,
+        "trials_with_query_decision_differing_from_separate": 0,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      }
+    },
+    "evaluation_partition": {
+      "always_batch": {
+        "decision_discordance_exact_95_two_sided": [
+          0.040473733905946,
+          0.4564565462316117
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.4165722807061528,
+        "discordant_record_ids": [
+          "amazon_all_beauty:3efa20a8bc5e5ca3be4053cb",
+          "banking77_queries:844d512f74d95220db6b6a43",
+          "sms_spam:6dc7d339776afc542b390e3d"
+        ],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 1.704150000000001e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0028091367465992167,
+              0.4824965149173369
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.4291355470314344,
+            "discordant_record_ids": [
+              "banking77_queries:844d512f74d95220db6b6a43"
+            ],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.6702e-05,
+            "policy": "always_batch",
+            "predicate_mismatches_with_separate_total": 6,
+            "record_level_decision_discordance": 0.1111111111111111,
+            "records": 9,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 1,
+            "records_with_complete_outcomes": 9,
+            "trials": 27,
+            "trials_with_query_decision_differing_from_separate": 2,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.00630946320970982,
+              0.8058795503167566
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.7513953742698183,
+            "discordant_record_ids": [
+              "amazon_all_beauty:3efa20a8bc5e5ca3be4053cb"
+            ],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.8564000000000004e-05,
+            "policy": "always_batch",
+            "predicate_mismatches_with_separate_total": 1,
+            "record_level_decision_discordance": 0.25,
+            "records": 4,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 1,
+            "records_with_complete_outcomes": 4,
+            "trials": 12,
+            "trials_with_query_decision_differing_from_separate": 1,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.008403758659612626,
+              0.9057006759497539
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.8646496378284161,
+            "discordant_record_ids": [
+              "sms_spam:6dc7d339776afc542b390e3d"
+            ],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.603e-05,
+            "policy": "always_batch",
+            "predicate_mismatches_with_separate_total": 1,
+            "record_level_decision_discordance": 0.3333333333333333,
+            "records": 3,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 1,
+            "records_with_complete_outcomes": 3,
+            "trials": 9,
+            "trials_with_query_decision_differing_from_separate": 1,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "always_batch",
+        "predicate_mismatches_with_separate_total": 8,
+        "record_level_decision_discordance": 0.1875,
+        "records": 16,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+        "records_with_any_query_decision_differing_from_separate": 3,
+        "records_with_complete_outcomes": 16,
+        "trials": 48,
+        "trials_with_query_decision_differing_from_separate": 4,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      },
+      "always_separate": {
+        "decision_discordance_exact_95_two_sided": [
+          0.0,
+          0.2059072142078227
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.17074972298248092,
+        "discordant_record_ids": [],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 2.6103000000000007e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.3362671168799428
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.2831288355631135,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.6120888888888887e-05,
+            "policy": "always_separate",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 9,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 3,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 9,
+            "trials": 27,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.6023646356164745
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.5271291954984121,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.9032500000000007e-05,
+            "policy": "always_separate",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 4,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 1,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 4,
+            "trials": 12,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.7075982261787133
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.6315968501359612,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.2143333333333335e-05,
+            "policy": "always_separate",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 3,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 1,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 3,
+            "trials": 9,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "always_separate",
+        "predicate_mismatches_with_separate_total": 0,
+        "record_level_decision_discordance": 0.0,
+        "records": 16,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 5,
+        "records_with_any_query_decision_differing_from_separate": 0,
+        "records_with_complete_outcomes": 16,
+        "trials": 48,
+        "trials_with_query_decision_differing_from_separate": 0,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      },
+      "cost_risk_aware": {
+        "decision_discordance_exact_95_two_sided": [
+          0.015513603815414001,
+          0.38347623684926346
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.3438251992295893,
+        "discordant_record_ids": [
+          "amazon_all_beauty:3efa20a8bc5e5ca3be4053cb",
+          "sms_spam:6dc7d339776afc542b390e3d"
+        ],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 1.8153625000000014e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.3362671168799428
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.2831288355631135,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.8158e-05,
+            "policy": "cost_risk_aware",
+            "predicate_mismatches_with_separate_total": 4,
+            "record_level_decision_discordance": 0.0,
+            "records": 9,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 1,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 9,
+            "trials": 27,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.00630946320970982,
+              0.8058795503167566
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.7513953742698183,
+            "discordant_record_ids": [
+              "amazon_all_beauty:3efa20a8bc5e5ca3be4053cb"
+            ],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.97365e-05,
+            "policy": "cost_risk_aware",
+            "predicate_mismatches_with_separate_total": 1,
+            "record_level_decision_discordance": 0.25,
+            "records": 4,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 1,
+            "records_with_complete_outcomes": 4,
+            "trials": 12,
+            "trials_with_query_decision_differing_from_separate": 1,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.008403758659612626,
+              0.9057006759497539
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.8646496378284161,
+            "discordant_record_ids": [
+              "sms_spam:6dc7d339776afc542b390e3d"
+            ],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 1.603e-05,
+            "policy": "cost_risk_aware",
+            "predicate_mismatches_with_separate_total": 1,
+            "record_level_decision_discordance": 0.3333333333333333,
+            "records": 3,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 1,
+            "records_with_complete_outcomes": 3,
+            "trials": 9,
+            "trials_with_query_decision_differing_from_separate": 1,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "cost_risk_aware",
+        "predicate_mismatches_with_separate_total": 6,
+        "record_level_decision_discordance": 0.125,
+        "records": 16,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 1,
+        "records_with_any_query_decision_differing_from_separate": 2,
+        "records_with_complete_outcomes": 16,
+        "trials": 48,
+        "trials_with_query_decision_differing_from_separate": 2,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      },
+      "fixed_margin_0_05": {
+        "decision_discordance_exact_95_two_sided": [
+          0.001581111722765982,
+          0.3023207384345319
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.2639573972885685,
+        "discordant_record_ids": [
+          "sms_spam:6dc7d339776afc542b390e3d"
+        ],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 2.4056374999999994e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.3362671168799428
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.2831288355631135,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.4159333333333334e-05,
+            "policy": "fixed_margin_0_05",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 9,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 3,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 9,
+            "trials": 27,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.6023646356164745
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.5271291954984121,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.51965e-05,
+            "policy": "fixed_margin_0_05",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 4,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 1,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 4,
+            "trials": 12,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.008403758659612626,
+              0.9057006759497539
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.8646496378284161,
+            "discordant_record_ids": [
+              "sms_spam:6dc7d339776afc542b390e3d"
+            ],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.2227333333333333e-05,
+            "policy": "fixed_margin_0_05",
+            "predicate_mismatches_with_separate_total": 1,
+            "record_level_decision_discordance": 0.3333333333333333,
+            "records": 3,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 0,
+            "records_with_any_query_decision_differing_from_separate": 1,
+            "records_with_complete_outcomes": 3,
+            "trials": 9,
+            "trials_with_query_decision_differing_from_separate": 1,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "fixed_margin_0_05",
+        "predicate_mismatches_with_separate_total": 1,
+        "record_level_decision_discordance": 0.0625,
+        "records": 16,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 4,
+        "records_with_any_query_decision_differing_from_separate": 1,
+        "records_with_complete_outcomes": 16,
+        "trials": 48,
+        "trials_with_query_decision_differing_from_separate": 1,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      },
+      "stability_aware": {
+        "decision_discordance_exact_95_two_sided": [
+          0.0,
+          0.2059072142078227
+        ],
+        "decision_discordance_exact_one_sided_95_upper": 0.17074972298248092,
+        "discordant_record_ids": [],
+        "hybrid_discordant_record_ids": [],
+        "mean_cost_usd_per_trial": 2.673212499999999e-05,
+        "per_workload": {
+          "m51_banking_card_unauthorized_refund": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.3362671168799428
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.2831288355631135,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.7191111111111114e-05,
+            "policy": "stability_aware",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 9,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 3,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 9,
+            "trials": 27,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_beauty_failure_usability": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.6023646356164745
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.5271291954984121,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.6753999999999998e-05,
+            "policy": "stability_aware",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 4,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 1,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 4,
+            "trials": 12,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          },
+          "m51_sms_prize_urgency_contact": {
+            "decision_discordance_exact_95_two_sided": [
+              0.0,
+              0.7075982261787133
+            ],
+            "decision_discordance_exact_one_sided_95_upper": 0.6315968501359612,
+            "discordant_record_ids": [],
+            "hybrid_discordant_record_ids": [],
+            "mean_cost_usd_per_trial": 2.5326e-05,
+            "policy": "stability_aware",
+            "predicate_mismatches_with_separate_total": 0,
+            "record_level_decision_discordance": 0.0,
+            "records": 3,
+            "records_where_batch_and_separate_agree_but_policy_differs": 0,
+            "records_where_policy_changed_any_predicate_decision_from_batch": 1,
+            "records_with_any_query_decision_differing_from_separate": 0,
+            "records_with_complete_outcomes": 3,
+            "trials": 9,
+            "trials_with_query_decision_differing_from_separate": 0,
+            "unavailable_or_incomplete_trials": 0,
+            "unavailable_reasons": {}
+          }
+        },
+        "policy": "stability_aware",
+        "predicate_mismatches_with_separate_total": 0,
+        "record_level_decision_discordance": 0.0,
+        "records": 16,
+        "records_where_batch_and_separate_agree_but_policy_differs": 0,
+        "records_where_policy_changed_any_predicate_decision_from_batch": 5,
+        "records_with_any_query_decision_differing_from_separate": 0,
+        "records_with_complete_outcomes": 16,
+        "trials": 48,
+        "trials_with_query_decision_differing_from_separate": 0,
+        "unavailable_or_incomplete_trials": 0,
+        "unavailable_reasons": {}
+      }
+    },
+    "population": "32 diagnostically selected records x 3 repetitions (enriched for disagreement, near-threshold, and positive queries); not representative",
+    "reconciliation_with_frozen_m533_v2": {
+      "frozen_rows": 240,
+      "mismatches": [],
+      "replayed_evaluation_rows": 240,
+      "reproduces_frozen_rows": true
+    }
+  },
+  "original_m54_planning_evidence": {
+    "caveat": "Model-versus-model decision changes from one execution, not human-label correctness; a policy's correctness discordance cannot exceed its decision discordance on the same observations. Records belong to the exposed M5.1 snapshot and are used only as planning evidence.",
+    "per_workload": {
+      "m51_banking_card_unauthorized_refund": {
+        "batch_vs_separate_changed_decisions": 1,
+        "model_positive_queries": 3,
+        "records": 400
+      },
+      "m51_beauty_failure_usability": {
+        "batch_vs_separate_changed_decisions": 2,
+        "model_positive_queries": 22,
+        "records": 400
+      },
+      "m51_sms_prize_urgency_contact": {
+        "batch_vs_separate_changed_decisions": 0,
+        "model_positive_queries": 11,
+        "records": 400
+      }
+    },
+    "pooled_changed_decisions": 3,
+    "pooled_discordance": 0.0025,
+    "pooled_discordance_wilson_95_upper": 0.007324463700332475,
+    "pooled_model_positive_rate": 0.03,
+    "pooled_records": 1200,
+    "population": "M5.1 Stage D: 400 uniformly sampled held-out records per workload",
+    "role": "always_batch versus always_separate only; not evidence about the selective primary policy",
+    "sha256": "39aaa46f2793d93765cc1620376e48ea7118870190a5a192fbe3f29d0a5d3cab",
+    "source": "results/milestone_5_1/stage_d_results/query_level_agreement.csv"
+  },
+  "planning_use": "Decision discordance of the primary policy on Stage D bounds plausible correctness discordance for planning scenarios only; the direction of correctness differences is varied in the power analysis because no validated evidence identifies it.",
+  "primary_comparison": "cost_risk_aware versus always_separate",
+  "schema_version": "m5.4.1-policy-disagreement-evidence-v1",
+  "source_sha256": {
+    "results/milestone_5_1/final_research_audit/artifact_integrity_manifest.json": "e4100c663f7ee696d93b92b620ef7645f7676f29a3b08fa168048f02618756fc",
+    "results/milestone_5_1/final_research_audit/per_request_expenditure.csv": "01042bc8e8e4779ba020015ea971d5cf6d4841a7e402b1cbb935a10b2372766d",
+    "results/milestone_5_1/stage_d_live_v3/operators/amazon_all_beauty/fusion_36f72d9213396451/decisions.jsonl": "246aa707ab9653899d97e9a96d9d70d744fe8e8b800862daf9dd2041553f4fe3",
+    "results/milestone_5_1/stage_d_live_v3/operators/amazon_all_beauty/fusion_36f72d9213396451/operator.json": "3007b88a3fdfb2f61e3854981cf3c2de33ec3e85912e15c3f7e060c7c61529cc",
+    "results/milestone_5_1/stage_d_live_v3/operators/amazon_all_beauty/fusion_8ec118dea509fb59/decisions.jsonl": "91a909d0680371876d51942d7ff3698104edb573059a1c1a16b229744f6c8c6c",
+    "results/milestone_5_1/stage_d_live_v3/operators/amazon_all_beauty/fusion_8ec118dea509fb59/operator.json": "3008a53aaf62f36b35e51447ca6d97141f2d5453e41f94e256a22235ed44b260",
+    "results/milestone_5_1/stage_d_live_v3/operators/amazon_all_beauty/fusion_aacabf1abd806e2d/decisions.jsonl": "bba5be677f0a0e1824abdfb4e257a762ccb807700301dd04d4f1a13983506a32",
+    "results/milestone_5_1/stage_d_live_v3/operators/amazon_all_beauty/fusion_aacabf1abd806e2d/operator.json": "6473324483326ff3326a43450aff88c54c1fbcf6833c6ea84b50ae57a3b51e41",
+    "results/milestone_5_1/stage_d_live_v3/operators/banking77_queries/fusion_41883a26b65ef52a/decisions.jsonl": "2b54c4a61f8fa7aeebb72c9894418640d6abbb0af5800f592e1e13d391064dfd",
+    "results/milestone_5_1/stage_d_live_v3/operators/banking77_queries/fusion_41883a26b65ef52a/operator.json": "dbd225f31050975275a7f0a7d531adec82adf995c6f987ec076f15077219987b",
+    "results/milestone_5_1/stage_d_live_v3/operators/banking77_queries/fusion_7a530d955e1a88eb/decisions.jsonl": "da08e87d76ba4bf929c4ec6162c6650db88fb6e3abd88797d2cb264ac77ea5cb",
+    "results/milestone_5_1/stage_d_live_v3/operators/banking77_queries/fusion_7a530d955e1a88eb/operator.json": "50a6728229edd89efae26369344135a41a051f3c831a3fc156f6e06844fe4fae",
+    "results/milestone_5_1/stage_d_live_v3/operators/banking77_queries/fusion_90a28cccc412ea36/decisions.jsonl": "5c73adf37b33bd0c08863e66543cd80e5d7592fc17dfd454a560b60055d91591",
+    "results/milestone_5_1/stage_d_live_v3/operators/banking77_queries/fusion_90a28cccc412ea36/operator.json": "8ff08a8ea61c08895ac3ff600de8336d93654d188b75a086d6d0e0bbf8afd9d6",
+    "results/milestone_5_1/stage_d_live_v3/operators/banking77_queries/fusion_f9b70e5f0e90e392/decisions.jsonl": "25871d02db0a10d95be5eea6a152493a0d037b66032c9eb54cb1a2a8e6f01062",
+    "results/milestone_5_1/stage_d_live_v3/operators/banking77_queries/fusion_f9b70e5f0e90e392/operator.json": "0017f315b31e3b2f96eed3c0feab0eef9633283465ea7151163ca958a7fc9fe4",
+    "results/milestone_5_1/stage_d_live_v3/operators/sms_spam/fusion_1ee25f11a4ff50b7/decisions.jsonl": "d2dd6b524b7d8e761736d176a9e86ae96aac0a86b3569638ce5e1d9f63049df8",
+    "results/milestone_5_1/stage_d_live_v3/operators/sms_spam/fusion_1ee25f11a4ff50b7/operator.json": "179f28053261c7df4a8a18e465b4efc9a6b0974f779bb3616c35223c58177ad9",
+    "results/milestone_5_1/stage_d_live_v3/operators/sms_spam/fusion_3ac5aa84cc3217ed/decisions.jsonl": "dadca8c47f96c2c8da89aaf7fb37c3d6fb8cb1f216f826063ae7caef3424d963",
+    "results/milestone_5_1/stage_d_live_v3/operators/sms_spam/fusion_3ac5aa84cc3217ed/operator.json": "e48d9ce0d52a1a6ea68bc94af93d7c718dedcfb97f94d4279b2b08277fe96ad5",
+    "results/milestone_5_1/stage_d_live_v3/operators/sms_spam/fusion_7e7997e62429e776/decisions.jsonl": "c89090588f17e99fdecbdede8ba4dcda62e4224526e81d1710ca599dc31edab2",
+    "results/milestone_5_1/stage_d_live_v3/operators/sms_spam/fusion_7e7997e62429e776/operator.json": "b3ca88887fd6b147e21b0901fd48467ec26e2f31813eb077f912f88bc0c02a2d",
+    "results/milestone_5_1/stage_d_live_v3/operators/sms_spam/fusion_eb694e96e28a402b/decisions.jsonl": "1ae0a15d34f956608107a8336dad6073d7b33a4fd701255dddda0459c9e9250a",
+    "results/milestone_5_1/stage_d_live_v3/operators/sms_spam/fusion_eb694e96e28a402b/operator.json": "30f5021204ce28db956778e6d370e7b0fdd2ec9171da9dac0981485927442a58",
+    "results/milestone_5_3_2/repeatability_session_01/authorized_action_universe.json": "f3255b2cd57fd4c9d43af433f71ce68b16af90020ed966cca006e0ace0d1bce1",
+    "results/milestone_5_3_2/repeatability_session_01/execution_events.jsonl": "05f128cef3829547cd4b3fecb6d6a9d5cc1f9ef9a0c3122aa9e0b9732d01ee0c",
+    "results/milestone_5_3_2/repeatability_session_01/frozen_experiment_config.json": "75106872f89ae446f9db493e415040aa12de1e32cc10c7765302f7e2a3f8bb3e",
+    "results/milestone_5_3_3/offline_analysis_v2/artifact_integrity_manifest.json": "f7fa0bdf3611753f9c589baa581a14156c3fefb4154799fa58bfd949b4846352",
+    "results/milestone_5_3_3/offline_analysis_v2/frozen_experiment_config.json": "83596306621ecd5ad47360defb763a3ef0d9b715f351774723f5521575e123e5",
+    "results/milestone_5_3_3/offline_analysis_v2/primary_trial_results.csv": "0b1855205afe256aff902c3f2bd32386a7e7ca77bed9cf6920ad0bf7ff6cccdc",
+    "results/milestone_5_3_6/provisional_adjudication_v1/artifact_integrity_manifest.json": "7a9182d8cb58aca1d0607162aef720d900935e2c7af2685094464dedaf2c4cb8",
+    "results/milestone_5_3_6/provisional_adjudication_v1/query_truth_by_scenario.csv": "cbff3d5fff8106fb0a045b74af48acf5b4126202de87a9a796f0b9db4d7e8ac8"
+  },
+  "unit_of_analysis": "record; repetitions of a record are never independent units"
+}

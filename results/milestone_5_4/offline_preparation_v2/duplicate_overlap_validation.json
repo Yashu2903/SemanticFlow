@@ -1,0 +1,269 @@
+{
+  "audit_finding": "The M5.4 within-holdout check used exact/normalized hashes and simhash only; the documented word-trigram Jaccard rule applied only against prior snapshots.",
+  "corrected_sampler_reproduction": {
+    "candidates_newly_rejected_by_within_holdout_jaccard": 5,
+    "corrected_sampler_holdout_fingerprint": "829d538a88bd34834b3038f5fb1855c6d3313a4540914708b636c51393e930c6",
+    "explanation": "The corrected sampler additionally rejects candidates that are Jaccard near duplicates of an already eligible record. Every such candidate lay in the unselected part of the stress/boundary ranking window, so neither the ranked eligible prefix (representative, calibration, pilot) nor the stress and boundary picks changed.",
+    "membership_identical": true,
+    "per_workload_accounting": {
+      "m51_banking_card_unauthorized_refund": {
+        "cohort_counts": {
+          "exploratory_pilot": 20,
+          "representative_confirmatory": 150,
+          "reviewer_calibration": 20,
+          "targeted_stress_diagnostic": 50
+        },
+        "corrected_exclusion_reasons": {
+          "duplicate_within_holdout": 1,
+          "exact_or_normalized_duplicate_of_snapshot_text": 1,
+          "in_prior_snapshot_by_id": 447,
+          "malformed_or_too_short": 26,
+          "near_duplicate_within_holdout": 1
+        },
+        "corrected_ranked_candidates_examined": 2656,
+        "exclusion_reason_changes": {},
+        "v1_exclusion_reasons": {
+          "duplicate_within_holdout": 1,
+          "exact_or_normalized_duplicate_of_snapshot_text": 1,
+          "in_prior_snapshot_by_id": 447,
+          "malformed_or_too_short": 26,
+          "near_duplicate_within_holdout": 1
+        },
+        "v1_ranked_candidates_examined": 2656
+      },
+      "m51_beauty_failure_usability": {
+        "cohort_counts": {
+          "exploratory_pilot": 20,
+          "representative_confirmatory": 150,
+          "reviewer_calibration": 20,
+          "targeted_stress_diagnostic": 50
+        },
+        "corrected_exclusion_reasons": {
+          "duplicate_source_identity": 23,
+          "duplicate_within_holdout": 1,
+          "in_prior_snapshot_by_id": 5,
+          "malformed_or_too_short": 287,
+          "shares_product_or_author_with_selected_record": 307
+        },
+        "corrected_ranked_candidates_examined": 2803,
+        "exclusion_reason_changes": {},
+        "v1_exclusion_reasons": {
+          "duplicate_source_identity": 23,
+          "duplicate_within_holdout": 1,
+          "in_prior_snapshot_by_id": 5,
+          "malformed_or_too_short": 287,
+          "shares_product_or_author_with_selected_record": 307
+        },
+        "v1_ranked_candidates_examined": 2803
+      },
+      "m51_sms_prize_urgency_contact": {
+        "cohort_counts": {
+          "exploratory_pilot": 20,
+          "representative_confirmatory": 150,
+          "reviewer_calibration": 20,
+          "targeted_stress_diagnostic": 50
+        },
+        "corrected_exclusion_reasons": {
+          "duplicate_within_holdout": 101,
+          "exact_or_normalized_duplicate_of_snapshot_text": 68,
+          "in_prior_snapshot_by_id": 681,
+          "malformed_or_too_short": 113,
+          "near_duplicate_of_snapshot_text:simhash": 1,
+          "near_duplicate_of_snapshot_text:word_trigram_jaccard": 3,
+          "near_duplicate_within_holdout": 4,
+          "near_duplicate_within_holdout_word_trigram_jaccard": 5
+        },
+        "corrected_ranked_candidates_examined": 3156,
+        "exclusion_reason_changes": {
+          "near_duplicate_within_holdout_word_trigram_jaccard": 5
+        },
+        "v1_exclusion_reasons": {
+          "duplicate_within_holdout": 101,
+          "exact_or_normalized_duplicate_of_snapshot_text": 68,
+          "in_prior_snapshot_by_id": 681,
+          "malformed_or_too_short": 113,
+          "near_duplicate_of_snapshot_text:simhash": 1,
+          "near_duplicate_of_snapshot_text:word_trigram_jaccard": 3,
+          "near_duplicate_within_holdout": 4
+        },
+        "v1_ranked_candidates_examined": 3151
+      }
+    },
+    "v1_holdout_fingerprint": "829d538a88bd34834b3038f5fb1855c6d3313a4540914708b636c51393e930c6"
+  },
+  "diagnostic_opening_window_overlap": {
+    "interpretation": "Templated messages (mostly SMS spam) share openings without meeting the near-duplicate rule. Cross-cohort overlap with calibration records is a reviewer-exposure risk reported in holdout_integrity_verification.json; within-cohort templates are correlated content, not duplicate records.",
+    "pairs": [
+      {
+        "containing_cohort": "targeted_stress_diagnostic",
+        "containing_evaluation_id": "m54eval_e630749812dfddcff5d254a9",
+        "quoted_cohort": "targeted_stress_diagnostic",
+        "quoted_evaluation_id": "m54eval_3e5f0b481b42a12148480472",
+        "workload_id": "m51_banking_card_unauthorized_refund"
+      },
+      {
+        "containing_cohort": "targeted_stress_diagnostic",
+        "containing_evaluation_id": "m54eval_5619b4959bf6cace6f588900",
+        "quoted_cohort": "targeted_stress_diagnostic",
+        "quoted_evaluation_id": "m54eval_3ebf6aeef563921843380e48",
+        "workload_id": "m51_banking_card_unauthorized_refund"
+      },
+      {
+        "containing_cohort": "targeted_stress_diagnostic",
+        "containing_evaluation_id": "m54eval_3ebf6aeef563921843380e48",
+        "quoted_cohort": "targeted_stress_diagnostic",
+        "quoted_evaluation_id": "m54eval_5619b4959bf6cace6f588900",
+        "workload_id": "m51_banking_card_unauthorized_refund"
+      },
+      {
+        "containing_cohort": "targeted_stress_diagnostic",
+        "containing_evaluation_id": "m54eval_3e5f0b481b42a12148480472",
+        "quoted_cohort": "targeted_stress_diagnostic",
+        "quoted_evaluation_id": "m54eval_e630749812dfddcff5d254a9",
+        "workload_id": "m51_banking_card_unauthorized_refund"
+      },
+      {
+        "containing_cohort": "reviewer_calibration",
+        "containing_evaluation_id": "m54eval_8dc4464939404c87e85dadc5",
+        "quoted_cohort": "representative_confirmatory",
+        "quoted_evaluation_id": "m54eval_161227aa093c7fca77abb998",
+        "workload_id": "m51_sms_prize_urgency_contact"
+      },
+      {
+        "containing_cohort": "reviewer_calibration",
+        "containing_evaluation_id": "m54eval_ddf1b3701a8ecbcf9e85471b",
+        "quoted_cohort": "representative_confirmatory",
+        "quoted_evaluation_id": "m54eval_161227aa093c7fca77abb998",
+        "workload_id": "m51_sms_prize_urgency_contact"
+      },
+      {
+        "containing_cohort": "representative_confirmatory",
+        "containing_evaluation_id": "m54eval_c04985c0a0486302c2089df3",
+        "quoted_cohort": "reviewer_calibration",
+        "quoted_evaluation_id": "m54eval_3cc481e84c942dc2c2da3d73",
+        "workload_id": "m51_sms_prize_urgency_contact"
+      },
+      {
+        "containing_cohort": "representative_confirmatory",
+        "containing_evaluation_id": "m54eval_f935bea4a70cecdceb941d8d",
+        "quoted_cohort": "representative_confirmatory",
+        "quoted_evaluation_id": "m54eval_880572000a700bb17a54864b",
+        "workload_id": "m51_sms_prize_urgency_contact"
+      },
+      {
+        "containing_cohort": "reviewer_calibration",
+        "containing_evaluation_id": "m54eval_a16e626c0cf421a5c3eaa5a3",
+        "quoted_cohort": "reviewer_calibration",
+        "quoted_evaluation_id": "m54eval_8aad320b27909cdfb1cd89b8",
+        "workload_id": "m51_sms_prize_urgency_contact"
+      },
+      {
+        "containing_cohort": "representative_confirmatory",
+        "containing_evaluation_id": "m54eval_161227aa093c7fca77abb998",
+        "quoted_cohort": "reviewer_calibration",
+        "quoted_evaluation_id": "m54eval_8dc4464939404c87e85dadc5",
+        "workload_id": "m51_sms_prize_urgency_contact"
+      },
+      {
+        "containing_cohort": "reviewer_calibration",
+        "containing_evaluation_id": "m54eval_ddf1b3701a8ecbcf9e85471b",
+        "quoted_cohort": "reviewer_calibration",
+        "quoted_evaluation_id": "m54eval_8dc4464939404c87e85dadc5",
+        "workload_id": "m51_sms_prize_urgency_contact"
+      },
+      {
+        "containing_cohort": "reviewer_calibration",
+        "containing_evaluation_id": "m54eval_8aad320b27909cdfb1cd89b8",
+        "quoted_cohort": "reviewer_calibration",
+        "quoted_evaluation_id": "m54eval_a16e626c0cf421a5c3eaa5a3",
+        "workload_id": "m51_sms_prize_urgency_contact"
+      },
+      {
+        "containing_cohort": "targeted_stress_diagnostic",
+        "containing_evaluation_id": "m54eval_b29fd79fcd7b8784855f51c5",
+        "quoted_cohort": "targeted_stress_diagnostic",
+        "quoted_evaluation_id": "m54eval_b3e277a8f945cfc46033d760",
+        "workload_id": "m51_sms_prize_urgency_contact"
+      },
+      {
+        "containing_cohort": "reviewer_calibration",
+        "containing_evaluation_id": "m54eval_3cc481e84c942dc2c2da3d73",
+        "quoted_cohort": "representative_confirmatory",
+        "quoted_evaluation_id": "m54eval_c04985c0a0486302c2089df3",
+        "workload_id": "m51_sms_prize_urgency_contact"
+      },
+      {
+        "containing_cohort": "representative_confirmatory",
+        "containing_evaluation_id": "m54eval_161227aa093c7fca77abb998",
+        "quoted_cohort": "reviewer_calibration",
+        "quoted_evaluation_id": "m54eval_ddf1b3701a8ecbcf9e85471b",
+        "workload_id": "m51_sms_prize_urgency_contact"
+      },
+      {
+        "containing_cohort": "reviewer_calibration",
+        "containing_evaluation_id": "m54eval_8dc4464939404c87e85dadc5",
+        "quoted_cohort": "reviewer_calibration",
+        "quoted_evaluation_id": "m54eval_ddf1b3701a8ecbcf9e85471b",
+        "workload_id": "m51_sms_prize_urgency_contact"
+      }
+    ],
+    "pairs_by_cohort": {
+      "representative_confirmatory->representative_confirmatory": 1,
+      "representative_confirmatory->reviewer_calibration": 3,
+      "reviewer_calibration->representative_confirmatory": 3,
+      "reviewer_calibration->reviewer_calibration": 4,
+      "targeted_stress_diagnostic->targeted_stress_diagnostic": 5
+    },
+    "rule": "first 12 normalized words of one record occur verbatim in another record of the same workload (the M5.4 quotation rule); diagnostic only, not the frozen near-duplicate rule"
+  },
+  "independent_validation": {
+    "cohort_counts": {
+      "exploratory_pilot": 60,
+      "representative_confirmatory": 450,
+      "reviewer_calibration": 60,
+      "targeted_stress_diagnostic": 150
+    },
+    "exact_duplicates_within_holdout": 0,
+    "near_duplicate_pairs_within_holdout": 0,
+    "normalized_duplicates_within_holdout": 0,
+    "overlap_with_prior_snapshots": 0,
+    "overlap_with_prior_snapshots_by_rule": {},
+    "pairwise": {
+      "conflicting_pairs": [],
+      "cross_cohort_duplicate_or_near_duplicate_pairs": 0,
+      "exact_duplicate_pairs": 0,
+      "group_constraint_violations": 0,
+      "jaccard_near_duplicate_pairs": 0,
+      "jaccard_only_pairs": 0,
+      "maximum_word_trigram_jaccard": 0.8275862068965517,
+      "minimum_simhash_hamming_distance": 4,
+      "normalized_duplicate_pairs": 0,
+      "pairs_caught_by_both_simhash_and_jaccard": 0,
+      "pairs_compared": 86040,
+      "rules": {
+        "combination": "near duplicate if EITHER rule holds",
+        "simhash_hamming_maximum": 3,
+        "tokenization": "m534_protocol._shingles (normalized words, trigrams)",
+        "word_trigram_jaccard_minimum": 0.92
+      },
+      "scope": "all cohorts within each workload, exact pairwise comparison",
+      "simhash_near_duplicate_pairs": 0,
+      "simhash_only_pairs": 0,
+      "unique_duplicate_or_near_duplicate_pairs": 0,
+      "workload_record_counts": {
+        "m51_banking_card_unauthorized_refund": 240,
+        "m51_beauty_failure_usability": 240,
+        "m51_sms_prize_urgency_contact": 240
+      }
+    },
+    "records": 720,
+    "status": "PASS",
+    "stored_signature_mismatches": {},
+    "unique_evaluation_ids": 720
+  },
+  "result": "No exact, normalized, simhash, or Jaccard duplicate pair exists among the 720 records (86,040 within-workload pairs compared); no overlap with prior snapshots; no group-constraint violation. Membership preserved.",
+  "rule": "near duplicate if simhash Hamming <= 3 OR word-trigram Jaccard >= 0.92 (m534_protocol._shingles/_jaccard reused unchanged)",
+  "sampling_time_enforcement": "m54_sampling.WithinScopeNearDuplicateIndex: simhash against every selected record; Jaccard via a trigram inverted index (complete: Jaccard > 0 requires a shared trigram; empty sets matched explicitly)",
+  "schema_version": "m5.4.1-duplicate-overlap-validation-v1",
+  "text_exposure": "comparisons ran locally; no holdout text appears in this artifact"
+}

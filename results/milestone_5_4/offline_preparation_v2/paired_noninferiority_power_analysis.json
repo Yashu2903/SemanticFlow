@@ -1,0 +1,2202 @@
+{
+  "exact_method": "Paired counts b (policy-only correct) and c (reference-only correct) are enumerated exactly: b ~ Bin(n, p10), c | b ~ Bin(n - b, p01 / (1 - p10)); for each b the largest c that still declares non-inferiority is found from the monotone score. Unresolved loss: n ~ Bin(recruited, 1 - u). Truncated mass < 1e-12.",
+  "inferential_procedure": {
+    "abstentions": "count as incorrect (the primary policy never abstains under trust_verified_separate)",
+    "alpha_one_sided": 0.025,
+    "target_power": 0.8,
+    "test": "one-sided Tango score test at delta0 = -0.02 (equivalently the lower limit of the two-sided 95% Tango score interval > -0.02)",
+    "unit": "independent record",
+    "unresolved_labels": "excluded from the paired analysis (protocol); each recruited record is independently unresolved with probability u",
+    "validation": {
+      "all_passed": true,
+      "checks": [
+        {
+          "cases": 7,
+          "check": "closed-form restricted MLE equals numerical constrained maximization",
+          "maximum_absolute_difference": 1.515423786457859e-09,
+          "passed": true
+        },
+        {
+          "check": "score at delta0 = 0 equals the McNemar statistic (b - c) / sqrt(b + c)",
+          "maximum_absolute_difference": 0.0,
+          "passed": true
+        },
+        {
+          "cases": [
+            {
+              "analytic_lower": -0.06017185214208984,
+              "computed_lower": -0.0601718521420731,
+              "n": 60,
+              "upper": 0.0601718521420731
+            },
+            {
+              "analytic_lower": -0.03699349820698566,
+              "computed_lower": -0.036993498206973605,
+              "n": 100,
+              "upper": 0.036993498206973605
+            },
+            {
+              "analytic_lower": -0.0093959620234573,
+              "computed_lower": -0.009395962023480406,
+              "n": 405,
+              "upper": 0.009395962023480406
+            },
+            {
+              "analytic_lower": -0.0038267584855551217,
+              "computed_lower": -0.003826758485583507,
+              "n": 1000,
+              "upper": 0.003826758485583507
+            }
+          ],
+          "check": "zero discordant pairs: lower limit equals the analytic -z^2 / (n + z^2) and the upper limit its mirror",
+          "maximum_absolute_difference": 2.8385280237408494e-14,
+          "passed": true
+        },
+        {
+          "check": "swapping b and c mirrors the interval",
+          "maximum_absolute_difference": 0.0,
+          "passed": true
+        },
+        {
+          "check": "score strictly decreases in delta0 and in c (required for test inversion and the exact enumeration)",
+          "passed": true
+        },
+        {
+          "check": "test decision (score at -margin > z) agrees with interval lower bound > -margin",
+          "passed": true
+        },
+        {
+          "cases": [
+            {
+              "n": 200,
+              "nominal": 0.975,
+              "one_sided_lower_coverage": 0.97725,
+              "p01": 0.03,
+              "p10": 0.01,
+              "replications": 4000
+            },
+            {
+              "n": 150,
+              "nominal": 0.975,
+              "one_sided_lower_coverage": 0.97475,
+              "p01": 0.05,
+              "p10": 0.05,
+              "replications": 4000
+            },
+            {
+              "n": 405,
+              "nominal": 0.975,
+              "one_sided_lower_coverage": 0.99725,
+              "p01": 0.004,
+              "p10": 0.002,
+              "replications": 4000
+            }
+          ],
+          "check": "simulated one-sided lower-bound coverage near the nominal 97.5%",
+          "passed": true
+        }
+      ],
+      "external_software_reference": "none available offline (no R/SciPy/statsmodels); validated against analytic identities, an independent numerical likelihood maximization, and simulated coverage",
+      "method": "Tango (1998) asymptotic score interval for a paired difference of proportions; restricted MLE in closed form; limits by bisection inversion"
+    }
+  },
+  "is_450_sufficient": {
+    "answer": "CONDITIONAL_NOT_ESTABLISHED",
+    "caveat": "Stage D is historical evidence on exposed records; adequacy holds only if the prospective discordance is confirmed by a pilot able to bound it.",
+    "insufficient_examples": {
+      "one_percent_adverse_1_to_3_power": 0.5703826242675155,
+      "one_percent_no_difference_power": 0.861987990164656,
+      "v1_planning_value_2pct_no_difference_power": 0.6758296117461069
+    },
+    "stage_d_anchor_assessment": {
+      "exact_97_5_upper": 0.006007480796117695,
+      "point_estimate": 0.0016666666666666668,
+      "point_within_each_limit": {
+        "adverse_1_to_3": true,
+        "neutral_1_to_1": true,
+        "worst_case_all_adverse": true
+      },
+      "power_at_upper_adverse_1_to_3": 0.7989614372471596,
+      "power_at_upper_no_difference": 0.9412096668255835,
+      "power_at_upper_worst_case": 0.5608493608501609,
+      "upper_within_each_limit": {
+        "adverse_1_to_3": false,
+        "neutral_1_to_1": true,
+        "worst_case_all_adverse": false
+      }
+    },
+    "sufficient_if": [
+      "true discordance <= 0.0130 with no true difference",
+      "true discordance <= 0.0060 if discordant records favour always-separate 3:1",
+      "true discordance <= 0.0038 if every discordant record favours always-separate"
+    ],
+    "supported_discordance_at_10pct_unresolved": {
+      "adverse_1_to_3": 0.0059875488281250005,
+      "neutral_1_to_1": 0.013001708984375,
+      "worst_case_all_adverse": 0.00379150390625
+    }
+  },
+  "key_cases": {
+    "one_percent_adverse_1_to_3": {
+      "difference": -0.005,
+      "discordance": 0.01,
+      "exact_probability_declared_planned_recruited": 0.5703826242675155,
+      "required_effective_records": 630,
+      "required_recruited_records": 685,
+      "unresolved_rate": 0.1
+    },
+    "one_percent_no_difference": {
+      "difference": 0.0,
+      "discordance": 0.01,
+      "exact_probability_declared_planned_recruited": 0.861987990164656,
+      "required_effective_records": 361,
+      "required_recruited_records": 400,
+      "unresolved_rate": 0.1
+    },
+    "stage_d_point_no_difference": {
+      "difference": 0.0,
+      "discordance": 0.001667,
+      "exact_probability_declared_planned_recruited": 0.9963109140538573,
+      "required_effective_records": 189,
+      "required_recruited_records": 217,
+      "unresolved_rate": 0.1
+    },
+    "stage_d_upper_adverse_1_to_3": {
+      "difference": -0.0030035,
+      "discordance": 0.006007,
+      "exact_probability_declared_planned_recruited": 0.7989614372471596,
+      "required_effective_records": 437,
+      "required_recruited_records": 477,
+      "unresolved_rate": 0.1
+    },
+    "stage_d_upper_no_difference": {
+      "difference": 0.0,
+      "discordance": 0.006007,
+      "exact_probability_declared_planned_recruited": 0.9412096668255835,
+      "required_effective_records": 280,
+      "required_recruited_records": 318,
+      "unresolved_rate": 0.1
+    },
+    "stage_d_upper_worst_case": {
+      "difference": -0.006007,
+      "discordance": 0.006007,
+      "exact_probability_declared_planned_recruited": 0.5608493608501609,
+      "required_effective_records": 581,
+      "required_recruited_records": 646,
+      "unresolved_rate": 0.1
+    },
+    "v1_planning_value_2pct_no_difference": {
+      "difference": 0.0,
+      "discordance": 0.02,
+      "exact_probability_declared_planned_recruited": 0.6758296117461069,
+      "required_effective_records": 518,
+      "required_recruited_records": 576,
+      "unresolved_rate": 0.1
+    }
+  },
+  "maximum_supported_discordance_by_unresolved_rate": {
+    "0.0": {
+      "adverse_1_to_3": 0.0072094726562499985,
+      "neutral_1_to_1": 0.016387939453125
+    },
+    "0.05": {
+      "adverse_1_to_3": 0.00583984375,
+      "neutral_1_to_1": 0.014666748046875
+    },
+    "0.1": {
+      "adverse_1_to_3": 0.006013183593750001,
+      "neutral_1_to_1": 0.013311767578125001
+    },
+    "0.2": {
+      "adverse_1_to_3": 0.0035705566406249996,
+      "neutral_1_to_1": 0.0089453125
+    },
+    "0.3": {
+      "adverse_1_to_3": 0.003548583984375,
+      "neutral_1_to_1": 0.006053466796875
+    }
+  },
+  "maximum_supported_discordance_planned_design": {
+    "adverse_1_to_3": {
+      "binomial_unresolved_loss_450_recruited": 0.0059875488281250005,
+      "fixed_effective_405": 0.006013183593750001
+    },
+    "neutral_1_to_1": {
+      "binomial_unresolved_loss_450_recruited": 0.013001708984375,
+      "fixed_effective_405": 0.013311767578125001
+    },
+    "worst_case_all_adverse": {
+      "binomial_unresolved_loss_450_recruited": 0.00379150390625,
+      "fixed_effective_405": 0.00379150390625
+    }
+  },
+  "normal_approximation_role": "m54_protocol.paired_noninferiority_n is retained only as a labelled approximation for comparison with v1; every conclusion here uses the exact Tango calculation.",
+  "planning_evidence": {
+    "original_m54_batch_vs_separate": {
+      "discordant": 3,
+      "records": 1200,
+      "role": "baseline only; does not bound the selective policy"
+    },
+    "primary_policy_vs_separate_stage_d_replay": {
+      "anchors": {
+        "stage_d_cost_risk_aware_exact_97_5_upper": 0.006007480796117695,
+        "stage_d_cost_risk_aware_point_estimate": 0.0016666666666666668
+      },
+      "discordant": 2,
+      "per_workload": {
+        "m51_banking_card_unauthorized_refund": [
+          400,
+          1
+        ],
+        "m51_beauty_failure_usability": [
+          400,
+          1
+        ],
+        "m51_sms_prize_urgency_contact": [
+          400,
+          0
+        ]
+      },
+      "records": 1200
+    },
+    "structural_bound": "Correctness discordance <= decision discordance on shared observations; the direction is varied in every scenario.",
+    "validated_correctness_evidence": false
+  },
+  "pooled_simulations_planned_design": [
+    {
+      "declared_non_inferior": 9965,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.001667,
+      "exact_probability_declared": 0.9963109140538573,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0144,
+      "monte_carlo_95_interval": [
+        0.9953424793565556,
+        0.9976575206434445
+      ],
+      "monte_carlo_standard_error": 0.0005905717568593971,
+      "probability_declared": 0.9965,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.001667_delta+0.000000|u0.1",
+      "standardized_deviation_from_exact": 0.3118906966704163,
+      "stream_seed": 18307134947071867681,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 9882,
+      "difference": -0.0008335,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.001667,
+      "exact_probability_declared": 0.9871551532504987,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.9676,
+      "monte_carlo_95_interval": [
+        0.9860834940204195,
+        0.9903165059795804
+      ],
+      "monte_carlo_standard_error": 0.001079849989581888,
+      "probability_declared": 0.9882,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.001667_delta-0.000834|u0.1",
+      "standardized_deviation_from_exact": 0.9278877130750655,
+      "stream_seed": 7447862118244811935,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 9691,
+      "difference": -0.001667,
+      "direction": "worst_case_all_adverse",
+      "discordance": 0.001667,
+      "exact_probability_declared": 0.968928959928823,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0282,
+      "monte_carlo_95_interval": [
+        0.9657082830026076,
+        0.9724917169973923
+      ],
+      "monte_carlo_standard_error": 0.001730467855812411,
+      "probability_declared": 0.9691,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.001667_delta-0.001667|u0.1",
+      "standardized_deviation_from_exact": 0.09857663857218626,
+      "stream_seed": 5811817917808585473,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 9907,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.0025,
+      "exact_probability_declared": 0.9902642867638692,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.9001,
+      "monte_carlo_95_interval": [
+        0.9888186542046716,
+        0.9925813457953284
+      ],
+      "monte_carlo_standard_error": 0.0009598703037389986,
+      "probability_declared": 0.9907,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.002500_delta+0.000000|u0.1",
+      "standardized_deviation_from_exact": 0.44375300610894514,
+      "stream_seed": 7789606350813226822,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 9631,
+      "difference": -0.00125,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.0025,
+      "exact_probability_declared": 0.9658181065066949,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.953,
+      "monte_carlo_95_interval": [
+        0.9594050807989348,
+        0.9667949192010651
+      ],
+      "monte_carlo_standard_error": 0.001885162857686307,
+      "probability_declared": 0.9631,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.002500_delta-0.001250|u0.1",
+      "standardized_deviation_from_exact": -1.4959626149593759,
+      "stream_seed": 4737485736586267224,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 9132,
+      "difference": -0.0025,
+      "direction": "worst_case_all_adverse",
+      "discordance": 0.0025,
+      "exact_probability_declared": 0.9175923612150765,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0132,
+      "monte_carlo_95_interval": [
+        0.9076817815953335,
+        0.9187182184046665
+      ],
+      "monte_carlo_standard_error": 0.002815417553401271,
+      "probability_declared": 0.9132,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.002500_delta-0.002500|u0.1",
+      "standardized_deviation_from_exact": -1.5973107629497216,
+      "stream_seed": 15692497683740771628,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 9582,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.005,
+      "exact_probability_declared": 0.9582269553911437,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.054,
+      "monte_carlo_95_interval": [
+        0.9542774156119211,
+        0.962122584388079
+      ],
+      "monte_carlo_standard_error": 0.002001318565346356,
+      "probability_declared": 0.9582,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.005000_delta+0.000000|u0.1",
+      "standardized_deviation_from_exact": -0.013472971201263785,
+      "stream_seed": 941254087108669359,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 8569,
+      "difference": -0.0025,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.005,
+      "exact_probability_declared": 0.8547871738710108,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.9496,
+      "monte_carlo_95_interval": [
+        0.8500365739355333,
+        0.8637634260644667
+      ],
+      "monte_carlo_standard_error": 0.003501747992074815,
+      "probability_declared": 0.8569,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.005000_delta-0.002500|u0.1",
+      "standardized_deviation_from_exact": 0.5996975460982927,
+      "stream_seed": 7992779155147226542,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 6680,
+      "difference": -0.005,
+      "direction": "worst_case_all_adverse",
+      "discordance": 0.005,
+      "exact_probability_declared": 0.6698951820450804,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0118,
+      "monte_carlo_95_interval": [
+        0.6587697525406954,
+        0.6772302474593047
+      ],
+      "monte_carlo_standard_error": 0.00470930992821666,
+      "probability_declared": 0.668,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.005000_delta-0.005000|u0.1",
+      "standardized_deviation_from_exact": -0.40301533771987996,
+      "stream_seed": 7335613742666381398,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 9391,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.006007,
+      "exact_probability_declared": 0.9412096668255835,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.9639,
+      "monte_carlo_95_interval": [
+        0.9344127227999189,
+        0.9437872772000812
+      ],
+      "monte_carlo_standard_error": 0.002391467959225044,
+      "probability_declared": 0.9391,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.006007_delta+0.000000|u0.1",
+      "standardized_deviation_from_exact": -0.8968456860349598,
+      "stream_seed": 10175815654397930359,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 8026,
+      "difference": -0.0030035,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.006007,
+      "exact_probability_declared": 0.7989614372471596,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.9987,
+      "monte_carlo_95_interval": [
+        0.7947984800533229,
+        0.8104015199466771
+      ],
+      "monte_carlo_standard_error": 0.0039803673197331925,
+      "probability_declared": 0.8026,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.006007_delta-0.003004|u0.1",
+      "standardized_deviation_from_exact": 0.907877545783829,
+      "stream_seed": 6487487746240340817,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 5716,
+      "difference": -0.006007,
+      "direction": "worst_case_all_adverse",
+      "discordance": 0.006007,
+      "exact_probability_declared": 0.5608493608501609,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0096,
+      "monte_carlo_95_interval": [
+        0.5619010010459635,
+        0.5812989989540365
+      ],
+      "monte_carlo_standard_error": 0.004948468854100226,
+      "probability_declared": 0.5716,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.006007_delta-0.006007|u0.1",
+      "standardized_deviation_from_exact": 2.16622922448727,
+      "stream_seed": 12747493762939232907,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 8591,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.01,
+      "exact_probability_declared": 0.861987990164656,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0102,
+      "monte_carlo_95_interval": [
+        0.8522808000095026,
+        0.8659191999904974
+      ],
+      "monte_carlo_standard_error": 0.0034791836686211323,
+      "probability_declared": 0.8591,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.010000_delta+0.000000|u0.1",
+      "standardized_deviation_from_exact": -0.837310740611383,
+      "stream_seed": 16367448647587995918,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 5701,
+      "difference": -0.005,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.01,
+      "exact_probability_declared": 0.5703826242675155,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.9795,
+      "monte_carlo_95_interval": [
+        0.5603967925963422,
+        0.5798032074036579
+      ],
+      "monte_carlo_standard_error": 0.0049506160222744,
+      "probability_declared": 0.5701,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.010000_delta-0.005000|u0.1",
+      "standardized_deviation_from_exact": -0.05709333172181792,
+      "stream_seed": 9972622220417592595,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 2312,
+      "difference": -0.01,
+      "direction": "worst_case_all_adverse",
+      "discordance": 0.01,
+      "exact_probability_declared": 0.22954526203402198,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0529,
+      "monte_carlo_95_interval": [
+        0.22293664,
+        0.23946336
+      ],
+      "monte_carlo_standard_error": 0.004216,
+      "probability_declared": 0.2312,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.010000_delta-0.010000|u0.1",
+      "standardized_deviation_from_exact": 0.3934789463103123,
+      "stream_seed": 18010279360133081746,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 6777,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.02,
+      "exact_probability_declared": 0.6758296117461069,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.9733,
+      "monte_carlo_95_interval": [
+        0.6685397997689133,
+        0.6868602002310866
+      ],
+      "monte_carlo_standard_error": 0.004673571546472783,
+      "probability_declared": 0.6777,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.020000_delta+0.000000|u0.1",
+      "standardized_deviation_from_exact": 0.3996009274633986,
+      "stream_seed": 14307961220291725908,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 1987,
+      "difference": -0.01,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.02,
+      "exact_probability_declared": 0.1944565883054061,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0085,
+      "monte_carlo_95_interval": [
+        0.19087917485366152,
+        0.20652082514633846
+      ],
+      "monte_carlo_standard_error": 0.003990216911397173,
+      "probability_declared": 0.1987,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.020000_delta-0.010000|u0.1",
+      "standardized_deviation_from_exact": 1.0721594133895147,
+      "stream_seed": 11140037952834831280,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 137,
+      "difference": -0.02,
+      "direction": "worst_case_all_adverse",
+      "discordance": 0.02,
+      "exact_probability_declared": 0.012177777763787395,
+      "hypothesis": "NON_INFERIORITY_NULL",
+      "mean_effective_records": 404.9573,
+      "monte_carlo_95_interval": [
+        0.011421647742424363,
+        0.015978352257575636
+      ],
+      "monte_carlo_standard_error": 0.0011624246212120594,
+      "probability_declared": 0.0137,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.020000_delta-0.020000|u0.1",
+      "standardized_deviation_from_exact": 1.3878887122662233,
+      "stream_seed": 1339901120107309217,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 4579,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.04,
+      "exact_probability_declared": 0.4561939326740352,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0115,
+      "monte_carlo_95_interval": [
+        0.44813480102740344,
+        0.4676651989725965
+      ],
+      "monte_carlo_standard_error": 0.004982244373773731,
+      "probability_declared": 0.4579,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.040000_delta+0.000000|u0.1",
+      "standardized_deviation_from_exact": 0.34253061060950335,
+      "stream_seed": 7637772113215976199,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 201,
+      "difference": -0.02,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.04,
+      "exact_probability_declared": 0.020669373827168474,
+      "hypothesis": "NON_INFERIORITY_NULL",
+      "mean_effective_records": 404.9882,
+      "monte_carlo_95_interval": [
+        0.017349288906773376,
+        0.022850711093226624
+      ],
+      "monte_carlo_standard_error": 0.00140342402715644,
+      "probability_declared": 0.0201,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.040000_delta-0.020000|u0.1",
+      "standardized_deviation_from_exact": -0.4001927085779597,
+      "stream_seed": 12058195306997795649,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 0,
+      "difference": -0.04,
+      "direction": "worst_case_all_adverse",
+      "discordance": 0.04,
+      "exact_probability_declared": 1.084496395229561e-05,
+      "hypothesis": "NON_INFERIORITY_NULL",
+      "mean_effective_records": 404.9269,
+      "monte_carlo_95_interval": [
+        0.0,
+        0.0
+      ],
+      "monte_carlo_standard_error": 0.0,
+      "probability_declared": 0.0,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.040000_delta-0.040000|u0.1",
+      "standardized_deviation_from_exact": -0.3293187144213681,
+      "stream_seed": 11669173074376687835,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 3407,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.06,
+      "exact_probability_declared": 0.34482738848397393,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0061,
+      "monte_carlo_95_interval": [
+        0.331410685299679,
+        0.349989314700321
+      ],
+      "monte_carlo_standard_error": 0.004739446275673984,
+      "probability_declared": 0.3407,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.060000_delta+0.000000|u0.1",
+      "standardized_deviation_from_exact": -0.8683535907555345,
+      "stream_seed": 7995574072658865063,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 24,
+      "difference": -0.03,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.06,
+      "exact_probability_declared": 0.002437804631881767,
+      "hypothesis": "NON_INFERIORITY_NULL",
+      "mean_effective_records": 405.1199,
+      "monte_carlo_95_interval": [
+        0.0014409529529788435,
+        0.003359047047021156
+      ],
+      "monte_carlo_standard_error": 0.0004893097178679368,
+      "probability_declared": 0.0024,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.060000_delta-0.030000|u0.1",
+      "standardized_deviation_from_exact": -0.07666119299558408,
+      "stream_seed": 6175881469257323821,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 0,
+      "difference": -0.06,
+      "direction": "worst_case_all_adverse",
+      "discordance": 0.06,
+      "exact_probability_declared": 5.038483513798777e-09,
+      "hypothesis": "NON_INFERIORITY_NULL",
+      "mean_effective_records": 404.9337,
+      "monte_carlo_95_interval": [
+        0.0,
+        0.0
+      ],
+      "monte_carlo_standard_error": 0.0,
+      "probability_declared": 0.0,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.060000_delta-0.060000|u0.1",
+      "standardized_deviation_from_exact": -0.007098227623276879,
+      "stream_seed": 7734145263879716662,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 8791,
+      "difference": 0.005,
+      "direction": "policy_better",
+      "discordance": 0.02,
+      "exact_probability_declared": 0.8806125210723578,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.1324,
+      "monte_carlo_95_interval": [
+        0.8727101838625513,
+        0.8854898161374487
+      ],
+      "monte_carlo_standard_error": 0.0032601102742085275,
+      "probability_declared": 0.8791,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.020000_delta+0.005000|u0.1",
+      "standardized_deviation_from_exact": -0.46647633375328845,
+      "stream_seed": 17163521174207750541,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 4135,
+      "difference": -0.005,
+      "direction": "policy_worse",
+      "discordance": 0.02,
+      "exact_probability_declared": 0.4149278004498604,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.054,
+      "monte_carlo_95_interval": [
+        0.40384776612177264,
+        0.4231522338782273
+      ],
+      "monte_carlo_standard_error": 0.004924609121544572,
+      "probability_declared": 0.4135,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.020000_delta-0.005000|u0.1",
+      "standardized_deviation_from_exact": -0.28978541017730625,
+      "stream_seed": 13383496357357648697,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 693,
+      "difference": -0.015,
+      "direction": "policy_worse",
+      "discordance": 0.02,
+      "exact_probability_declared": 0.06660797284888308,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.9947,
+      "monte_carlo_95_interval": [
+        0.06432231344482198,
+        0.07427768655517802
+      ],
+      "monte_carlo_standard_error": 0.002539635997539805,
+      "probability_declared": 0.0693,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.020000_delta-0.015000|u0.1",
+      "standardized_deviation_from_exact": 1.0796532192458725,
+      "stream_seed": 8468638555524948739,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 6513,
+      "difference": 0.005,
+      "direction": "policy_better",
+      "discordance": 0.04,
+      "exact_probability_declared": 0.6512405909648439,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.9676,
+      "monte_carlo_95_interval": [
+        0.6419594471057865,
+        0.6606405528942135
+      ],
+      "monte_carlo_standard_error": 0.004765588211333413,
+      "probability_declared": 0.6513,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.040000_delta+0.005000|u0.1",
+      "standardized_deviation_from_exact": 0.01246576116260346,
+      "stream_seed": 15981720502859945830,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 2674,
+      "difference": -0.005,
+      "direction": "policy_worse",
+      "discordance": 0.04,
+      "exact_probability_declared": 0.27519046988520807,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.9924,
+      "monte_carlo_95_interval": [
+        0.2587249850882895,
+        0.27607501491171055
+      ],
+      "monte_carlo_standard_error": 0.00442602801617884,
+      "probability_declared": 0.2674,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.040000_delta-0.005000|u0.1",
+      "standardized_deviation_from_exact": -1.744355547361582,
+      "stream_seed": 1744187874943095088,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 1366,
+      "difference": -0.01,
+      "direction": "policy_worse",
+      "discordance": 0.04,
+      "exact_probability_declared": 0.1404988399674077,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.9605,
+      "monte_carlo_95_interval": [
+        0.1298688782933006,
+        0.1433311217066994
+      ],
+      "monte_carlo_standard_error": 0.0034342457687241896,
+      "probability_declared": 0.1366,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.040000_delta-0.010000|u0.1",
+      "standardized_deviation_from_exact": -1.121955951304619,
+      "stream_seed": 12059042420582588231,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 551,
+      "difference": -0.015,
+      "direction": "policy_worse",
+      "discordance": 0.04,
+      "exact_probability_declared": 0.05968305709933175,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0168,
+      "monte_carlo_95_interval": [
+        0.050627763154930186,
+        0.05957223684506982
+      ],
+      "monte_carlo_standard_error": 0.002281753492382558,
+      "probability_declared": 0.0551,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.040000_delta-0.015000|u0.1",
+      "standardized_deviation_from_exact": -1.9346063416831267,
+      "stream_seed": 16360218591122666240,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 12,
+      "difference": -0.03,
+      "direction": "policy_worse",
+      "discordance": 0.04,
+      "exact_probability_declared": 0.001174801759482189,
+      "hypothesis": "NON_INFERIORITY_NULL",
+      "mean_effective_records": 404.9157,
+      "monte_carlo_95_interval": [
+        0.0005214435840698283,
+        0.0018785564159301714
+      ],
+      "monte_carlo_standard_error": 0.00034620225302559775,
+      "probability_declared": 0.0012,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.040000_delta-0.030000|u0.1",
+      "standardized_deviation_from_exact": 0.07356024681591629,
+      "stream_seed": 12064444647588891514,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 5047,
+      "difference": 0.005,
+      "direction": "policy_better",
+      "discordance": 0.06,
+      "exact_probability_declared": 0.5029923865011943,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0151,
+      "monte_carlo_95_interval": [
+        0.4949004329735646,
+        0.5144995670264354
+      ],
+      "monte_carlo_standard_error": 0.004999779095120103,
+      "probability_declared": 0.5047,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.060000_delta+0.005000|u0.1",
+      "standardized_deviation_from_exact": 0.3415288161714573,
+      "stream_seed": 12018897019915097509,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 2071,
+      "difference": -0.005,
+      "direction": "policy_worse",
+      "discordance": 0.06,
+      "exact_probability_declared": 0.21139894610949544,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0276,
+      "monte_carlo_95_interval": [
+        0.1991575346337299,
+        0.2150424653662701
+      ],
+      "monte_carlo_standard_error": 0.004052278248096989,
+      "probability_declared": 0.2071,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.060000_delta-0.005000|u0.1",
+      "standardized_deviation_from_exact": -1.0528873683936055,
+      "stream_seed": 2176862790808482009,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 1147,
+      "difference": -0.01,
+      "direction": "policy_worse",
+      "discordance": 0.06,
+      "exact_probability_declared": 0.11481358283745537,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0117,
+      "monte_carlo_95_interval": [
+        0.10845427278328616,
+        0.12094572721671383
+      ],
+      "monte_carlo_standard_error": 0.0031865955187315503,
+      "probability_declared": 0.1147,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.060000_delta-0.010000|u0.1",
+      "standardized_deviation_from_exact": -0.03562859597474577,
+      "stream_seed": 150825250328502741,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 512,
+      "difference": -0.015,
+      "direction": "policy_worse",
+      "discordance": 0.06,
+      "exact_probability_declared": 0.054741982090799786,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 404.9355,
+      "monte_carlo_95_interval": [
+        0.04688005328625457,
+        0.05551994671374544
+      ],
+      "monte_carlo_standard_error": 0.002204054445788488,
+      "probability_declared": 0.0512,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.060000_delta-0.015000|u0.1",
+      "standardized_deviation_from_exact": -1.5570799659112944,
+      "stream_seed": 13502470288065764856,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 206,
+      "difference": -0.02,
+      "direction": "policy_worse",
+      "discordance": 0.06,
+      "exact_probability_declared": 0.022688930363978774,
+      "hypothesis": "NON_INFERIORITY_NULL",
+      "mean_effective_records": 405.012,
+      "monte_carlo_95_interval": [
+        0.017815996791955873,
+        0.023384003208044127
+      ],
+      "monte_carlo_standard_error": 0.0014204098000225147,
+      "probability_declared": 0.0206,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "pooled|D0.060000_delta-0.020000|u0.1",
+      "standardized_deviation_from_exact": -1.4028154573897584,
+      "stream_seed": 7010153192887411764,
+      "unresolved_rate": 0.1
+    }
+  ],
+  "primary_hypothesis_unchanged": "cost_risk_aware non-inferior to always_separate in record-level query correctness (margin 0.02, one-sided alpha 0.025) AND lower mean cost per record",
+  "recommended_sample_size_range": {
+    "if_discordance_1pct_adverse_1_to_3": 685,
+    "if_discordance_2pct_no_difference": 576,
+    "if_pilot_bounds_discordance_below_planned_support": 450,
+    "if_stage_d_upper_bound_worst_case_direction": 646,
+    "note": "Recruited records at 10% unresolved labels. The final size must be chosen by a recorded human decision from pilot evidence, never from confirmatory representative labels."
+  },
+  "schema_version": "m5.4.1-paired-noninferiority-power-v1",
+  "simulation_method": {
+    "agreement_with_exact": {
+      "beyond_3_standard_errors": 0,
+      "beyond_4_standard_errors": 0,
+      "comparisons": 47,
+      "maximum_absolute_standardized_deviation": 2.682622986113378
+    },
+    "algorithm": "Each recruited record draws one Mersenne Twister uniform U: U < u unresolved (excluded); otherwise policy-only-correct, reference-only-correct, or concordant by the scenario cell probabilities. Strata are pooled and the one-sided Tango test is applied per replicate.",
+    "monte_carlo_standard_error_bound": 0.005,
+    "replications_per_scenario": 10000,
+    "seed": 54101,
+    "stream_per_scenario": "sha256('<seed>|<scenario id>')[:16] as integer"
+  },
+  "status": "CONFIRMATORY_SAMPLE_SIZE_NOT_YET_VALIDATED",
+  "status_reasons": [
+    "No validated human-grounded correctness disagreement exists for the primary policy (0 approved gold records; provisional labels on 16 diagnostically selected records only).",
+    "The only representative decision-discordance evidence (M5.1 Stage D) is historical, exposed, single-execution, and older than the planned study.",
+    "The direction of correctness differences is not identified by any validated evidence; power depends strongly on it.",
+    "The exploratory pilot has not been executed, and 60 records cannot bound discordance tightly enough to confirm adequacy (see pilot artifacts)."
+  ],
+  "supported_discordance_table": {
+    "0.00": {
+      "1005": 0.008994140625,
+      "1020": 0.008862304687500003,
+      "1035": 0.00873291015625,
+      "1050": 0.009447021484375002,
+      "1065": 0.009313964843750001,
+      "1080": 0.009184570312500001,
+      "1095": 0.009058837890625001,
+      "1110": 0.009733886718750001,
+      "1125": 0.009603271484375002,
+      "1140": 0.009477539062500002,
+      "1155": 0.009354248046875003,
+      "1170": 0.009993896484375,
+      "1185": 0.009866943359375002,
+      "120": 0.0,
+      "1200": 0.009743652343750001,
+      "1215": 0.009624023437500002,
+      "1230": 0.009505615234375002,
+      "1245": 0.010108642578125,
+      "1260": 0.00998779296875,
+      "1275": 0.009870605468750002,
+      "1290": 0.009755859375000002,
+      "1305": 0.010330810546875,
+      "1320": 0.010213623046874998,
+      "1335": 0.01009765625,
+      "135": 0.0,
+      "1350": 0.0099853515625,
+      "150": 0.0,
+      "165": 0.0,
+      "180": 0.0,
+      "195": 0.0011425781250000001,
+      "210": 0.00106201171875,
+      "225": 0.0009912109375000001,
+      "240": 0.0009289550781249999,
+      "255": 0.0008740234374999999,
+      "270": 0.0008251953125000001,
+      "285": 0.00289306640625,
+      "300": 0.0027478027343749998,
+      "315": 0.0026171874999999997,
+      "330": 0.002498779296875,
+      "345": 0.0023901367187500002,
+      "360": 0.0022900390625000006,
+      "375": 0.004095458984375,
+      "390": 0.00393798828125,
+      "405": 0.00379150390625,
+      "420": 0.003656005859375,
+      "435": 0.0035302734374999993,
+      "450": 0.005107421874999999,
+      "465": 0.004942626953125,
+      "480": 0.00478759765625,
+      "495": 0.004642333984375,
+      "510": 0.006063232421875,
+      "525": 0.005889892578125,
+      "540": 0.005725097656249999,
+      "555": 0.005571289062499999,
+      "570": 0.005423583984374999,
+      "585": 0.006678466796875001,
+      "600": 0.00651123046875,
+      "615": 0.0063525390625,
+      "630": 0.006201171875,
+      "645": 0.0060571289062500006,
+      "660": 0.007178955078124999,
+      "675": 0.00701904296875,
+      "690": 0.006866455078125,
+      "705": 0.0067199707031250005,
+      "720": 0.00775146484375,
+      "735": 0.0075927734374999995,
+      "750": 0.007441406249999999,
+      "765": 0.007294921874999999,
+      "780": 0.007154541015625,
+      "795": 0.008093261718750001,
+      "810": 0.007943115234375001,
+      "825": 0.007799072265625,
+      "840": 0.007659912109375,
+      "855": 0.008533935546875001,
+      "870": 0.008386230468750002,
+      "885": 0.008243408203125,
+      "900": 0.008106689453125,
+      "915": 0.0079736328125,
+      "930": 0.008779296875,
+      "945": 0.00864013671875,
+      "960": 0.008504638671875,
+      "975": 0.008374023437500001,
+      "990": 0.009130859375000001
+    },
+    "0.25": {
+      "1005": 0.014610595703125,
+      "1020": 0.014871826171874998,
+      "1035": 0.014736328124999998,
+      "1050": 0.01494140625,
+      "1065": 0.015169677734375,
+      "1080": 0.01514404296875,
+      "1095": 0.01530029296875,
+      "1110": 0.015479736328125,
+      "1125": 0.015681152343749998,
+      "1140": 0.015684814453125,
+      "1155": 0.015819091796875004,
+      "1170": 0.01597412109375,
+      "1185": 0.016072998046875002,
+      "120": 0.0,
+      "1200": 0.016179199218750002,
+      "1215": 0.01629638671875,
+      "1230": 0.01641845703125,
+      "1245": 0.016530761718750002,
+      "1260": 0.016632080078125,
+      "1275": 0.016735839843750003,
+      "1290": 0.016846923828125,
+      "1305": 0.016951904296875,
+      "1320": 0.017048339843750003,
+      "1335": 0.017143554687500003,
+      "135": 0.0,
+      "1350": 0.01724365234375,
+      "150": 0.0,
+      "165": 0.0,
+      "180": 0.0,
+      "195": 0.0015283203125,
+      "210": 0.001419677734375,
+      "225": 0.001324462890625,
+      "240": 0.001341552734375,
+      "255": 0.00126220703125,
+      "270": 0.0011926269531250002,
+      "285": 0.0039208984375,
+      "300": 0.0037243652343749998,
+      "315": 0.003548583984375,
+      "330": 0.003863525390625,
+      "345": 0.003695068359375,
+      "360": 0.0035705566406249996,
+      "375": 0.005649414062499999,
+      "390": 0.005443115234375,
+      "405": 0.006013183593750001,
+      "420": 0.00579833984375,
+      "435": 0.005732421874999999,
+      "450": 0.0072094726562499985,
+      "465": 0.006976318359374999,
+      "480": 0.0076513671875,
+      "495": 0.0077050781250000006,
+      "510": 0.008643798828125,
+      "525": 0.008485107421874999,
+      "540": 0.009144287109375001,
+      "555": 0.008920898437500002,
+      "570": 0.00909912109375,
+      "585": 0.009652099609375003,
+      "600": 0.009561767578125002,
+      "615": 0.010183105468749998,
+      "630": 0.01044677734375,
+      "645": 0.010203857421874997,
+      "660": 0.010718994140625,
+      "675": 0.011265869140624999,
+      "690": 0.0110205078125,
+      "705": 0.01133056640625,
+      "720": 0.011739501953124998,
+      "735": 0.01150146484375,
+      "750": 0.011965332031250001,
+      "765": 0.012291259765625001,
+      "780": 0.012066650390625,
+      "795": 0.012401123046875,
+      "810": 0.012801513671875,
+      "825": 0.012631835937500002,
+      "840": 0.012890625000000001,
+      "855": 0.013200683593750002,
+      "870": 0.013177490234375,
+      "885": 0.013411865234375002,
+      "900": 0.01362548828125,
+      "915": 0.013807373046875002,
+      "930": 0.013936767578124998,
+      "945": 0.013997802734374998,
+      "960": 0.014281005859374998,
+      "975": 0.014478759765625,
+      "990": 0.014351806640625
+    },
+    "0.50": {
+      "1005": 0.047847900390625,
+      "1020": 0.04885986328125,
+      "1035": 0.04951416015625,
+      "1050": 0.0501123046875,
+      "1065": 0.05126953125,
+      "1080": 0.05204833984375,
+      "1095": 0.05256958007812501,
+      "1110": 0.05355957031250001,
+      "1125": 0.054652099609375004,
+      "1140": 0.055123291015625006,
+      "1155": 0.05584594726562499,
+      "1170": 0.057177734375,
+      "1185": 0.05764892578125,
+      "120": 0.0,
+      "1200": 0.05836059570312499,
+      "1215": 0.0596044921875,
+      "1230": 0.06,
+      "1245": 0.06057373046875,
+      "1260": 0.061875,
+      "1275": 0.062374267578125,
+      "1290": 0.0631103515625,
+      "1305": 0.06413452148437498,
+      "1320": 0.06485595703125,
+      "1335": 0.065611572265625,
+      "135": 0.0,
+      "1350": 0.066474609375,
+      "150": 0.0,
+      "165": 0.0,
+      "180": 0.0,
+      "195": 0.0023388671875000005,
+      "210": 0.0021716308593750003,
+      "225": 0.0020263671875,
+      "240": 0.0024682617187500003,
+      "255": 0.002322998046875,
+      "270": 0.00219482421875,
+      "285": 0.006604003906250001,
+      "300": 0.0062744140625,
+      "315": 0.006053466796875,
+      "330": 0.008222656250000002,
+      "345": 0.007913818359375002,
+      "360": 0.0089453125,
+      "375": 0.010607910156249999,
+      "390": 0.010983886718749999,
+      "405": 0.013311767578125001,
+      "420": 0.012845458984375,
+      "435": 0.014776611328125,
+      "450": 0.016387939453125,
+      "465": 0.016116943359375004,
+      "480": 0.017983398437500003,
+      "495": 0.018649902343750004,
+      "510": 0.019317626953125007,
+      "525": 0.020964355468749998,
+      "540": 0.02066162109375,
+      "555": 0.022034912109375,
+      "570": 0.023643798828125,
+      "585": 0.023358154296875003,
+      "600": 0.024593505859375003,
+      "615": 0.02609130859375,
+      "630": 0.027546386718750003,
+      "645": 0.027050781250000003,
+      "660": 0.02842041015625,
+      "675": 0.029759521484374996,
+      "690": 0.03075927734375,
+      "705": 0.030928955078125,
+      "720": 0.03210693359375,
+      "735": 0.033225097656249994,
+      "750": 0.033770751953125,
+      "765": 0.034783935546875006,
+      "780": 0.035782470703125,
+      "795": 0.036630859375000005,
+      "810": 0.03755126953125,
+      "825": 0.038450927734375,
+      "840": 0.039320068359375,
+      "855": 0.04017578125,
+      "870": 0.04101318359375,
+      "885": 0.041829833984374995,
+      "900": 0.04262817382812499,
+      "915": 0.043428955078125,
+      "930": 0.044189453125,
+      "945": 0.044935302734375,
+      "960": 0.0456640625,
+      "975": 0.04649169921875,
+      "990": 0.047175292968750004
+    }
+  },
+  "type_i_error": {
+    "maximum_exact_any_null_scenario": 0.022771157869774964,
+    "maximum_exact_at_margin_boundary_planned_design": 0.022771157869774964,
+    "nominal": 0.025
+  },
+  "unresolved_label_sensitivity": [
+    {
+      "declared_non_inferior": 8645,
+      "difference": -0.0030035,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.006007,
+      "exact_probability_declared": 0.8672738826544986,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 450.0,
+      "monte_carlo_95_interval": [
+        0.857791765779283,
+        0.8712082342207171
+      ],
+      "monte_carlo_standard_error": 0.003422568479957705,
+      "probability_declared": 0.8645,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "unresolved|D0.006007_delta-0.003004|u0.0",
+      "standardized_deviation_from_exact": -0.8175828176771219,
+      "stream_seed": 3184745851636562051,
+      "unresolved_rate": 0.0
+    },
+    {
+      "declared_non_inferior": 7897,
+      "difference": -0.0030035,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.006007,
+      "exact_probability_declared": 0.7913929425413596,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 427.5056,
+      "monte_carlo_95_interval": [
+        0.7817125753045427,
+        0.7976874246954572
+      ],
+      "monte_carlo_standard_error": 0.004075216681355729,
+      "probability_declared": 0.7897,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "unresolved|D0.006007_delta-0.003004|u0.05",
+      "standardized_deviation_from_exact": -0.4166598309358886,
+      "stream_seed": 18303996165184438796,
+      "unresolved_rate": 0.05
+    },
+    {
+      "declared_non_inferior": 7965,
+      "difference": -0.0030035,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.006007,
+      "exact_probability_declared": 0.7989614372471596,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0824,
+      "monte_carlo_95_interval": [
+        0.7886090159016761,
+        0.8043909840983239
+      ],
+      "monte_carlo_standard_error": 0.004026012295063193,
+      "probability_declared": 0.7965,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "unresolved|D0.006007_delta-0.003004|u0.1",
+      "standardized_deviation_from_exact": -0.6141665703876462,
+      "stream_seed": 16122393767554566644,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 7106,
+      "difference": -0.0030035,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.006007,
+      "exact_probability_declared": 0.7127284830904964,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 359.9176,
+      "monte_carlo_95_interval": [
+        0.7017117157233581,
+        0.7194882842766419
+      ],
+      "monte_carlo_standard_error": 0.004534838916654041,
+      "probability_declared": 0.7106,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "unresolved|D0.006007_delta-0.003004|u0.2",
+      "standardized_deviation_from_exact": -0.4703940968418355,
+      "stream_seed": 4699463346595325809,
+      "unresolved_rate": 0.2
+    },
+    {
+      "declared_non_inferior": 6548,
+      "difference": -0.0030035,
+      "direction": "adverse_1_to_3",
+      "discordance": 0.006007,
+      "exact_probability_declared": 0.6419386927109973,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 314.8619,
+      "monte_carlo_95_interval": [
+        0.6454815044908742,
+        0.6641184955091259
+      ],
+      "monte_carlo_standard_error": 0.004754334443431593,
+      "probability_declared": 0.6548,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "unresolved|D0.006007_delta-0.003004|u0.3",
+      "standardized_deviation_from_exact": 2.682622986113378,
+      "stream_seed": 15630766603359607198,
+      "unresolved_rate": 0.3
+    },
+    {
+      "declared_non_inferior": 9054,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.01,
+      "exact_probability_declared": 0.904754289798275,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 450.0,
+      "monte_carlo_95_interval": [
+        0.8996638317062345,
+        0.9111361682937654
+      ],
+      "monte_carlo_standard_error": 0.0029266164764109428,
+      "probability_declared": 0.9054,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "unresolved|D0.010000_delta+0.000000|u0.0",
+      "standardized_deviation_from_exact": 0.21996298785609855,
+      "stream_seed": 13209509760968203955,
+      "unresolved_rate": 0.0
+    },
+    {
+      "declared_non_inferior": 8768,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.01,
+      "exact_probability_declared": 0.8792915454964081,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 427.4845,
+      "monte_carlo_95_interval": [
+        0.8703581338634213,
+        0.8832418661365787
+      ],
+      "monte_carlo_standard_error": 0.0032866663962136462,
+      "probability_declared": 0.8768,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "unresolved|D0.010000_delta+0.000000|u0.05",
+      "standardized_deviation_from_exact": -0.7647747285049519,
+      "stream_seed": 13440282514457157669,
+      "unresolved_rate": 0.05
+    },
+    {
+      "declared_non_inferior": 8564,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.01,
+      "exact_probability_declared": 0.861987990164656,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 405.0001,
+      "monte_carlo_95_interval": [
+        0.849526599967527,
+        0.8632734000324731
+      ],
+      "monte_carlo_standard_error": 0.0035068367512617405,
+      "probability_declared": 0.8564,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "unresolved|D0.010000_delta+0.000000|u0.1",
+      "standardized_deviation_from_exact": -1.6201177692911164,
+      "stream_seed": 9625042581605674429,
+      "unresolved_rate": 0.1
+    },
+    {
+      "declared_non_inferior": 7959,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.01,
+      "exact_probability_declared": 0.799099867602935,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 359.8761,
+      "monte_carlo_95_interval": [
+        0.7880003686243978,
+        0.8037996313756023
+      ],
+      "monte_carlo_standard_error": 0.004030424171225654,
+      "probability_declared": 0.7959,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "unresolved|D0.010000_delta+0.000000|u0.2",
+      "standardized_deviation_from_exact": -0.7986221817736402,
+      "stream_seed": 3129316910674769289,
+      "unresolved_rate": 0.2
+    },
+    {
+      "declared_non_inferior": 7167,
+      "difference": 0.0,
+      "direction": "neutral_1_to_1",
+      "discordance": 0.01,
+      "exact_probability_declared": 0.7207795955874483,
+      "hypothesis": "ALTERNATIVE_NON_INFERIOR",
+      "mean_effective_records": 315.0668,
+      "monte_carlo_95_interval": [
+        0.7078682236884305,
+        0.7255317763115695
+      ],
+      "monte_carlo_standard_error": 0.004506008322229332,
+      "probability_declared": 0.7167,
+      "recruited": 450,
+      "replications": 10000,
+      "scenario_id": "unresolved|D0.010000_delta+0.000000|u0.3",
+      "standardized_deviation_from_exact": -0.9093735027020022,
+      "stream_seed": 14293092194544667125,
+      "unresolved_rate": 0.3
+    }
+  ],
+  "v1_comparison": {
+    "exact_maximum_discordance_supported_no_difference": 0.013001708984375,
+    "exact_tango_effective_records_required_same_assumptions": 518,
+    "exact_tango_power_of_planned_design_same_assumptions": 0.6758296117461069,
+    "finding": "The v1 normal approximation overstated the design: at 2% discordance with no true difference the Tango test has 0.676 power with 450 recruited, not 0.80, and the design supports at most 0.0130 discordance (v1 stated 0.0206).",
+    "v1_claimed_design_sufficient": true,
+    "v1_maximum_discordance_supported": 0.020639888172962917,
+    "v1_records_required_normal_approximation": 393
+  },
+  "workload_specific_exact_power": [
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.0025,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.03187263851993897,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.0025,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.01317877736506454,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.005,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.062474421959406196,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.005,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.02259724743856065,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.01,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.10663904380966346,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.01,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.031611320905475374,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.02,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.13473512875096696,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.02,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.028238053834230375,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.013849769962013515,
+      "discordance_source": "stage_d_workload_exact_97_5_upper",
+      "exact_power_workload_specific_test": 0.12462525868147821,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.013849769962013515,
+      "discordance_source": "stage_d_workload_exact_97_5_upper",
+      "exact_power_workload_specific_test": 0.0323599820626984,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.0025,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.03187263851993897,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.0025,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.01317877736506454,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.005,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.062474421959406196,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.005,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.02259724743856065,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.01,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.10663904380966346,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.01,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.031611320905475374,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.02,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.13473512875096696,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.02,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.028238053834230375,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.013849769962013515,
+      "discordance_source": "stage_d_workload_exact_97_5_upper",
+      "exact_power_workload_specific_test": 0.12462525868147821,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.013849769962013515,
+      "discordance_source": "stage_d_workload_exact_97_5_upper",
+      "exact_power_workload_specific_test": 0.0323599820626984,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.0025,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.03187263851993897,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.0025,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.01317877736506454,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.005,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.062474421959406196,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.005,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.02259724743856065,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.01,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.10663904380966346,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.01,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.031611320905475374,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.02,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.13473512875096696,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.02,
+      "discordance_source": "grid",
+      "exact_power_workload_specific_test": 0.028238053834230375,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "direction": "neutral_1_to_1",
+      "discordance": 0.009179804583665262,
+      "discordance_source": "stage_d_workload_exact_97_5_upper",
+      "exact_power_workload_specific_test": 0.10112964686233099,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "direction": "adverse_1_to_3",
+      "discordance": 0.009179804583665262,
+      "discordance_source": "stage_d_workload_exact_97_5_upper",
+      "exact_power_workload_specific_test": 0.03087377357990179,
+      "recruited": 150,
+      "role": "secondary and descriptive; not powered by design",
+      "unresolved_rate": 0.1,
+      "workload_id": "m51_sms_prize_urgency_contact"
+    }
+  ],
+  "workload_stratified_simulations": [
+    {
+      "analysis": "pooled one-sided Tango test over all workloads (primary analysis)",
+      "declared_non_inferior": 8695,
+      "design": "homogeneous_1pct_neutral",
+      "mean_effective_records": 404.9871,
+      "monte_carlo_95_interval": [
+        0.8628976868326321,
+        0.876102313167368
+      ],
+      "monte_carlo_standard_error": 0.003368527126208129,
+      "probability_declared": 0.8695,
+      "replications": 10000,
+      "scenario_id": "stratified|homogeneous_1pct_neutral",
+      "strata": [
+        {
+          "p_policy_correct_reference_incorrect": 0.005,
+          "p_policy_incorrect_reference_correct": 0.005,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.005,
+          "p_policy_incorrect_reference_correct": 0.005,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.005,
+          "p_policy_incorrect_reference_correct": 0.005,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_sms_prize_urgency_contact"
+        }
+      ],
+      "stream_seed": 17860517486518321151
+    },
+    {
+      "analysis": "pooled one-sided Tango test over all workloads (primary analysis)",
+      "declared_non_inferior": 8616,
+      "design": "concentrated_3pct_in_m51_beauty_failure_usability_neutral",
+      "mean_effective_records": 404.8719,
+      "monte_carlo_95_interval": [
+        0.8548317411226816,
+        0.8683682588773185
+      ],
+      "monte_carlo_standard_error": 0.0034531933047543106,
+      "probability_declared": 0.8616,
+      "replications": 10000,
+      "scenario_id": "stratified|concentrated_3pct_in_m51_beauty_failure_usability_neutral",
+      "strata": [
+        {
+          "p_policy_correct_reference_incorrect": 0.015,
+          "p_policy_incorrect_reference_correct": 0.015,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.0,
+          "p_policy_incorrect_reference_correct": 0.0,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.0,
+          "p_policy_incorrect_reference_correct": 0.0,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_sms_prize_urgency_contact"
+        }
+      ],
+      "stream_seed": 6574508593743166892
+    },
+    {
+      "analysis": "pooled one-sided Tango test over all workloads (primary analysis)",
+      "declared_non_inferior": 6846,
+      "design": "direction_all_adverse_in_m51_beauty_failure_usability_1pct",
+      "mean_effective_records": 405.0193,
+      "monte_carlo_95_interval": [
+        0.6754923703295314,
+        0.6937076296704686
+      ],
+      "monte_carlo_standard_error": 0.004646749831871735,
+      "probability_declared": 0.6846,
+      "replications": 10000,
+      "scenario_id": "stratified|direction_all_adverse_in_m51_beauty_failure_usability_1pct",
+      "strata": [
+        {
+          "p_policy_correct_reference_incorrect": 0.0,
+          "p_policy_incorrect_reference_correct": 0.01,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.005,
+          "p_policy_incorrect_reference_correct": 0.005,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.005,
+          "p_policy_incorrect_reference_correct": 0.005,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_sms_prize_urgency_contact"
+        }
+      ],
+      "stream_seed": 11174814207534951839
+    },
+    {
+      "analysis": "pooled one-sided Tango test over all workloads (primary analysis)",
+      "declared_non_inferior": 8650,
+      "design": "concentrated_3pct_in_m51_banking_card_unauthorized_refund_neutral",
+      "mean_effective_records": 405.0346,
+      "monte_carlo_95_interval": [
+        0.858302217979062,
+        0.871697782020938
+      ],
+      "monte_carlo_standard_error": 0.003417235724968355,
+      "probability_declared": 0.865,
+      "replications": 10000,
+      "scenario_id": "stratified|concentrated_3pct_in_m51_banking_card_unauthorized_refund_neutral",
+      "strata": [
+        {
+          "p_policy_correct_reference_incorrect": 0.0,
+          "p_policy_incorrect_reference_correct": 0.0,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.015,
+          "p_policy_incorrect_reference_correct": 0.015,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.0,
+          "p_policy_incorrect_reference_correct": 0.0,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_sms_prize_urgency_contact"
+        }
+      ],
+      "stream_seed": 5817017806395946963
+    },
+    {
+      "analysis": "pooled one-sided Tango test over all workloads (primary analysis)",
+      "declared_non_inferior": 6819,
+      "design": "direction_all_adverse_in_m51_banking_card_unauthorized_refund_1pct",
+      "mean_effective_records": 404.9971,
+      "monte_carlo_95_interval": [
+        0.6727715245663692,
+        0.6910284754336307
+      ],
+      "monte_carlo_standard_error": 0.004657385425321808,
+      "probability_declared": 0.6819,
+      "replications": 10000,
+      "scenario_id": "stratified|direction_all_adverse_in_m51_banking_card_unauthorized_refund_1pct",
+      "strata": [
+        {
+          "p_policy_correct_reference_incorrect": 0.005,
+          "p_policy_incorrect_reference_correct": 0.005,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.0,
+          "p_policy_incorrect_reference_correct": 0.01,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.005,
+          "p_policy_incorrect_reference_correct": 0.005,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_sms_prize_urgency_contact"
+        }
+      ],
+      "stream_seed": 13121445978863973814
+    },
+    {
+      "analysis": "pooled one-sided Tango test over all workloads (primary analysis)",
+      "declared_non_inferior": 8615,
+      "design": "concentrated_3pct_in_m51_sms_prize_urgency_contact_neutral",
+      "mean_effective_records": 405.0223,
+      "monte_carlo_95_interval": [
+        0.8547296893099356,
+        0.8682703106900644
+      ],
+      "monte_carlo_standard_error": 0.0034542401479920296,
+      "probability_declared": 0.8615,
+      "replications": 10000,
+      "scenario_id": "stratified|concentrated_3pct_in_m51_sms_prize_urgency_contact_neutral",
+      "strata": [
+        {
+          "p_policy_correct_reference_incorrect": 0.0,
+          "p_policy_incorrect_reference_correct": 0.0,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.0,
+          "p_policy_incorrect_reference_correct": 0.0,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.015,
+          "p_policy_incorrect_reference_correct": 0.015,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_sms_prize_urgency_contact"
+        }
+      ],
+      "stream_seed": 15024415347687210662
+    },
+    {
+      "analysis": "pooled one-sided Tango test over all workloads (primary analysis)",
+      "declared_non_inferior": 6821,
+      "design": "direction_all_adverse_in_m51_sms_prize_urgency_contact_1pct",
+      "mean_effective_records": 405.033,
+      "monte_carlo_95_interval": [
+        0.6729730565415141,
+        0.691226943458486
+      ],
+      "monte_carlo_standard_error": 0.004656603805349989,
+      "probability_declared": 0.6821,
+      "replications": 10000,
+      "scenario_id": "stratified|direction_all_adverse_in_m51_sms_prize_urgency_contact_1pct",
+      "strata": [
+        {
+          "p_policy_correct_reference_incorrect": 0.005,
+          "p_policy_incorrect_reference_correct": 0.005,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.005,
+          "p_policy_incorrect_reference_correct": 0.005,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.0,
+          "p_policy_incorrect_reference_correct": 0.01,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_sms_prize_urgency_contact"
+        }
+      ],
+      "stream_seed": 5540186196765550185
+    },
+    {
+      "analysis": "pooled one-sided Tango test over all workloads (primary analysis)",
+      "declared_non_inferior": 8546,
+      "design": "unresolved_heterogeneous_25_5_5_1pct_neutral",
+      "mean_effective_records": 397.533,
+      "monte_carlo_95_interval": [
+        0.8476909279947015,
+        0.8615090720052986
+      ],
+      "monte_carlo_standard_error": 0.0035250367373972145,
+      "probability_declared": 0.8546,
+      "replications": 10000,
+      "scenario_id": "stratified|unresolved_heterogeneous_25_5_5_1pct_neutral",
+      "strata": [
+        {
+          "p_policy_correct_reference_incorrect": 0.005,
+          "p_policy_incorrect_reference_correct": 0.005,
+          "recruited": 150,
+          "unresolved_rate": 0.25,
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.005,
+          "p_policy_incorrect_reference_correct": 0.005,
+          "recruited": 150,
+          "unresolved_rate": 0.05,
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.005,
+          "p_policy_incorrect_reference_correct": 0.005,
+          "recruited": 150,
+          "unresolved_rate": 0.05,
+          "workload_id": "m51_sms_prize_urgency_contact"
+        }
+      ],
+      "stream_seed": 6624279849615873968
+    },
+    {
+      "analysis": "pooled one-sided Tango test over all workloads (primary analysis)",
+      "declared_non_inferior": 4526,
+      "design": "stage_d_workload_upper_bounds_adverse_1_to_3",
+      "mean_effective_records": 404.9358,
+      "monte_carlo_95_interval": [
+        0.4428441358825371,
+        0.4623558641174629
+      ],
+      "monte_carlo_standard_error": 0.004977481692583108,
+      "probability_declared": 0.4526,
+      "replications": 10000,
+      "scenario_id": "stratified|stage_d_workload_upper_bounds_adverse_1_to_3",
+      "strata": [
+        {
+          "p_policy_correct_reference_incorrect": 0.003462442490503379,
+          "p_policy_incorrect_reference_correct": 0.010387327471510137,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.003462442490503379,
+          "p_policy_incorrect_reference_correct": 0.010387327471510137,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "p_policy_correct_reference_incorrect": 0.0022949511459163154,
+          "p_policy_incorrect_reference_correct": 0.006884853437748946,
+          "recruited": 150,
+          "unresolved_rate": 0.1,
+          "workload_id": "m51_sms_prize_urgency_contact"
+        }
+      ],
+      "stream_seed": 15112947135899370873
+    }
+  ]
+}

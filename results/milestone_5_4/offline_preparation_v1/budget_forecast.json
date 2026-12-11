@@ -1,0 +1,127 @@
+{
+  "authorized_hard_cost_limit_usd": null,
+  "by_cohort_and_workload": {
+    "confirmatory_and_diagnostic": {
+      "representative_confirmatory|m51_banking_card_unauthorized_refund": {
+        "forecast_input_tokens": 202650,
+        "forecast_output_tokens": 26100,
+        "forecast_token_priced_cost_usd": 0.008493408000000115,
+        "maximum_http_attempts": 1800,
+        "maximum_reserved_cost_usd": 0.011113830000000052,
+        "physical_actions": 600,
+        "records": 150
+      },
+      "representative_confirmatory|m51_beauty_failure_usability": {
+        "forecast_input_tokens": 171300,
+        "forecast_output_tokens": 16800,
+        "forecast_token_priced_cost_usd": 0.007179605999999974,
+        "maximum_http_attempts": 1350,
+        "maximum_reserved_cost_usd": 0.017844435000000006,
+        "physical_actions": 450,
+        "records": 150
+      },
+      "representative_confirmatory|m51_sms_prize_urgency_contact": {
+        "forecast_input_tokens": 203250,
+        "forecast_output_tokens": 25500,
+        "forecast_token_priced_cost_usd": 0.008524403999999965,
+        "maximum_http_attempts": 1800,
+        "maximum_reserved_cost_usd": 0.011765879999999916,
+        "physical_actions": 600,
+        "records": 150
+      },
+      "targeted_stress_diagnostic|m51_banking_card_unauthorized_refund": {
+        "forecast_input_tokens": 67550,
+        "forecast_output_tokens": 8700,
+        "forecast_token_priced_cost_usd": 0.002831135999999993,
+        "maximum_http_attempts": 600,
+        "maximum_reserved_cost_usd": 0.003704610000000005,
+        "physical_actions": 200,
+        "records": 50
+      },
+      "targeted_stress_diagnostic|m51_beauty_failure_usability": {
+        "forecast_input_tokens": 57100,
+        "forecast_output_tokens": 5600,
+        "forecast_token_priced_cost_usd": 0.0023932020000000005,
+        "maximum_http_attempts": 450,
+        "maximum_reserved_cost_usd": 0.005948145000000012,
+        "physical_actions": 150,
+        "records": 50
+      },
+      "targeted_stress_diagnostic|m51_sms_prize_urgency_contact": {
+        "forecast_input_tokens": 67750,
+        "forecast_output_tokens": 8500,
+        "forecast_token_priced_cost_usd": 0.0028414679999999998,
+        "maximum_http_attempts": 600,
+        "maximum_reserved_cost_usd": 0.003921959999999993,
+        "physical_actions": 200,
+        "records": 50
+      }
+    },
+    "exploratory_pilot": {
+      "exploratory_pilot|m51_banking_card_unauthorized_refund": {
+        "forecast_input_tokens": 27020,
+        "forecast_output_tokens": 3480,
+        "forecast_token_priced_cost_usd": 0.0011324543999999982,
+        "maximum_http_attempts": 240,
+        "maximum_reserved_cost_usd": 0.0014818440000000015,
+        "physical_actions": 80,
+        "records": 20
+      },
+      "exploratory_pilot|m51_beauty_failure_usability": {
+        "forecast_input_tokens": 22840,
+        "forecast_output_tokens": 2240,
+        "forecast_token_priced_cost_usd": 0.0009572807999999998,
+        "maximum_http_attempts": 180,
+        "maximum_reserved_cost_usd": 0.0023792579999999995,
+        "physical_actions": 60,
+        "records": 20
+      },
+      "exploratory_pilot|m51_sms_prize_urgency_contact": {
+        "forecast_input_tokens": 27100,
+        "forecast_output_tokens": 3400,
+        "forecast_token_priced_cost_usd": 0.001136587200000001,
+        "maximum_http_attempts": 240,
+        "maximum_reserved_cost_usd": 0.0015687840000000012,
+        "physical_actions": 80,
+        "records": 20
+      }
+    }
+  },
+  "comparison_with_m534_v3": {
+    "m534_v3_actions": 1100,
+    "m534_v3_forecast_cost_usd": 0.016131612,
+    "m534_v3_maximum_attempts": 3300,
+    "m534_v3_records": 300,
+    "note": "recomputed for the new cohort; the earlier figures are not reused"
+  },
+  "cost_basis": "per-action mean token-priced cost and maximum observed cost from the reconciled M5.3.1 live session (same model, prompts, workloads); reservation = maximum x 1.15; attempts = 3 per action",
+  "forecast_is_not_a_spending_cap": true,
+  "human_labeling": {
+    "independent_judgments_required_two_reviewers": 3520,
+    "items_by_cohort": {
+      "representative_confirmatory": 1200,
+      "reviewer_calibration": 160,
+      "targeted_stress_diagnostic": 400
+    }
+  },
+  "plans": {
+    "confirmatory_and_diagnostic": {
+      "forecast_input_tokens": 769600,
+      "forecast_output_tokens": 91200,
+      "forecast_token_priced_cost_usd": 0.03226322400000037,
+      "maximum_http_attempts": 6600,
+      "maximum_reserved_cost_usd": 0.05429885999999958,
+      "physical_actions": 2200,
+      "records": 600
+    },
+    "exploratory_pilot": {
+      "forecast_input_tokens": 76960,
+      "forecast_output_tokens": 9120,
+      "forecast_token_priced_cost_usd": 0.003226322399999995,
+      "maximum_http_attempts": 660,
+      "maximum_reserved_cost_usd": 0.005429886000000005,
+      "physical_actions": 220,
+      "records": 60
+    }
+  }
+}

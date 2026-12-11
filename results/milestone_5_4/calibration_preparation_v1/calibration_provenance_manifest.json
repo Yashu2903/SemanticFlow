@@ -1,0 +1,2294 @@
+{
+  "exposure_scope": {
+    "distinct_referenced_record_ids": true,
+    "files_scanned": true,
+    "quotation_corpus_fingerprint": true,
+    "scan": {
+      "distinct_referenced_record_ids": 4368,
+      "files_scanned": 1819,
+      "quotation_corpus_fingerprint": "d0e924a86f40fc8e7c2f932ae2f0520b35282fa266dd9b65aaa3c64fc658e77b"
+    }
+  },
+  "exposure_scope_identical_to_m541_v2": true,
+  "holdout": {
+    "holdout_fingerprint": "829d538a88bd34834b3038f5fb1855c6d3313a4540914708b636c51393e930c6",
+    "modified": false,
+    "snapshot": "data/prospective_m5_4/candidate_holdout_v1.parquet",
+    "snapshot_sha256": "66f9e8fa0e79915f734cd105d5b75e1a2e438a1dbd9082df83fe647c79e79c4b"
+  },
+  "raw_source_identity": {
+    "variant_A": "PASS",
+    "variant_B": "PASS"
+  },
+  "schema_version": "m5.4.2-calibration-provenance-v1",
+  "union_with_holdout_validation": {
+    "cohort_counts": {
+      "exploratory_pilot": 60,
+      "representative_confirmatory": 450,
+      "reviewer_calibration": 60,
+      "targeted_stress_diagnostic": 150
+    },
+    "exact_duplicates_within_holdout": 0,
+    "near_duplicate_pairs_within_holdout": 0,
+    "normalized_duplicates_within_holdout": 0,
+    "overlap_with_prior_snapshots": 0,
+    "overlap_with_prior_snapshots_by_rule": {},
+    "pairwise": {
+      "conflicting_pairs": [],
+      "cross_cohort_duplicate_or_near_duplicate_pairs": 0,
+      "exact_duplicate_pairs": 0,
+      "group_constraint_violations": 0,
+      "jaccard_near_duplicate_pairs": 0,
+      "jaccard_only_pairs": 0,
+      "maximum_word_trigram_jaccard": 0.8275862068965517,
+      "minimum_simhash_hamming_distance": 11,
+      "normalized_duplicate_pairs": 0,
+      "pairs_caught_by_both_simhash_and_jaccard": 0,
+      "pairs_compared": 86040,
+      "rules": {
+        "combination": "near duplicate if EITHER rule holds",
+        "simhash_hamming_maximum": 3,
+        "tokenization": "m534_protocol._shingles (normalized words, trigrams)",
+        "word_trigram_jaccard_minimum": 0.92
+      },
+      "scope": "all cohorts within each workload, exact pairwise comparison",
+      "simhash_near_duplicate_pairs": 0,
+      "simhash_only_pairs": 0,
+      "unique_duplicate_or_near_duplicate_pairs": 0,
+      "workload_record_counts": {
+        "m51_banking_card_unauthorized_refund": 240,
+        "m51_beauty_failure_usability": 240,
+        "m51_sms_prize_urgency_contact": 240
+      }
+    },
+    "records": 720,
+    "status": "PASS",
+    "stored_signature_mismatches": {},
+    "unique_evaluation_ids": 720
+  },
+  "variants": {
+    "A_current_calibration_set": {
+      "item_set_fingerprint": "00a0210210815239dd48b7a97f88681313f3ceb4047b1f58ad0ba6e58f95dfce",
+      "package_id": "m542cal_A_00a0210210815239",
+      "records": [
+        {
+          "calibration_item_ids": [
+            "m54cal_2a81e599077c1c964bd388e5",
+            "m54cal_2eb0dac554c0e952df0aa8b9",
+            "m54cal_a4d9c6e8ffbf4dada0dc2853"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_00ba4efac2773c24158fcaa5",
+          "exact_text_sha256": "f3da09e8aca54c7c0335aa2f6cda1351b8402a3c2fcf33c329232d9859c038c1",
+          "rank_position": 188,
+          "record_id": "banking77_queries:531054dd83b48dfd93496210",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "test:10348:f3da09e8aca54c7c",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_3bf5d4b6f87ab58bcb280ad9",
+            "m54cal_537f30cd43239506f856d58e",
+            "m54cal_b37353b888d896e93e501b5b"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_02940ee32bd389ac61ebaa3b",
+          "exact_text_sha256": "ff761b4ec8af9673b9698a4c5489867dcaead3b75862dc4da7efa3ffb9221e72",
+          "rank_position": 189,
+          "record_id": "banking77_queries:efe9673e760d9c1959befea9",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:3203:ff761b4ec8af9673",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_1e4340230073cae24bb68ea8",
+            "m54cal_5344b5f89869ea3173c35cad",
+            "m54cal_cb84def713d0a17f1c604cb3"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_0fef7f9c8653f77314c428ff",
+          "exact_text_sha256": "279de008c9b5a034714287161243e5cb06920ee2a3265ae35fd2d3565e24146d",
+          "rank_position": 199,
+          "record_id": "banking77_queries:3c42183ef15e03628513f176",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:9660:279de008c9b5a034",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_2a8e132ab856b059c92fe906",
+            "m54cal_c524c71dd71c9a6db321c7c3"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_10a7a7afb66a804abc626237",
+          "exact_text_sha256": "5d2085d9417430c62e19069c83d90f108f5da481db5d2d6c2d65f602e423c016",
+          "rank_position": 176,
+          "record_id": "amazon_all_beauty:bd7d0e08041cd554f206ed36",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AF2P2RG56X43J7ASPTXMK4MSF2HA:B08B2J8H5V:1606860528118",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_42c44ea97d5db58df86e4bf3",
+            "m54cal_76b8e8896d1c54e8393aa658",
+            "m54cal_ed3edea33dafdf380b4360c0"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_15f77db90506dcd45571ea4b",
+          "exact_text_sha256": "eb2c0406d45e60e7ad1d1dba4385562eadab6b456e60461bb59d3f37bd08f31a",
+          "rank_position": 190,
+          "record_id": "banking77_queries:732691dd7b69b404903c440c",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:8258:eb2c0406d45e60e7",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_6659f3f1312ed9f332c44408",
+            "m54cal_76725bff03fcd0c5e316772f",
+            "m54cal_c6bb07e1ab167e361a4dde86"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_1a040291e6de7bcf1d5c3f18",
+          "exact_text_sha256": "528a5a85ec69e74d4e9abdc7b1d0474a8f0d7d978491bb1ea4f86c071d9ea297",
+          "rank_position": 741,
+          "record_id": "sms_spam:9b26dc00fd316a11f69ab963",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:5484:528a5a85ec69e74d",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_4f6e62ddf684f3b3303b9d68",
+            "m54cal_b6b89c8aa3feb76979bf607f"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_1d5e41168d0bf67e7bc30280",
+          "exact_text_sha256": "dde3321429af5b0295d7bf88760a2da06a9a7bad57e0721c140d127d44416603",
+          "rank_position": 256,
+          "record_id": "amazon_all_beauty:14b356838e8ecabae99d6079",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 2.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AGJVMHDDW4BGCMYHSLTD54H6AMHA:B08197RXTQ:1597060321213",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_766168c97091fc6942183c1d",
+            "m54cal_b9c6d2e3b778b57eefa28eba"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_221fb8c5bc935927ca58855f",
+          "exact_text_sha256": "b8502adfb4899f25d8ddd28eaa7046f66cccea858097e1ea033a83512ba5aad8",
+          "rank_position": 2298,
+          "record_id": "amazon_all_beauty:9be337bf7121f2b093d7c428",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AEVLTZZIS7RKWREI7TVDEDV2LSFA:B0131WQ2G4:1445827941000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_0e11fc94038bb98f8c447c81",
+            "m54cal_d62a0b01dbad609d7bd6fb79"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_22cdbfe4dad0afdc6fbef6ad",
+          "exact_text_sha256": "a44bd6eeacf2bcb2e704c4f428fb5d16f2747c799e956246f44cde34855de667",
+          "rank_position": 228,
+          "record_id": "amazon_all_beauty:5983610eb12f50c0534d3a32",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 2.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AGHUQHMK7VTDRSMFKC3XOR3FYANQ:B084ZNP6V9:1592668292994",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_180fb433d25b25d9718e2a83",
+            "m54cal_87751e0284de0124652ab7f7",
+            "m54cal_e6342e4b0da15092e3acea89"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_2c9b8c68d9939c283c93bcd9",
+          "exact_text_sha256": "56a6de01e0c1c7abdb0785d0b1711a21bed8f23aa3d450b9fa2dc6cbc9d172cd",
+          "rank_position": 194,
+          "record_id": "banking77_queries:a1dd8fe503df30d80fa6a194",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:8769:56a6de01e0c1c7ab",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_370d45f698c91f9a793be91c",
+            "m54cal_5089633d8f1e83df46f42992",
+            "m54cal_6f931cbdd280038dcdf394f0"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_2d011c0d91291f19acc912e0",
+          "exact_text_sha256": "02ebbe19198108486f77cf99f9fac5eaea6d4bcc41807f0f2c1cfda842596b62",
+          "rank_position": 198,
+          "record_id": "banking77_queries:229283095d9bbcc19f0f7436",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:6271:02ebbe1919810848",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_bbfa15496d84afc649fcf3b1",
+            "m54cal_df0c3ea3a56604309554df92",
+            "m54cal_f50f7468c404d7715c03c512"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_37e8db7c2aabe632337b8796",
+          "exact_text_sha256": "5c8693163b5eefaf6bd75dce936d18826b961417a544ae83121a8f0aeb9f4156",
+          "rank_position": 216,
+          "record_id": "sms_spam:f7b3d0169c1679c3c205c05f",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:2295:5c8693163b5eefaf",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_5a8f2df52ce981293f8de7ad",
+            "m54cal_d7fe1667c4a5e1e1e6439a8c",
+            "m54cal_e36f274e38bb5674d7b4fd4b"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_3cc481e84c942dc2c2da3d73",
+          "exact_text_sha256": "9aef2c422277fc30b51eb9aafd376ee6246475316f3e27976d9351dfa96859b7",
+          "rank_position": 254,
+          "record_id": "sms_spam:20fc382cc84f6d8cae9cc6ef",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:576:9aef2c422277fc30",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_0de91a0c0acd5f8446fb3798",
+            "m54cal_274fad0945acad7d7a562d8d",
+            "m54cal_6fcbf224722dbb474d8b1bfe"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_475f84c2d7b4e2a68321ee5a",
+          "exact_text_sha256": "e28cfdfd32397b10fa2c5dd61b1c01ec598c922823d809c57f9b6c733af4c1de",
+          "rank_position": 323,
+          "record_id": "sms_spam:b18e0405d81971b42ffe7c8c",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:719:e28cfdfd32397b10",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_08423d1dc6041324ce9fc8a7",
+            "m54cal_276521f943b1db15dd2713a8",
+            "m54cal_e12df2e40ec481a27b49bb41"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_48a27a7f88890d2274a2e5f9",
+          "exact_text_sha256": "9597d89093a9237cb718105815d8bd204ca1cbaafaf7ca44aa2a1e05c0338eda",
+          "rank_position": 220,
+          "record_id": "sms_spam:734c26e47bc0a7a2ccf19f7f",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:3504:9597d89093a9237c",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_0866c73733502d60606aed2e",
+            "m54cal_33e9311a26b893c3de3fd14e",
+            "m54cal_89fa63bc8e29a50e4093fb66"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_495862a6e370a1d3460ab307",
+          "exact_text_sha256": "f19d7fce52f01b1b69aa73519aefa315aadad4bbda015b1e7e0670ddcf54476f",
+          "rank_position": 197,
+          "record_id": "banking77_queries:c0acc6f4abbc35249024fd7d",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:3159:f19d7fce52f01b1b",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_45dab97099759a325f4234b8",
+            "m54cal_73f829661061aa90011357a8",
+            "m54cal_f594794444b4325acfa3a4bf"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_4d41aa9d5099d7fc821170f1",
+          "exact_text_sha256": "57ec60e88fcdf5488bf586aacf27019c74c2aee323f707beb131d4e4159ff606",
+          "rank_position": 1098,
+          "record_id": "banking77_queries:fa9d3d0cc4742dbe4b571876",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:9407:57ec60e88fcdf548",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_2d9ed061c8c0e7c0e3a4f9be",
+            "m54cal_54868a91160741a1edb957a3",
+            "m54cal_99028d1a9eaa4b647686c628"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_4e39ec4b03d3268d17a97b09",
+          "exact_text_sha256": "ab8e882a4140416963286f232a2b1a83b10ba4d3912f7dfa7718f3176f2a7d42",
+          "rank_position": 217,
+          "record_id": "sms_spam:513568a30e3344e6c96f949f",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:3344:ab8e882a41404169",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_11874f21588375aa095bcf0a",
+            "m54cal_7f3d883fc4fc50ce0c6d88f3",
+            "m54cal_fd9c9a5cb3760455a960d4ad"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_4e8cb92f941d48fd22b94223",
+          "exact_text_sha256": "c5cc893ef61bc0dc65e7fe5f69a76f2e2c232801bde7cd75230849b7e4535e03",
+          "rank_position": 242,
+          "record_id": "banking77_queries:ff296f001109a1560c746416",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:9507:c5cc893ef61bc0dc",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_65a8383424571b6b96ae106b",
+            "m54cal_9cd832e08b10721d40684602",
+            "m54cal_c79e9199fc140ff163271d98"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_546793b9cc8a6fb48347ee94",
+          "exact_text_sha256": "e8ea2be731d5ad04dce2e941cfe96f32885b688780b5aaf7dc411b83991f8c2f",
+          "rank_position": 210,
+          "record_id": "sms_spam:dfa618164a54ad86ef49f055",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:2708:e8ea2be731d5ad04",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_816fedd4eff82b7c299ce2b9",
+            "m54cal_9f420c1f41b7774588f324b5"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_553acd1157db770a17e2aca3",
+          "exact_text_sha256": "0214ffbb198a7ccdb27ff5cd42803fe5acb0750d51c5e0a29910f439637b2807",
+          "rank_position": 175,
+          "record_id": "amazon_all_beauty:b403b495dcff9013030b3f21",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AEB6AE2IWUSXTSBBIPNA52B6NUKA:B00ACMM86A:1426636810000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_57b0751ac6e6acfbb6a7d36e",
+            "m54cal_93b62237af1c1789eeb831b7"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_56516cc74cafe1c52c8e4312",
+          "exact_text_sha256": "26a707c5fb73c2b9c3ad37a6eaab6c77fc6cba40af5e349fbf412cc36c505f18",
+          "rank_position": 1193,
+          "record_id": "amazon_all_beauty:a7b202e6546fe0f8e47f3d6f",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AHCIQ5D47753YEVZ65LN72LF43MQ:B001CCLK3G:1615319576058",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_487b1d261e15a4e3d917e67f",
+            "m54cal_b95b782b6aadb8969b176851"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_581f78759a69e2c848db948c",
+          "exact_text_sha256": "36674c04ee2618ac4a9a6bd0c425fdce38a8335dddd1569a9d24672c2d66071d",
+          "rank_position": 173,
+          "record_id": "amazon_all_beauty:9c5fdca242b40f8e29bc47b2",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AF72IU6KVB3JDDMJXDK4NTB7RARQ:B01I4XX25E:1487446433000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_4219f008c36bb27f3fa169dc",
+            "m54cal_706dcc0027fd53fa86fe0446"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_63fa6258fcc851f063f8c840",
+          "exact_text_sha256": "68c4dec1e1dd732835c7ce5529b1181268184cb831695c8f08dc96e6f4e35761",
+          "rank_position": 179,
+          "record_id": "amazon_all_beauty:4e65586418dea745ec261cb6",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AHZSKYAUZAYYCV22D4BNLRYVSOUQ:B07MXCK67Z:1607575748331",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_6c15b54492dd465368c986c7",
+            "m54cal_e0e63d804b45585a90ca79c1"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_6f2c59562148314f23bc384b",
+          "exact_text_sha256": "773b42b13b4f0246670430d0c2886acce183c67868f650a89aae8ec558e5db82",
+          "rank_position": 1415,
+          "record_id": "amazon_all_beauty:9e551ba3774c18d594e413be",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AHN6WEEWP7LHPXO2KMB64CVQVH7Q:B015GEZOAU:1454711295000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_ad4b5685ac81fc16f1b84475",
+            "m54cal_ae92fa65178e86dbeeb817b9",
+            "m54cal_e300203454035602653254b0"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_7c32da0e34381d9e55aeadfc",
+          "exact_text_sha256": "b8782c8a3c577ddc2863ba0a53acbf4c2996024e7564a9970d0bbe0142f60437",
+          "rank_position": 450,
+          "record_id": "banking77_queries:f19d2a85372878df750433aa",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:2669:b8782c8a3c577ddc",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_60e22dbc5b703191f2285018",
+            "m54cal_90fa952786c387fd004e81b0"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_84c5af66f59ccb23cdebd0de",
+          "exact_text_sha256": "e267fd9c6ba5b00c85ac54b16bc051a1ed427be3ca86f33e91d9be24bd242417",
+          "rank_position": 2477,
+          "record_id": "amazon_all_beauty:c586c96ef2b4887403a1046d",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AG6THX3JDMOY7Q37RSA4KD4CRVSQ:B01NB8JP21:1565029722563",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_241348212e7f4f1868cb6de8",
+            "m54cal_5df83a9dabb104e260a6da81",
+            "m54cal_9bdd832e7e888cbf251a09d6"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_85b4e8c892ccf80fd9c1aeaa",
+          "exact_text_sha256": "a54ee912dd0e1f20a90788c1eff3949c1bc15d5b07f0f284574dd5a358d49e4e",
+          "rank_position": 219,
+          "record_id": "sms_spam:012d27423b65db3e41654cba",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:4259:a54ee912dd0e1f20",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_00175f740956d989dfd8c2fa",
+            "m54cal_8b3d522ba17a07c3bdc80b78",
+            "m54cal_a3d26ece277de3164ec64f89"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_86d2238dab808e4e241bdaa4",
+          "exact_text_sha256": "d58886ccd51b8458945db95bb833d3fd0e566eebedada7a2f30d4674e65346b3",
+          "rank_position": 196,
+          "record_id": "banking77_queries:7a05e463f3179413c801f649",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:5721:d58886ccd51b8458",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_9ca0d469ee25161ad2bce9ad",
+            "m54cal_e91085ca8010fcf38477e394"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_86e137814b74bb625e162aa7",
+          "exact_text_sha256": "69f3aca3889388418898b35b2024ca691a6eb82d33f7e2984903e154f2e08900",
+          "rank_position": 174,
+          "record_id": "amazon_all_beauty:d22eb0796359dfe784d6e83c",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AFUWUTD2BDHECH63XEOV3V5VSUAQ:B00DT4757A:1410670447000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_0b08d45812aec0fae106eccf",
+            "m54cal_b67b9a943f72e3942f914029",
+            "m54cal_ef87b1cc36a3573aa0cbb5fb"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_872ccff2acae7cd85b42ae54",
+          "exact_text_sha256": "50c207f53ff1a5a4104477516da6a000ddd06b788bc1c16b25324fa89f69bda8",
+          "rank_position": 876,
+          "record_id": "banking77_queries:3985105e854af15114e15c93",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "test:10830:50c207f53ff1a5a4",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_54b45bc2e0e83a0b7aaf0d3e",
+            "m54cal_6ead252a1780e73ac92d01ee",
+            "m54cal_adb54044d7e449b327b70686"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_8aad320b27909cdfb1cd89b8",
+          "exact_text_sha256": "c7384d804356bcdbc7935535c884cc5ea3ea26eafdfbad5ed55bc3a002efa967",
+          "rank_position": 301,
+          "record_id": "sms_spam:77f65b4aa96e95a319a77b69",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:1673:c7384d804356bcdb",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_5bc90484c564853ede329757",
+            "m54cal_6fb26a03d57bd75b4a99ecbd",
+            "m54cal_acb0f5988dfa261028ec561a"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_8dc4464939404c87e85dadc5",
+          "exact_text_sha256": "66e7881c11d090ed41432df7e2ad734904557811aed8d9380412effa0ef70c84",
+          "rank_position": 2548,
+          "record_id": "sms_spam:c3db40cb3d72e5718607dc7e",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:3260:66e7881c11d090ed",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_3731493ebd6f796d4c1c195c",
+            "m54cal_5a498606cd55fd024d150d3d",
+            "m54cal_d0b47f4aa1f84c8d49808811"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_8ef6d08235470cc37b277448",
+          "exact_text_sha256": "fdce83f4e7c9514cd7625a015ed343a50bd4d982e2420509a86212c956a13800",
+          "rank_position": 193,
+          "record_id": "banking77_queries:c11ba9f87fb7bd83dc079d0d",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:435:fdce83f4e7c9514c",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_989f2d7fa2120e64db1f1c62",
+            "m54cal_b00d536822f6ed67c0e2348a",
+            "m54cal_e5a45cb4d9c46aa9469093ad"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_a16e626c0cf421a5c3eaa5a3",
+          "exact_text_sha256": "d34ef36a67bc25f5af94bc5f783da1987f034dadabef237f51f13b34f467c46f",
+          "rank_position": 1542,
+          "record_id": "sms_spam:4e57dd32f5f4670753763a7d",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:1072:d34ef36a67bc25f5",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_1ac3febb9fc35cb8986d5cf5",
+            "m54cal_ab816251ad37a6b517fcfee0"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_a2f9e4b321044f9214ac158b",
+          "exact_text_sha256": "64641a6b27462be57f166f34183e768406f246d9b46217ca5d96874c537d21b4",
+          "rank_position": 180,
+          "record_id": "amazon_all_beauty:e3bb837953da9b31ab7fc807",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AGNMY5S5D3SNJ4O56EWEXL6SS2NA:B08K2YSSLP:1614266957071",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_de8aa20a595f9a4c2db65d0c",
+            "m54cal_eb154bba2f035dc53eab7f96",
+            "m54cal_fe8e61230bae43ab2953b028"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_a36f1c8b7a051c66d2801182",
+          "exact_text_sha256": "55e308d2bdde9628c9369795230356e5017c91f138d30bd5d654bbb199d7c6a6",
+          "rank_position": 207,
+          "record_id": "sms_spam:e790834fa716bfd85f32b547",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:1606:55e308d2bdde9628",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_4383b5da3590ec110e398578",
+            "m54cal_f00eca06b99c5cb842387db1",
+            "m54cal_f52c689ededbda2b82fd6406"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_aa72a18b74558b11e4344d6c",
+          "exact_text_sha256": "ee687276ccddc760d8c955219d3844b6ff46a49b695f03d202224ffb118f1ad5",
+          "rank_position": 436,
+          "record_id": "banking77_queries:4c10c4949bbac4e16006cabe",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:9138:ee687276ccddc760",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_25fc706a1ef9293e4163a824",
+            "m54cal_72e2d48e2c25b1b4672ef0d0",
+            "m54cal_a3d36c277691c3ab5284540a"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_aea07c9788f26553b2702dc6",
+          "exact_text_sha256": "25e2b97a575ed822388344fdf933fb82314857c73d0a22e9879c8e561a9030e5",
+          "rank_position": 239,
+          "record_id": "banking77_queries:01cdadc27023c47d22d0ddcc",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:9496:25e2b97a575ed822",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_ae15cc805452023f9a5d07f9",
+            "m54cal_c190b54c83c661cf9d130bd8"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_aedcda604f734ac4f71879dc",
+          "exact_text_sha256": "8e9c9e7ecc6156ade368e3a592aafa17a82dd4b8466188a595c5eae5afea86d1",
+          "rank_position": 961,
+          "record_id": "amazon_all_beauty:c19ad3666b2223ff6c71b3f0",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AGYV27WV632IRAFSPEX5RJ4LSX6Q:B01KNFK11E:1488166200000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_5c2b1b01541efda960802fb6",
+            "m54cal_6a9cad9caca512a6ff1eddd3",
+            "m54cal_adc05ed59d8b85b752461656"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_b4d6bd500eacba590c6af1d0",
+          "exact_text_sha256": "b5d85774b2ecb2d6b3b3c6663dc6d2712e9869782789e1f4eff5a0233497bc4e",
+          "rank_position": 213,
+          "record_id": "sms_spam:951b50b68fba7e9dcc2db8f5",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:1016:b5d85774b2ecb2d6",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_083694132a5780007a6fdf70",
+            "m54cal_b8e318b8274ee5a86ff4cb4f",
+            "m54cal_d17504624e5604b64902755a"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_bd00ad0a961dba319827fcef",
+          "exact_text_sha256": "fd8bc2dc80465d058ae2b82b217681b2c1353304d80ae81b37ed7e419271c985",
+          "rank_position": 214,
+          "record_id": "sms_spam:d7e43d71b865f26d16e3ddc8",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:1437:fd8bc2dc80465d05",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_244b33ada8c581fb1785ce0e",
+            "m54cal_7b8bfa640b0e975fdcf989b6",
+            "m54cal_a516a405556df5dbf155291f"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_c5582e9a06663a1fb1669542",
+          "exact_text_sha256": "9b699672799276073fd41c3b51ff7f776d53cf912e97fca0de9aa9657a0051a8",
+          "rank_position": 2129,
+          "record_id": "banking77_queries:744d0eb38201f231418e6bc7",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:2518:9b69967279927607",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_4c59ab628a5bccdf51548446",
+            "m54cal_4e7825ced666480b8ea6dda9",
+            "m54cal_c46931b1a708d895571df53a"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_c68b1f114ee9fcf7cdaf2ecc",
+          "exact_text_sha256": "93fb9e7fb012f6c612fb22ccc437813632f149fc59652cf521b154ed66c68068",
+          "rank_position": 2911,
+          "record_id": "sms_spam:d6adc195695a4d93b2d4f8f4",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:4797:93fb9e7fb012f6c6",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_1219c27abada26666914ac6d",
+            "m54cal_dc8de86cf490ba8a2aff891c",
+            "m54cal_f2824038cf0d4562049dfdcc"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_ccb43e91ec99089b2c6e9ab9",
+          "exact_text_sha256": "832bb161718babd87920b89281d8768e0b201e167fff6a3e21799f36bb30eed4",
+          "rank_position": 1204,
+          "record_id": "banking77_queries:c17ac4d5c6d22f4bce7f35e7",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:2605:832bb161718babd8",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_15c1e608a64e0600ae4b4af4",
+            "m54cal_9d847add13b69bc6601fa1e3"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_d0104a14bbbf34d37f1a3dcc",
+          "exact_text_sha256": "3d35c8ba1f8b7c0d7ed10193dc78a3694d48ff2c53a2b6ccf989a83d093973f9",
+          "rank_position": 1850,
+          "record_id": "amazon_all_beauty:db5b7d20056899642b15245f",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AHHLMNRAFYXAJMAVVXDXDYVRSECQ:B08949HMF1:1622913933941",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_28c98cba3272df0c276bce07",
+            "m54cal_4c7a845f910eac3c5eac3c42",
+            "m54cal_63474520ba4c7cc122039d2e"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_d14b8c904fe14ee23fcdf683",
+          "exact_text_sha256": "28dae8ad4e95ce69d03dc45715eb2d860a8c90b3ff8a565afc129ba13fa4d825",
+          "rank_position": 211,
+          "record_id": "sms_spam:08e50634a1a0b8e2affc58d9",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:4156:28dae8ad4e95ce69",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_4745a9566e74b1fa9a1ce0a4",
+            "m54cal_86bd1848c226b95ee8772945"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_d4c28cb875707a61f509e765",
+          "exact_text_sha256": "f0894e81707051aa5a6c24c6420c878c725e7846244c8f9e4f8875fc88b13a17",
+          "rank_position": 1108,
+          "record_id": "amazon_all_beauty:658366c5e95ae8e307176f07",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AHFHDSZ7LVYBKDQWIVBO4BU2VMGA:B019NNXXV2:1463439488000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_3b9562ff19b0729208741e33",
+            "m54cal_bd15968173c90f8532f432aa",
+            "m54cal_ed0153603fdef2ecfc2e2f76"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_d81584a898a2419464ea841b",
+          "exact_text_sha256": "0d52cd53698092b19c27a032dea7f7a0714fdfaa30cbeb3401bae00e35ec8428",
+          "rank_position": 845,
+          "record_id": "sms_spam:effc180835920c624f71eb01",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:4918:0d52cd53698092b1",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_d80fac7bedd346570b3bb028",
+            "m54cal_eee48617fa1f1fda49e569b1"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_dc5e4423c4ee03efb61bee23",
+          "exact_text_sha256": "fd29cfdd3cf4133b7e93dfaabd1e81c8dfff803776ae6e10b5be00a636b2a194",
+          "rank_position": 171,
+          "record_id": "amazon_all_beauty:b88eccc227de2cea2323df92",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AHNB6DNKN6GRN2VRFB7JQMQV45YQ:B01M8MNCHU:1506806779412",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_237c496d41582518de4c6527",
+            "m54cal_680d60c76805dde64b37f5dd",
+            "m54cal_78b03e6d3e23adb0c40b9db7"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_ddf1b3701a8ecbcf9e85471b",
+          "exact_text_sha256": "e66a2c7883aecb53db88d28522cb639a3cb440bf05ef27613f3da9f4ee527845",
+          "rank_position": 2832,
+          "record_id": "sms_spam:013c69d9b123fa32537a28de",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:2312:e66a2c7883aecb53",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_86d6e0109d2e07c88bf88642",
+            "m54cal_91ae7bff0ba1f8a9d7847054"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_deefb89c2e7feada42639f9c",
+          "exact_text_sha256": "f040aa41b170b27aeaaf56ec809195c32446076bc97ae730b988fa939c33e1d9",
+          "rank_position": 362,
+          "record_id": "amazon_all_beauty:1d9483e5484ed35b2df8db59",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 2.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AFOQMBSABPSNQ2OBZXZS2SWWVRDA:B00TBXUYLM:1487346158000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_104120beb432954edc563190",
+            "m54cal_27ccb9c6a8209841145904a3"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_e2190bc7c38cfaa046674f37",
+          "exact_text_sha256": "c0f89ab5533d3eb060d3fa494512e04c44e1c8b648f637172855c84e342c4841",
+          "rank_position": 172,
+          "record_id": "amazon_all_beauty:cc3ca1fc1d455a0bdba79b10",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AG6D2LJ7YRPQCP3SCNUFU6H4WYOQ:B0BDYZXS2T:1668312082995",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_16b2e9f4b128f52b7fb21a91",
+            "m54cal_5dbd858c41f430231b8c540f"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_e56e9a53cdee9e7901a29cd4",
+          "exact_text_sha256": "f2bb4cd01d6569ad7e3bc71c21ebedfb874bbff9d107b19b4cbb7b94d520152d",
+          "rank_position": 177,
+          "record_id": "amazon_all_beauty:9c30220359df4e9dac92e383",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AE5XRIMN7AHD6ERE2ESNUMVITGSQ:B09325C5XY:1664669179889",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_0c32500f5e54829509694c81",
+            "m54cal_eded2992d9ad9095928660ea"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_e85de1bf6e2dd37ba6b5b8f5",
+          "exact_text_sha256": "99748de40a220b2ec18d2b2c38a71c3226c58ea82b5237de6b424731cbd6c575",
+          "rank_position": 178,
+          "record_id": "amazon_all_beauty:d8b0b3f6d24e7ffde030ccc3",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AFTE3SOQ32FOKIAHT4H63VXHINKQ:B01MG5ZN04:1520604411849",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_90dbedde3621f24f54a0c42f",
+            "m54cal_aec36ba841cdee868e674d12",
+            "m54cal_ddb1a88830bf89510dfbed0f"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_eac9a4836d922dd7c6963a2a",
+          "exact_text_sha256": "46d0ba102248880225ae26c12a69bf30ecdc8746c2248d384058d6ecfc2a1d1e",
+          "rank_position": 2216,
+          "record_id": "sms_spam:9ab90ad4c3f1329baed3aaa7",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:167:46d0ba1022488802",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_0abc7449525474719314460f",
+            "m54cal_70970926efdafc71ab7122b5",
+            "m54cal_978f3879fa7ad3ce61ec9a60"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_ead9b34ed70bb839506c5868",
+          "exact_text_sha256": "9b0b8103a06d9b1033ef441bc00a6e805d07a424c4fcbe80489f215e1e02a9ab",
+          "rank_position": 191,
+          "record_id": "banking77_queries:85f316e7dd0e75f9023686b3",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:1174:9b0b8103a06d9b10",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_11105de9b15f53cfda92df8c",
+            "m54cal_2d69bbe55e2c34203962d3ed",
+            "m54cal_b61f8a1697d4ee29232d2ab9"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_eb240530c0ddc5cdd02f69a4",
+          "exact_text_sha256": "fb7ded86d0a138a6dbd0735cf8d565758f416db610716f8181d7f9539626a220",
+          "rank_position": 209,
+          "record_id": "sms_spam:e93201d65723c8e10e65c39d",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:2284:fb7ded86d0a138a6",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_3b153ece83d59459d75ebb62",
+            "m54cal_4f64d42c36d294ebec2d064c",
+            "m54cal_fbe656fd70611ffbbe47c2c4"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_f27bd62608d090fbb51e47e6",
+          "exact_text_sha256": "87089fc66e9599e2c67a42accd6c6a532de96db292ae45834332d1b187b057d0",
+          "rank_position": 364,
+          "record_id": "banking77_queries:691fa069ebb111901a196657",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:9398:87089fc66e9599e2",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_6d1549515e92ab86485141a0",
+            "m54cal_c4b5fb78a20924b6cf459cd8",
+            "m54cal_c88cb4663c72ae5a38f5427a"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_f920a912181b9d5857c550a2",
+          "exact_text_sha256": "4274bc367d25f686fe78566db0b714bdf0ead6d89a0988784fa2eeba06923c7d",
+          "rank_position": 468,
+          "record_id": "banking77_queries:65c7ae04c3d95b61a2de64f0",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "test:10804:4274bc367d25f686",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        }
+      ],
+      "v1_reproduction": {
+        "blind_order_identical": true,
+        "item_ids_fingerprints_and_content_hashes_identical": true,
+        "items": 160,
+        "v1_sheet": "results/milestone_5_4/offline_preparation_v1/reviewer_calibration_package/reviewer_distribution/blinded_calibration_sheet.csv"
+      }
+    },
+    "B_revised_calibration_candidate": {
+      "candidate_snapshot": "revised_calibration_candidate/revised_calibration_candidate_v2.parquet",
+      "construction": {
+        "calibration_records_replaced": [
+          "m54eval_3cc481e84c942dc2c2da3d73",
+          "m54eval_8dc4464939404c87e85dadc5",
+          "m54eval_ddf1b3701a8ecbcf9e85471b"
+        ],
+        "evaluated_records_involved": [
+          "m54eval_161227aa093c7fca77abb998",
+          "m54eval_c04985c0a0486302c2089df3"
+        ],
+        "evaluated_records_involved_by_cohort": {
+          "representative_confirmatory": 2
+        },
+        "holdout_snapshot_modified": false,
+        "overlap_pairs_in_v1": 6,
+        "per_workload": {
+          "m51_sms_prize_urgency_contact": {
+            "candidates_skipped": {
+              "already_chosen": 3,
+              "holdout_member": 30,
+              "shares_12_word_opening_with_holdout_or_replacement": 3
+            },
+            "replacements": [
+              {
+                "replaced_evaluation_id": "m54eval_3cc481e84c942dc2c2da3d73",
+                "replaced_rank_position": 254,
+                "replaced_selection_rule": "frozen_boundary_lexicon_in_rank_window",
+                "replacement_content_sha256": "926b950e1aaef748e253e61fc8ee0bdcdc8a432fbc56970e06f53133ad43619a",
+                "replacement_evaluation_id": "m54eval_831bb115fb0e2bd1fe852e7d",
+                "replacement_exposure_qualification": "QUALIFIED_FOR_INDEPENDENT_EVALUATION",
+                "replacement_rank_position": 459,
+                "replacement_record_id": "sms_spam:d8c596f11253d2db51fea54f",
+                "replacement_selection_rule": "m5.4.2_replacement_for_template_overlap:frozen_boundary_lexicon_in_rank_window",
+                "replacement_selection_score": 4.0,
+                "replacement_source_record_id": "sms:3529:926b950e1aaef748"
+              },
+              {
+                "replaced_evaluation_id": "m54eval_8dc4464939404c87e85dadc5",
+                "replaced_rank_position": 2548,
+                "replaced_selection_rule": "frozen_boundary_lexicon_in_rank_window",
+                "replacement_content_sha256": "55e1d274a381c29b9295538e80b066c1c8bea37ff88719347b9971e056643419",
+                "replacement_evaluation_id": "m54eval_78e71adabc2895678513f00f",
+                "replacement_exposure_qualification": "QUALIFIED_FOR_INDEPENDENT_EVALUATION",
+                "replacement_rank_position": 704,
+                "replacement_record_id": "sms_spam:c71c7df1a8123946c67c150d",
+                "replacement_selection_rule": "m5.4.2_replacement_for_template_overlap:frozen_boundary_lexicon_in_rank_window",
+                "replacement_selection_score": 4.0,
+                "replacement_source_record_id": "sms:2693:55e1d274a381c29b"
+              },
+              {
+                "replaced_evaluation_id": "m54eval_ddf1b3701a8ecbcf9e85471b",
+                "replaced_rank_position": 2832,
+                "replaced_selection_rule": "frozen_boundary_lexicon_in_rank_window",
+                "replacement_content_sha256": "5918ffcf66c16c10b45249610669eb520d6ef8dcc9fa2e3532d5c06bb0da251d",
+                "replacement_evaluation_id": "m54eval_73012910e1c4eca85cba2ac5",
+                "replacement_exposure_qualification": "QUALIFIED_FOR_INDEPENDENT_EVALUATION",
+                "replacement_rank_position": 1791,
+                "replacement_record_id": "sms_spam:e8fb7051fd37e89b91f09167",
+                "replacement_selection_rule": "m5.4.2_replacement_for_template_overlap:frozen_boundary_lexicon_in_rank_window",
+                "replacement_selection_score": 4.0,
+                "replacement_source_record_id": "sms:2207:5918ffcf66c16c10"
+              }
+            ],
+            "sampler_reproduction_checks": {
+              "boundary_picks_reproduce_frozen_calibration": true,
+              "eligible_prefix_reproduces_frozen_holdout": true,
+              "frozen_stress_records_inside_window": true,
+              "window_size": true
+            },
+            "window_records_available": 2000
+          }
+        },
+        "records": 60,
+        "records_by_workload": {
+          "m51_banking_card_unauthorized_refund": 20,
+          "m51_beauty_failure_usability": 20,
+          "m51_sms_prize_urgency_contact": 20
+        },
+        "remaining_cross_cohort_overlap_pairs": 0,
+        "representative_membership_changed": false,
+        "rule": "replace each calibration record sharing a 12-word normalized opening with a non-calibration holdout record (the M5.4.1 diagnostic rule) by the next eligible record of the same workload under the replaced record's own selection rule",
+        "within_calibration_opening_overlap_pairs": 2
+      },
+      "item_set_fingerprint": "20353c7a21f69088e88f88034aea0a521b0a9d7a4603ae1fa874271c4f2840be",
+      "package_id": "m542cal_B_20353c7a21f69088",
+      "records": [
+        {
+          "calibration_item_ids": [
+            "m54cal_2a81e599077c1c964bd388e5",
+            "m54cal_2eb0dac554c0e952df0aa8b9",
+            "m54cal_a4d9c6e8ffbf4dada0dc2853"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_00ba4efac2773c24158fcaa5",
+          "exact_text_sha256": "f3da09e8aca54c7c0335aa2f6cda1351b8402a3c2fcf33c329232d9859c038c1",
+          "rank_position": 188,
+          "record_id": "banking77_queries:531054dd83b48dfd93496210",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "test:10348:f3da09e8aca54c7c",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_3bf5d4b6f87ab58bcb280ad9",
+            "m54cal_537f30cd43239506f856d58e",
+            "m54cal_b37353b888d896e93e501b5b"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_02940ee32bd389ac61ebaa3b",
+          "exact_text_sha256": "ff761b4ec8af9673b9698a4c5489867dcaead3b75862dc4da7efa3ffb9221e72",
+          "rank_position": 189,
+          "record_id": "banking77_queries:efe9673e760d9c1959befea9",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:3203:ff761b4ec8af9673",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_1e4340230073cae24bb68ea8",
+            "m54cal_5344b5f89869ea3173c35cad",
+            "m54cal_cb84def713d0a17f1c604cb3"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_0fef7f9c8653f77314c428ff",
+          "exact_text_sha256": "279de008c9b5a034714287161243e5cb06920ee2a3265ae35fd2d3565e24146d",
+          "rank_position": 199,
+          "record_id": "banking77_queries:3c42183ef15e03628513f176",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:9660:279de008c9b5a034",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_2a8e132ab856b059c92fe906",
+            "m54cal_c524c71dd71c9a6db321c7c3"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_10a7a7afb66a804abc626237",
+          "exact_text_sha256": "5d2085d9417430c62e19069c83d90f108f5da481db5d2d6c2d65f602e423c016",
+          "rank_position": 176,
+          "record_id": "amazon_all_beauty:bd7d0e08041cd554f206ed36",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AF2P2RG56X43J7ASPTXMK4MSF2HA:B08B2J8H5V:1606860528118",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_42c44ea97d5db58df86e4bf3",
+            "m54cal_76b8e8896d1c54e8393aa658",
+            "m54cal_ed3edea33dafdf380b4360c0"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_15f77db90506dcd45571ea4b",
+          "exact_text_sha256": "eb2c0406d45e60e7ad1d1dba4385562eadab6b456e60461bb59d3f37bd08f31a",
+          "rank_position": 190,
+          "record_id": "banking77_queries:732691dd7b69b404903c440c",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:8258:eb2c0406d45e60e7",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_6659f3f1312ed9f332c44408",
+            "m54cal_76725bff03fcd0c5e316772f",
+            "m54cal_c6bb07e1ab167e361a4dde86"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_1a040291e6de7bcf1d5c3f18",
+          "exact_text_sha256": "528a5a85ec69e74d4e9abdc7b1d0474a8f0d7d978491bb1ea4f86c071d9ea297",
+          "rank_position": 741,
+          "record_id": "sms_spam:9b26dc00fd316a11f69ab963",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:5484:528a5a85ec69e74d",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_4f6e62ddf684f3b3303b9d68",
+            "m54cal_b6b89c8aa3feb76979bf607f"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_1d5e41168d0bf67e7bc30280",
+          "exact_text_sha256": "dde3321429af5b0295d7bf88760a2da06a9a7bad57e0721c140d127d44416603",
+          "rank_position": 256,
+          "record_id": "amazon_all_beauty:14b356838e8ecabae99d6079",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 2.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AGJVMHDDW4BGCMYHSLTD54H6AMHA:B08197RXTQ:1597060321213",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_766168c97091fc6942183c1d",
+            "m54cal_b9c6d2e3b778b57eefa28eba"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_221fb8c5bc935927ca58855f",
+          "exact_text_sha256": "b8502adfb4899f25d8ddd28eaa7046f66cccea858097e1ea033a83512ba5aad8",
+          "rank_position": 2298,
+          "record_id": "amazon_all_beauty:9be337bf7121f2b093d7c428",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AEVLTZZIS7RKWREI7TVDEDV2LSFA:B0131WQ2G4:1445827941000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_0e11fc94038bb98f8c447c81",
+            "m54cal_d62a0b01dbad609d7bd6fb79"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_22cdbfe4dad0afdc6fbef6ad",
+          "exact_text_sha256": "a44bd6eeacf2bcb2e704c4f428fb5d16f2747c799e956246f44cde34855de667",
+          "rank_position": 228,
+          "record_id": "amazon_all_beauty:5983610eb12f50c0534d3a32",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 2.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AGHUQHMK7VTDRSMFKC3XOR3FYANQ:B084ZNP6V9:1592668292994",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_180fb433d25b25d9718e2a83",
+            "m54cal_87751e0284de0124652ab7f7",
+            "m54cal_e6342e4b0da15092e3acea89"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_2c9b8c68d9939c283c93bcd9",
+          "exact_text_sha256": "56a6de01e0c1c7abdb0785d0b1711a21bed8f23aa3d450b9fa2dc6cbc9d172cd",
+          "rank_position": 194,
+          "record_id": "banking77_queries:a1dd8fe503df30d80fa6a194",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:8769:56a6de01e0c1c7ab",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_370d45f698c91f9a793be91c",
+            "m54cal_5089633d8f1e83df46f42992",
+            "m54cal_6f931cbdd280038dcdf394f0"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_2d011c0d91291f19acc912e0",
+          "exact_text_sha256": "02ebbe19198108486f77cf99f9fac5eaea6d4bcc41807f0f2c1cfda842596b62",
+          "rank_position": 198,
+          "record_id": "banking77_queries:229283095d9bbcc19f0f7436",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:6271:02ebbe1919810848",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_bbfa15496d84afc649fcf3b1",
+            "m54cal_df0c3ea3a56604309554df92",
+            "m54cal_f50f7468c404d7715c03c512"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_37e8db7c2aabe632337b8796",
+          "exact_text_sha256": "5c8693163b5eefaf6bd75dce936d18826b961417a544ae83121a8f0aeb9f4156",
+          "rank_position": 216,
+          "record_id": "sms_spam:f7b3d0169c1679c3c205c05f",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:2295:5c8693163b5eefaf",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_0de91a0c0acd5f8446fb3798",
+            "m54cal_274fad0945acad7d7a562d8d",
+            "m54cal_6fcbf224722dbb474d8b1bfe"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_475f84c2d7b4e2a68321ee5a",
+          "exact_text_sha256": "e28cfdfd32397b10fa2c5dd61b1c01ec598c922823d809c57f9b6c733af4c1de",
+          "rank_position": 323,
+          "record_id": "sms_spam:b18e0405d81971b42ffe7c8c",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:719:e28cfdfd32397b10",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_08423d1dc6041324ce9fc8a7",
+            "m54cal_276521f943b1db15dd2713a8",
+            "m54cal_e12df2e40ec481a27b49bb41"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_48a27a7f88890d2274a2e5f9",
+          "exact_text_sha256": "9597d89093a9237cb718105815d8bd204ca1cbaafaf7ca44aa2a1e05c0338eda",
+          "rank_position": 220,
+          "record_id": "sms_spam:734c26e47bc0a7a2ccf19f7f",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:3504:9597d89093a9237c",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_0866c73733502d60606aed2e",
+            "m54cal_33e9311a26b893c3de3fd14e",
+            "m54cal_89fa63bc8e29a50e4093fb66"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_495862a6e370a1d3460ab307",
+          "exact_text_sha256": "f19d7fce52f01b1b69aa73519aefa315aadad4bbda015b1e7e0670ddcf54476f",
+          "rank_position": 197,
+          "record_id": "banking77_queries:c0acc6f4abbc35249024fd7d",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:3159:f19d7fce52f01b1b",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_45dab97099759a325f4234b8",
+            "m54cal_73f829661061aa90011357a8",
+            "m54cal_f594794444b4325acfa3a4bf"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_4d41aa9d5099d7fc821170f1",
+          "exact_text_sha256": "57ec60e88fcdf5488bf586aacf27019c74c2aee323f707beb131d4e4159ff606",
+          "rank_position": 1098,
+          "record_id": "banking77_queries:fa9d3d0cc4742dbe4b571876",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:9407:57ec60e88fcdf548",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_2d9ed061c8c0e7c0e3a4f9be",
+            "m54cal_54868a91160741a1edb957a3",
+            "m54cal_99028d1a9eaa4b647686c628"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_4e39ec4b03d3268d17a97b09",
+          "exact_text_sha256": "ab8e882a4140416963286f232a2b1a83b10ba4d3912f7dfa7718f3176f2a7d42",
+          "rank_position": 217,
+          "record_id": "sms_spam:513568a30e3344e6c96f949f",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:3344:ab8e882a41404169",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_11874f21588375aa095bcf0a",
+            "m54cal_7f3d883fc4fc50ce0c6d88f3",
+            "m54cal_fd9c9a5cb3760455a960d4ad"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_4e8cb92f941d48fd22b94223",
+          "exact_text_sha256": "c5cc893ef61bc0dc65e7fe5f69a76f2e2c232801bde7cd75230849b7e4535e03",
+          "rank_position": 242,
+          "record_id": "banking77_queries:ff296f001109a1560c746416",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:9507:c5cc893ef61bc0dc",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_65a8383424571b6b96ae106b",
+            "m54cal_9cd832e08b10721d40684602",
+            "m54cal_c79e9199fc140ff163271d98"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_546793b9cc8a6fb48347ee94",
+          "exact_text_sha256": "e8ea2be731d5ad04dce2e941cfe96f32885b688780b5aaf7dc411b83991f8c2f",
+          "rank_position": 210,
+          "record_id": "sms_spam:dfa618164a54ad86ef49f055",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:2708:e8ea2be731d5ad04",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_816fedd4eff82b7c299ce2b9",
+            "m54cal_9f420c1f41b7774588f324b5"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_553acd1157db770a17e2aca3",
+          "exact_text_sha256": "0214ffbb198a7ccdb27ff5cd42803fe5acb0750d51c5e0a29910f439637b2807",
+          "rank_position": 175,
+          "record_id": "amazon_all_beauty:b403b495dcff9013030b3f21",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AEB6AE2IWUSXTSBBIPNA52B6NUKA:B00ACMM86A:1426636810000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_57b0751ac6e6acfbb6a7d36e",
+            "m54cal_93b62237af1c1789eeb831b7"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_56516cc74cafe1c52c8e4312",
+          "exact_text_sha256": "26a707c5fb73c2b9c3ad37a6eaab6c77fc6cba40af5e349fbf412cc36c505f18",
+          "rank_position": 1193,
+          "record_id": "amazon_all_beauty:a7b202e6546fe0f8e47f3d6f",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AHCIQ5D47753YEVZ65LN72LF43MQ:B001CCLK3G:1615319576058",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_487b1d261e15a4e3d917e67f",
+            "m54cal_b95b782b6aadb8969b176851"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_581f78759a69e2c848db948c",
+          "exact_text_sha256": "36674c04ee2618ac4a9a6bd0c425fdce38a8335dddd1569a9d24672c2d66071d",
+          "rank_position": 173,
+          "record_id": "amazon_all_beauty:9c5fdca242b40f8e29bc47b2",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AF72IU6KVB3JDDMJXDK4NTB7RARQ:B01I4XX25E:1487446433000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_4219f008c36bb27f3fa169dc",
+            "m54cal_706dcc0027fd53fa86fe0446"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_63fa6258fcc851f063f8c840",
+          "exact_text_sha256": "68c4dec1e1dd732835c7ce5529b1181268184cb831695c8f08dc96e6f4e35761",
+          "rank_position": 179,
+          "record_id": "amazon_all_beauty:4e65586418dea745ec261cb6",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AHZSKYAUZAYYCV22D4BNLRYVSOUQ:B07MXCK67Z:1607575748331",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_6c15b54492dd465368c986c7",
+            "m54cal_e0e63d804b45585a90ca79c1"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_6f2c59562148314f23bc384b",
+          "exact_text_sha256": "773b42b13b4f0246670430d0c2886acce183c67868f650a89aae8ec558e5db82",
+          "rank_position": 1415,
+          "record_id": "amazon_all_beauty:9e551ba3774c18d594e413be",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AHN6WEEWP7LHPXO2KMB64CVQVH7Q:B015GEZOAU:1454711295000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_2748bdf9f293cd1b4a0dfe24",
+            "m54cal_4d7a2499de59e2d0ec693771",
+            "m54cal_bdc551684c51d1e17797068f"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_73012910e1c4eca85cba2ac5",
+          "exact_text_sha256": "5918ffcf66c16c10b45249610669eb520d6ef8dcc9fa2e3532d5c06bb0da251d",
+          "rank_position": 1791,
+          "record_id": "sms_spam:e8fb7051fd37e89b91f09167",
+          "selection_rule": "m5.4.2_replacement_for_template_overlap:frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:2207:5918ffcf66c16c10",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_01f7737778bd1b75b88be095",
+            "m54cal_cad7b6fd63d0b7507c8ef4a0",
+            "m54cal_d55c04da00068f96c9645e08"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_78e71adabc2895678513f00f",
+          "exact_text_sha256": "55e1d274a381c29b9295538e80b066c1c8bea37ff88719347b9971e056643419",
+          "rank_position": 704,
+          "record_id": "sms_spam:c71c7df1a8123946c67c150d",
+          "selection_rule": "m5.4.2_replacement_for_template_overlap:frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:2693:55e1d274a381c29b",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_ad4b5685ac81fc16f1b84475",
+            "m54cal_ae92fa65178e86dbeeb817b9",
+            "m54cal_e300203454035602653254b0"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_7c32da0e34381d9e55aeadfc",
+          "exact_text_sha256": "b8782c8a3c577ddc2863ba0a53acbf4c2996024e7564a9970d0bbe0142f60437",
+          "rank_position": 450,
+          "record_id": "banking77_queries:f19d2a85372878df750433aa",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:2669:b8782c8a3c577ddc",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_7355d9584a871ccab59aa123",
+            "m54cal_df20a078cc826d918f272e0a",
+            "m54cal_ef0fb2e0c40df7931decc7f3"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_831bb115fb0e2bd1fe852e7d",
+          "exact_text_sha256": "926b950e1aaef748e253e61fc8ee0bdcdc8a432fbc56970e06f53133ad43619a",
+          "rank_position": 459,
+          "record_id": "sms_spam:d8c596f11253d2db51fea54f",
+          "selection_rule": "m5.4.2_replacement_for_template_overlap:frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:3529:926b950e1aaef748",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_60e22dbc5b703191f2285018",
+            "m54cal_90fa952786c387fd004e81b0"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_84c5af66f59ccb23cdebd0de",
+          "exact_text_sha256": "e267fd9c6ba5b00c85ac54b16bc051a1ed427be3ca86f33e91d9be24bd242417",
+          "rank_position": 2477,
+          "record_id": "amazon_all_beauty:c586c96ef2b4887403a1046d",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AG6THX3JDMOY7Q37RSA4KD4CRVSQ:B01NB8JP21:1565029722563",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_241348212e7f4f1868cb6de8",
+            "m54cal_5df83a9dabb104e260a6da81",
+            "m54cal_9bdd832e7e888cbf251a09d6"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_85b4e8c892ccf80fd9c1aeaa",
+          "exact_text_sha256": "a54ee912dd0e1f20a90788c1eff3949c1bc15d5b07f0f284574dd5a358d49e4e",
+          "rank_position": 219,
+          "record_id": "sms_spam:012d27423b65db3e41654cba",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:4259:a54ee912dd0e1f20",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_00175f740956d989dfd8c2fa",
+            "m54cal_8b3d522ba17a07c3bdc80b78",
+            "m54cal_a3d26ece277de3164ec64f89"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_86d2238dab808e4e241bdaa4",
+          "exact_text_sha256": "d58886ccd51b8458945db95bb833d3fd0e566eebedada7a2f30d4674e65346b3",
+          "rank_position": 196,
+          "record_id": "banking77_queries:7a05e463f3179413c801f649",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:5721:d58886ccd51b8458",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_9ca0d469ee25161ad2bce9ad",
+            "m54cal_e91085ca8010fcf38477e394"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_86e137814b74bb625e162aa7",
+          "exact_text_sha256": "69f3aca3889388418898b35b2024ca691a6eb82d33f7e2984903e154f2e08900",
+          "rank_position": 174,
+          "record_id": "amazon_all_beauty:d22eb0796359dfe784d6e83c",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AFUWUTD2BDHECH63XEOV3V5VSUAQ:B00DT4757A:1410670447000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_0b08d45812aec0fae106eccf",
+            "m54cal_b67b9a943f72e3942f914029",
+            "m54cal_ef87b1cc36a3573aa0cbb5fb"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_872ccff2acae7cd85b42ae54",
+          "exact_text_sha256": "50c207f53ff1a5a4104477516da6a000ddd06b788bc1c16b25324fa89f69bda8",
+          "rank_position": 876,
+          "record_id": "banking77_queries:3985105e854af15114e15c93",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "test:10830:50c207f53ff1a5a4",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_54b45bc2e0e83a0b7aaf0d3e",
+            "m54cal_6ead252a1780e73ac92d01ee",
+            "m54cal_adb54044d7e449b327b70686"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_8aad320b27909cdfb1cd89b8",
+          "exact_text_sha256": "c7384d804356bcdbc7935535c884cc5ea3ea26eafdfbad5ed55bc3a002efa967",
+          "rank_position": 301,
+          "record_id": "sms_spam:77f65b4aa96e95a319a77b69",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:1673:c7384d804356bcdb",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_3731493ebd6f796d4c1c195c",
+            "m54cal_5a498606cd55fd024d150d3d",
+            "m54cal_d0b47f4aa1f84c8d49808811"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_8ef6d08235470cc37b277448",
+          "exact_text_sha256": "fdce83f4e7c9514cd7625a015ed343a50bd4d982e2420509a86212c956a13800",
+          "rank_position": 193,
+          "record_id": "banking77_queries:c11ba9f87fb7bd83dc079d0d",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:435:fdce83f4e7c9514c",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_989f2d7fa2120e64db1f1c62",
+            "m54cal_b00d536822f6ed67c0e2348a",
+            "m54cal_e5a45cb4d9c46aa9469093ad"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_a16e626c0cf421a5c3eaa5a3",
+          "exact_text_sha256": "d34ef36a67bc25f5af94bc5f783da1987f034dadabef237f51f13b34f467c46f",
+          "rank_position": 1542,
+          "record_id": "sms_spam:4e57dd32f5f4670753763a7d",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:1072:d34ef36a67bc25f5",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_1ac3febb9fc35cb8986d5cf5",
+            "m54cal_ab816251ad37a6b517fcfee0"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_a2f9e4b321044f9214ac158b",
+          "exact_text_sha256": "64641a6b27462be57f166f34183e768406f246d9b46217ca5d96874c537d21b4",
+          "rank_position": 180,
+          "record_id": "amazon_all_beauty:e3bb837953da9b31ab7fc807",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AGNMY5S5D3SNJ4O56EWEXL6SS2NA:B08K2YSSLP:1614266957071",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_de8aa20a595f9a4c2db65d0c",
+            "m54cal_eb154bba2f035dc53eab7f96",
+            "m54cal_fe8e61230bae43ab2953b028"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_a36f1c8b7a051c66d2801182",
+          "exact_text_sha256": "55e308d2bdde9628c9369795230356e5017c91f138d30bd5d654bbb199d7c6a6",
+          "rank_position": 207,
+          "record_id": "sms_spam:e790834fa716bfd85f32b547",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:1606:55e308d2bdde9628",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_4383b5da3590ec110e398578",
+            "m54cal_f00eca06b99c5cb842387db1",
+            "m54cal_f52c689ededbda2b82fd6406"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_aa72a18b74558b11e4344d6c",
+          "exact_text_sha256": "ee687276ccddc760d8c955219d3844b6ff46a49b695f03d202224ffb118f1ad5",
+          "rank_position": 436,
+          "record_id": "banking77_queries:4c10c4949bbac4e16006cabe",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:9138:ee687276ccddc760",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_25fc706a1ef9293e4163a824",
+            "m54cal_72e2d48e2c25b1b4672ef0d0",
+            "m54cal_a3d36c277691c3ab5284540a"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_aea07c9788f26553b2702dc6",
+          "exact_text_sha256": "25e2b97a575ed822388344fdf933fb82314857c73d0a22e9879c8e561a9030e5",
+          "rank_position": 239,
+          "record_id": "banking77_queries:01cdadc27023c47d22d0ddcc",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:9496:25e2b97a575ed822",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_ae15cc805452023f9a5d07f9",
+            "m54cal_c190b54c83c661cf9d130bd8"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_aedcda604f734ac4f71879dc",
+          "exact_text_sha256": "8e9c9e7ecc6156ade368e3a592aafa17a82dd4b8466188a595c5eae5afea86d1",
+          "rank_position": 961,
+          "record_id": "amazon_all_beauty:c19ad3666b2223ff6c71b3f0",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AGYV27WV632IRAFSPEX5RJ4LSX6Q:B01KNFK11E:1488166200000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_5c2b1b01541efda960802fb6",
+            "m54cal_6a9cad9caca512a6ff1eddd3",
+            "m54cal_adc05ed59d8b85b752461656"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_b4d6bd500eacba590c6af1d0",
+          "exact_text_sha256": "b5d85774b2ecb2d6b3b3c6663dc6d2712e9869782789e1f4eff5a0233497bc4e",
+          "rank_position": 213,
+          "record_id": "sms_spam:951b50b68fba7e9dcc2db8f5",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:1016:b5d85774b2ecb2d6",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_083694132a5780007a6fdf70",
+            "m54cal_b8e318b8274ee5a86ff4cb4f",
+            "m54cal_d17504624e5604b64902755a"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_bd00ad0a961dba319827fcef",
+          "exact_text_sha256": "fd8bc2dc80465d058ae2b82b217681b2c1353304d80ae81b37ed7e419271c985",
+          "rank_position": 214,
+          "record_id": "sms_spam:d7e43d71b865f26d16e3ddc8",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:1437:fd8bc2dc80465d05",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_244b33ada8c581fb1785ce0e",
+            "m54cal_7b8bfa640b0e975fdcf989b6",
+            "m54cal_a516a405556df5dbf155291f"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_c5582e9a06663a1fb1669542",
+          "exact_text_sha256": "9b699672799276073fd41c3b51ff7f776d53cf912e97fca0de9aa9657a0051a8",
+          "rank_position": 2129,
+          "record_id": "banking77_queries:744d0eb38201f231418e6bc7",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:2518:9b69967279927607",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_4c59ab628a5bccdf51548446",
+            "m54cal_4e7825ced666480b8ea6dda9",
+            "m54cal_c46931b1a708d895571df53a"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_c68b1f114ee9fcf7cdaf2ecc",
+          "exact_text_sha256": "93fb9e7fb012f6c612fb22ccc437813632f149fc59652cf521b154ed66c68068",
+          "rank_position": 2911,
+          "record_id": "sms_spam:d6adc195695a4d93b2d4f8f4",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:4797:93fb9e7fb012f6c6",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_1219c27abada26666914ac6d",
+            "m54cal_dc8de86cf490ba8a2aff891c",
+            "m54cal_f2824038cf0d4562049dfdcc"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_ccb43e91ec99089b2c6e9ab9",
+          "exact_text_sha256": "832bb161718babd87920b89281d8768e0b201e167fff6a3e21799f36bb30eed4",
+          "rank_position": 1204,
+          "record_id": "banking77_queries:c17ac4d5c6d22f4bce7f35e7",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 4.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:2605:832bb161718babd8",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_15c1e608a64e0600ae4b4af4",
+            "m54cal_9d847add13b69bc6601fa1e3"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_d0104a14bbbf34d37f1a3dcc",
+          "exact_text_sha256": "3d35c8ba1f8b7c0d7ed10193dc78a3694d48ff2c53a2b6ccf989a83d093973f9",
+          "rank_position": 1850,
+          "record_id": "amazon_all_beauty:db5b7d20056899642b15245f",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AHHLMNRAFYXAJMAVVXDXDYVRSECQ:B08949HMF1:1622913933941",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_28c98cba3272df0c276bce07",
+            "m54cal_4c7a845f910eac3c5eac3c42",
+            "m54cal_63474520ba4c7cc122039d2e"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_d14b8c904fe14ee23fcdf683",
+          "exact_text_sha256": "28dae8ad4e95ce69d03dc45715eb2d860a8c90b3ff8a565afc129ba13fa4d825",
+          "rank_position": 211,
+          "record_id": "sms_spam:08e50634a1a0b8e2affc58d9",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:4156:28dae8ad4e95ce69",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_4745a9566e74b1fa9a1ce0a4",
+            "m54cal_86bd1848c226b95ee8772945"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_d4c28cb875707a61f509e765",
+          "exact_text_sha256": "f0894e81707051aa5a6c24c6420c878c725e7846244c8f9e4f8875fc88b13a17",
+          "rank_position": 1108,
+          "record_id": "amazon_all_beauty:658366c5e95ae8e307176f07",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AHFHDSZ7LVYBKDQWIVBO4BU2VMGA:B019NNXXV2:1463439488000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_3b9562ff19b0729208741e33",
+            "m54cal_bd15968173c90f8532f432aa",
+            "m54cal_ed0153603fdef2ecfc2e2f76"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_d81584a898a2419464ea841b",
+          "exact_text_sha256": "0d52cd53698092b19c27a032dea7f7a0714fdfaa30cbeb3401bae00e35ec8428",
+          "rank_position": 845,
+          "record_id": "sms_spam:effc180835920c624f71eb01",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:4918:0d52cd53698092b1",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_d80fac7bedd346570b3bb028",
+            "m54cal_eee48617fa1f1fda49e569b1"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_dc5e4423c4ee03efb61bee23",
+          "exact_text_sha256": "fd29cfdd3cf4133b7e93dfaabd1e81c8dfff803776ae6e10b5be00a636b2a194",
+          "rank_position": 171,
+          "record_id": "amazon_all_beauty:b88eccc227de2cea2323df92",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AHNB6DNKN6GRN2VRFB7JQMQV45YQ:B01M8MNCHU:1506806779412",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_86d6e0109d2e07c88bf88642",
+            "m54cal_91ae7bff0ba1f8a9d7847054"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_deefb89c2e7feada42639f9c",
+          "exact_text_sha256": "f040aa41b170b27aeaaf56ec809195c32446076bc97ae730b988fa939c33e1d9",
+          "rank_position": 362,
+          "record_id": "amazon_all_beauty:1d9483e5484ed35b2df8db59",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 2.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AFOQMBSABPSNQ2OBZXZS2SWWVRDA:B00TBXUYLM:1487346158000",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_104120beb432954edc563190",
+            "m54cal_27ccb9c6a8209841145904a3"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_e2190bc7c38cfaa046674f37",
+          "exact_text_sha256": "c0f89ab5533d3eb060d3fa494512e04c44e1c8b648f637172855c84e342c4841",
+          "rank_position": 172,
+          "record_id": "amazon_all_beauty:cc3ca1fc1d455a0bdba79b10",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AG6D2LJ7YRPQCP3SCNUFU6H4WYOQ:B0BDYZXS2T:1668312082995",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_16b2e9f4b128f52b7fb21a91",
+            "m54cal_5dbd858c41f430231b8c540f"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_e56e9a53cdee9e7901a29cd4",
+          "exact_text_sha256": "f2bb4cd01d6569ad7e3bc71c21ebedfb874bbff9d107b19b4cbb7b94d520152d",
+          "rank_position": 177,
+          "record_id": "amazon_all_beauty:9c30220359df4e9dac92e383",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AE5XRIMN7AHD6ERE2ESNUMVITGSQ:B09325C5XY:1664669179889",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_0c32500f5e54829509694c81",
+            "m54cal_eded2992d9ad9095928660ea"
+          ],
+          "dataset": "amazon_all_beauty",
+          "evaluation_id": "m54eval_e85de1bf6e2dd37ba6b5b8f5",
+          "exact_text_sha256": "99748de40a220b2ec18d2b2c38a71c3226c58ea82b5237de6b424731cbd6c575",
+          "rank_position": 178,
+          "record_id": "amazon_all_beauty:d8b0b3f6d24e7ffde030ccc3",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+          "source_record_id": "AFTE3SOQ32FOKIAHT4H63VXHINKQ:B01MG5ZN04:1520604411849",
+          "source_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+          "workload_id": "m51_beauty_failure_usability"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_90dbedde3621f24f54a0c42f",
+            "m54cal_aec36ba841cdee868e674d12",
+            "m54cal_ddb1a88830bf89510dfbed0f"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_eac9a4836d922dd7c6963a2a",
+          "exact_text_sha256": "46d0ba102248880225ae26c12a69bf30ecdc8746c2248d384058d6ecfc2a1d1e",
+          "rank_position": 2216,
+          "record_id": "sms_spam:9ab90ad4c3f1329baed3aaa7",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 5.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:167:46d0ba1022488802",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_0abc7449525474719314460f",
+            "m54cal_70970926efdafc71ab7122b5",
+            "m54cal_978f3879fa7ad3ce61ec9a60"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_ead9b34ed70bb839506c5868",
+          "exact_text_sha256": "9b0b8103a06d9b1033ef441bc00a6e805d07a424c4fcbe80489f215e1e02a9ab",
+          "rank_position": 191,
+          "record_id": "banking77_queries:85f316e7dd0e75f9023686b3",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:1174:9b0b8103a06d9b10",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_11105de9b15f53cfda92df8c",
+            "m54cal_2d69bbe55e2c34203962d3ed",
+            "m54cal_b61f8a1697d4ee29232d2ab9"
+          ],
+          "dataset": "sms_spam",
+          "evaluation_id": "m54eval_eb240530c0ddc5cdd02f69a4",
+          "exact_text_sha256": "fb7ded86d0a138a6dbd0735cf8d565758f416db610716f8181d7f9539626a220",
+          "rank_position": 209,
+          "record_id": "sms_spam:e93201d65723c8e10e65c39d",
+          "selection_rule": "seeded_sha256_rank_uniform",
+          "selection_score": 0.0,
+          "source_path": "data/raw/milestone_5/SMSSpamCollection",
+          "source_record_id": "sms:2284:fb7ded86d0a138a6",
+          "source_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_3b153ece83d59459d75ebb62",
+            "m54cal_4f64d42c36d294ebec2d064c",
+            "m54cal_fbe656fd70611ffbbe47c2c4"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_f27bd62608d090fbb51e47e6",
+          "exact_text_sha256": "87089fc66e9599e2c67a42accd6c6a532de96db292ae45834332d1b187b057d0",
+          "rank_position": 364,
+          "record_id": "banking77_queries:691fa069ebb111901a196657",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "train:9398:87089fc66e9599e2",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        },
+        {
+          "calibration_item_ids": [
+            "m54cal_6d1549515e92ab86485141a0",
+            "m54cal_c4b5fb78a20924b6cf459cd8",
+            "m54cal_c88cb4663c72ae5a38f5427a"
+          ],
+          "dataset": "banking77_queries",
+          "evaluation_id": "m54eval_f920a912181b9d5857c550a2",
+          "exact_text_sha256": "4274bc367d25f686fe78566db0b714bdf0ead6d89a0988784fa2eeba06923c7d",
+          "rank_position": 468,
+          "record_id": "banking77_queries:65c7ae04c3d95b61a2de64f0",
+          "selection_rule": "frozen_boundary_lexicon_in_rank_window",
+          "selection_score": 3.0,
+          "source_path": "data/raw/milestone_5/banking77_combined.csv",
+          "source_record_id": "test:10804:4274bc367d25f686",
+          "source_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+          "workload_id": "m51_banking_card_unauthorized_refund"
+        }
+      ],
+      "status": "DRAFT_CANDIDATE_NOT_SELECTED"
+    }
+  }
+}

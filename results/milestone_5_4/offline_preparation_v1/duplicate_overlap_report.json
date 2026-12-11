@@ -1,0 +1,53 @@
+{
+  "development_example_overlap": "none (IDs and verbatim quotes excluded at sampling)",
+  "exclusions_by_workload": {
+    "m51_banking_card_unauthorized_refund": {
+      "duplicate_within_holdout": 1,
+      "exact_or_normalized_duplicate_of_snapshot_text": 1,
+      "in_prior_snapshot_by_id": 447,
+      "malformed_or_too_short": 26,
+      "near_duplicate_within_holdout": 1
+    },
+    "m51_beauty_failure_usability": {
+      "duplicate_source_identity": 23,
+      "duplicate_within_holdout": 1,
+      "in_prior_snapshot_by_id": 5,
+      "malformed_or_too_short": 287,
+      "shares_product_or_author_with_selected_record": 307
+    },
+    "m51_sms_prize_urgency_contact": {
+      "duplicate_within_holdout": 101,
+      "exact_or_normalized_duplicate_of_snapshot_text": 68,
+      "in_prior_snapshot_by_id": 681,
+      "malformed_or_too_short": 113,
+      "near_duplicate_of_snapshot_text:simhash": 1,
+      "near_duplicate_of_snapshot_text:word_trigram_jaccard": 3,
+      "near_duplicate_within_holdout": 4
+    }
+  },
+  "holdout_validation": {
+    "exact_duplicates_within_holdout": 0,
+    "near_duplicate_pairs_within_holdout": 0,
+    "normalized_duplicates_within_holdout": 0,
+    "overlap_with_prior_snapshots": 0,
+    "records": 720,
+    "status": "PASS",
+    "unique_evaluation_ids": 720
+  },
+  "manual_inspection_overlap": "none documented (no inspection log exists)",
+  "near_duplicate_rules": {
+    "simhash_hamming_maximum": 3,
+    "word_trigram_jaccard_minimum": 0.92
+  },
+  "snapshot_files": {
+    "data/milestone_4_6/amazon_all_beauty.parquet": "758b3ebabf0c6d3d3e033e7b6c6e197cad51aff4d5a898ab75272b1b7cf7b2ce",
+    "data/milestone_4_6/banking77_queries.parquet": "35f7ea9a2bcf2d371bb095dbd62b551be39634097535f23ec392a5522d71e655",
+    "data/milestone_5/amazon_all_beauty.parquet": "7b49aadc7ee71068cade8de0aa49778aea510daaaf947f760c709a5c5f78972c",
+    "data/milestone_5/banking77_queries.parquet": "cebc9337b6608e4b0a21d19d75755a5920b87c8127464e995027d061b205f97c",
+    "data/milestone_5/sms_spam.parquet": "a4b581100b1a625fcbbb02b0ca1ed651e347222223c793b958fb9cdd24b55f00",
+    "data/milestone_5_1/amazon_all_beauty.parquet": "8e405f3ceb0eb817a2281986a536c0a3235fb21a34cc72179b6194599d9ebe28",
+    "data/milestone_5_1/banking77_queries.parquet": "a5a71fb6fe46aeda9b986b7d88133b5e6201c411af1fc70ba9c70db7e48d28bc",
+    "data/milestone_5_1/sms_spam.parquet": "451512de8a0624a2ed95d787f922092faa0156428417462cfdb5fcfd0c216233"
+  },
+  "snapshot_records_indexed": 5540
+}

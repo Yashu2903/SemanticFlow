@@ -1,0 +1,180 @@
+{
+  "gates": [
+    {
+      "approval_recorded": false,
+      "blocked_by": [],
+      "evidence": "Only the researcher can attest that raw sources were not browsed outside prepared snapshots and that no representative, pilot, or stress text was inspected.",
+      "gate": "researcher_source_exposure_attestation",
+      "number": 1,
+      "required_human_action": "record the attestation",
+      "status": "READY_FOR_HUMAN_ACTION"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [
+        "researcher_source_exposure_attestation"
+      ],
+      "evidence": "450 representative records VERIFIED_ABSENT_FROM_DOCUMENTED_EXPOSURE; 0 duplicate or near-duplicate pairs; 0 prior-snapshot overlap (M5.4.1 v2). Qualified by gate 1 and by unknown pretraining exposure.",
+      "gate": "representative_holdout_independence",
+      "number": 2,
+      "required_human_action": null,
+      "status": "COMPLETE"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [],
+      "evidence": "Both alternatives prepared (sms_overlap_decision_memo.json; reviewer packages for variants A and B).",
+      "gate": "sms_calibration_overlap_decision",
+      "number": 3,
+      "required_human_action": "select option 1 or option 2",
+      "status": "READY_FOR_HUMAN_ACTION"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [
+        "sms_calibration_overlap_decision"
+      ],
+      "evidence": "Blank workbooks for both variants and both slots are ready; distribution waits for the variant selection.",
+      "gate": "reviewer_calibration_completion",
+      "number": 4,
+      "required_human_action": "distribute the selected variant; two genuine reviewers submit",
+      "status": "BLOCKED"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [
+        "reviewer_calibration_completion"
+      ],
+      "evidence": "Rubric v4 is DRAFT_PENDING_CALIBRATION.",
+      "gate": "rubric_v4_freeze",
+      "number": 5,
+      "required_human_action": "adjudicate disagreements; record the freeze decision",
+      "status": "BLOCKED"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [],
+      "evidence": "Options A-D compared in sample_size_decision_memo.json; status CONFIRMATORY_SAMPLE_SIZE_NOT_YET_VALIDATED.",
+      "gate": "statistical_sample_size_decision",
+      "number": 6,
+      "required_human_action": "select and record an option before any confirmatory outcome",
+      "status": "READY_FOR_HUMAN_ACTION"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [
+        "researcher_source_exposure_attestation",
+        "sms_calibration_overlap_decision",
+        "statistical_sample_size_decision"
+      ],
+      "evidence": "Candidate holdout 829d538a... is NOT_FROZEN; Options B and C need a new holdout version.",
+      "gate": "holdout_freeze",
+      "number": 7,
+      "required_human_action": "record the freeze of the final holdout version",
+      "status": "BLOCKED"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [],
+      "evidence": "Register prepared (protocol_amendment_register.json); 0 approvals recorded.",
+      "gate": "protocol_amendments_a1_to_a6",
+      "number": 8,
+      "required_human_action": "approve, reject, or modify each amendment",
+      "status": "READY_FOR_HUMAN_ACTION"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [],
+      "evidence": "Development profile 904d4e1e... and policy specification 5b12ad87... are frozen from M5.3.3 and reproduced by replay; rubric v4 changes no predicate instruction, so model prompt identities are unchanged. They enter the protocol freeze unchanged.",
+      "gate": "frozen_policy_and_prompt_identities",
+      "number": 9,
+      "required_human_action": null,
+      "status": "COMPLETE"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [
+        "statistical_sample_size_decision",
+        "holdout_freeze"
+      ],
+      "evidence": "Draft universe 2200 confirmatory/diagnostic and 220 pilot actions; NOT_AUTHORIZED. It depends on the final cohort.",
+      "gate": "authorized_action_universe",
+      "number": 10,
+      "required_human_action": "regenerate for the final cohort, then authorize",
+      "status": "BLOCKED"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [
+        "authorized_action_universe"
+      ],
+      "evidence": "No M5.5 executor budget controller exists. Earlier components (for example m52_authorization.AtomicAttemptBudget, m522_budget.BudgetLedger) could be reused.",
+      "gate": "budget_controller",
+      "number": 11,
+      "required_human_action": null,
+      "status": "NOT_STARTED"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [
+        "explicit_live_jev_authorization"
+      ],
+      "evidence": "Offline contract exists (m534_evaluation.verify_durable_event_log); live integration NOT_VALIDATED since M5.3.4. Validation needs a separately authorized live run.",
+      "gate": "provider_receipt_and_durable_event_log_verification",
+      "number": 12,
+      "required_human_action": null,
+      "status": "BLOCKED"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [
+        "budget_controller"
+      ],
+      "evidence": "Rules drafted (at most 2 retries per action within its reservation; failed records PARTIAL, never substituted; budget exhaustion stops new actions) but not implemented in an M5.5 executor.",
+      "gate": "failure_and_retry_accounting",
+      "number": 13,
+      "required_human_action": null,
+      "status": "NOT_STARTED"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [
+        "statistical_sample_size_decision"
+      ],
+      "evidence": "Judgment counts per option are in the sample-size memo (e.g. Option A: 3520 independent judgments across two reviewers).",
+      "gate": "human_labeling_capacity",
+      "number": 14,
+      "required_human_action": "confirm two reviewers' capacity for the chosen option",
+      "status": "READY_FOR_HUMAN_ACTION"
+    },
+    {
+      "approval_recorded": false,
+      "blocked_by": [
+        "holdout_freeze",
+        "rubric_v4_freeze",
+        "protocol_amendments_a1_to_a6",
+        "authorized_action_universe",
+        "budget_controller",
+        "failure_and_retry_accounting",
+        "human_labeling_capacity"
+      ],
+      "evidence": "ABSENT. Live execution is disabled.",
+      "gate": "explicit_live_jev_authorization",
+      "number": 15,
+      "required_human_action": "exact authorization with hard request, attempt, and dollar caps",
+      "status": "BLOCKED"
+    }
+  ],
+  "human_approvals_recorded": 0,
+  "live_execution_enabled": false,
+  "provider_requests_made": 0,
+  "rule": "A draft artifact is never treated as a recorded approval.",
+  "schema_version": "m5.4.2-m55-readiness-checklist-v1",
+  "status": "NOT_READY_FOR_M5_5_LIVE_EXECUTION",
+  "status_counts": {
+    "BLOCKED": 6,
+    "COMPLETE": 2,
+    "NOT_STARTED": 2,
+    "READY_FOR_HUMAN_ACTION": 5
+  }
+}

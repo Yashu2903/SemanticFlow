@@ -1,0 +1,31 @@
+{
+  "authorization_status": "NOT_AUTHORIZED",
+  "confirmatory_and_diagnostic": {
+    "actions": 2200,
+    "experiment_id": "semanticflow-m5.4-independent-prospective-evaluation-draft-v1",
+    "maximum_actions_per_record": 4,
+    "universe_fingerprint": "6fad70e30fb181457d907f1e604826af35ba789e926932d71562d894e2367bd4"
+  },
+  "counterfactual_evidence_requirements": [
+    "every record needs one batch action and one single action per predicate",
+    "selective policies are replayed only from these observed actions",
+    "a record missing any required observation is reported as partial and excluded from paired comparisons, never imputed"
+  ],
+  "exploratory_pilot": {
+    "actions": 220,
+    "experiment_id": "semanticflow-m5.4-independent-prospective-evaluation-draft-v1-exploratory-pilot",
+    "universe_fingerprint": "74974b1c5fd2772ed807d3f884c0d0cd4c6adfac36011f51dc78b0c4f40d5ffb"
+  },
+  "failure_handling": [
+    "at most 2 retries per action within its reservation",
+    "a failed action after retries marks the record PARTIAL; no substitute record",
+    "provider errors, timeouts, and invalid responses are logged as durable events",
+    "budget exhaustion stops new actions; completed evidence remains valid"
+  ],
+  "output_manifest_structure": [
+    "frozen configuration and authorization reference",
+    "append-only hash-chained execution event log",
+    "per-action receipts with tokens, cost, decisions, probabilities, latency",
+    "reconciliation report and artifact integrity manifest"
+  ]
+}

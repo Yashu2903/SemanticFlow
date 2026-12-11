@@ -1,0 +1,9 @@
+{
+  "access_rule": "Do not browse confirmatory or stress texts outside blinded labeling; doing so is manual-inspection exposure and must be logged.",
+  "contains_model_outputs": false,
+  "holdout_fingerprint": "829d538a88bd34834b3038f5fb1855c6d3313a4540914708b636c51393e930c6",
+  "records": 720,
+  "row_content_fingerprint": "9c4cc6da47f73df4bb245d6d960da6d09bebe5dc35a6cb93ccab9d1ba659512d",
+  "schema_version": "m5.4-candidate-holdout-sampling-v1",
+  "status": "CANDIDATE_DRAFT_NOT_FROZEN"
+}

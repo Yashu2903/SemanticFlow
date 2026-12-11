@@ -1,0 +1,238 @@
+{
+  "distinct_referenced_record_ids": 4368,
+  "excluded_self_paths": [
+    "results/milestone_5_4",
+    "docs/milestone_5_4",
+    "data/prospective_m5_4",
+    "experiments/milestone_5_4",
+    "src/semanticflow/optimizer/m54_",
+    "tests/unit/test_m54_",
+    "tests/integration/test_m54_"
+  ],
+  "existing_cohort_source": {
+    "path": "results/milestone_5_3_4/offline_preparation_v3/prospective_cohort_manifest.csv",
+    "sha256": "4674b98c3e6f8fc4bfd5774bd66988b423bb2c7babb18ed9fe77b74617e8f291"
+  },
+  "existing_cohort_summary": {
+    "exposure_counts": {
+      "CONFIRMED_DEVELOPMENT_EXPOSURE": 110,
+      "UNKNOWN_EXPOSURE": 190
+    },
+    "independently_qualified": 0,
+    "qualification_counts": {
+      "CONFIRMED_EXPOSED": 110,
+      "DIAGNOSTIC_ONLY": 190
+    },
+    "records": 300
+  },
+  "files_scanned": 1819,
+  "files_with_record_references": 443,
+  "m534_v3_registry_gaps_addressed": {
+    "manual_inspection_log": "never kept; reconstructed only where inspection left a trace (IDs or quotes in docs, reports, or review sheets)",
+    "prompt_development_examples": "reconstructed from IDs and verbatim quotes",
+    "provider_execution_registry": "v3 scanned only M5.1 and M5.2.3 sessions and missed the M5 Stage B pilot and M5 frozen plans; this audit scans every results tree"
+  },
+  "path_role_rules": [
+    {
+      "exposure_kind": "evaluation",
+      "prefix": "results/milestone_5_1/stage_d",
+      "role": "m5.1_stage_d_held_out_execution"
+    },
+    {
+      "exposure_kind": "evaluation",
+      "prefix": "results/milestone_5_3_5",
+      "role": "human_label_retrospective_evaluation"
+    },
+    {
+      "exposure_kind": "evaluation",
+      "prefix": "results/milestone_5_3_6",
+      "role": "human_label_retrospective_evaluation"
+    },
+    {
+      "exposure_kind": "evaluation",
+      "prefix": "experiments/milestone_5_3_5",
+      "role": "human_label_retrospective_evaluation"
+    },
+    {
+      "exposure_kind": "evaluation",
+      "prefix": "experiments/milestone_5_3_6",
+      "role": "human_label_retrospective_evaluation"
+    },
+    {
+      "exposure_kind": "evaluation",
+      "prefix": "data/labels",
+      "role": "human_labels"
+    },
+    {
+      "exposure_kind": "evaluation",
+      "prefix": "results/milestone_5_3_4/offline_preparation_v1/historical_human_review",
+      "role": "historical_human_review_sheet"
+    },
+    {
+      "exposure_kind": "evaluation",
+      "prefix": "results/milestone_5_3_4/offline_preparation_v2/historical_human_review",
+      "role": "historical_human_review_sheet"
+    },
+    {
+      "exposure_kind": "evaluation",
+      "prefix": "results/milestone_5_3_4/offline_preparation_v3/historical_human_review",
+      "role": "historical_human_review_sheet"
+    },
+    {
+      "exposure_kind": "planning",
+      "prefix": "results/milestone_5_3_4",
+      "role": "m5.3.4_prospective_planning_without_outcomes"
+    },
+    {
+      "exposure_kind": "planning",
+      "prefix": "results/milestone_5_3_2/offline_analysis/independent_candidate_selection_manifest.csv",
+      "role": "m5.3.2_targeted_design_selection_without_outcomes"
+    },
+    {
+      "exposure_kind": "planning",
+      "prefix": "results/milestone_5_3_2/offline_analysis/frozen_targeted_validation",
+      "role": "m5.3.2_unexecuted_targeted_validation_plan"
+    },
+    {
+      "exposure_kind": "planning",
+      "prefix": "m534_",
+      "role": "m5.3.4_audit_archive_without_outcomes"
+    },
+    {
+      "exposure_kind": "development",
+      "prefix": "docs",
+      "role": "documentation_or_manual_inspection"
+    },
+    {
+      "exposure_kind": "development",
+      "prefix": "configs",
+      "role": "prompt_or_configuration_development"
+    },
+    {
+      "exposure_kind": "development",
+      "prefix": "src",
+      "role": "code_development"
+    },
+    {
+      "exposure_kind": "development",
+      "prefix": "tests",
+      "role": "test_fixture_development"
+    },
+    {
+      "exposure_kind": "development",
+      "prefix": "experiments",
+      "role": "experiment_code_and_inputs"
+    },
+    {
+      "exposure_kind": "development",
+      "prefix": "results",
+      "role": "historical_execution_or_offline_analysis"
+    }
+  ],
+  "quotation_corpus_files": 399,
+  "quotation_corpus_fingerprint": "d0e924a86f40fc8e7c2f932ae2f0520b35282fa266dd9b65aaa3c64fc658e77b",
+  "quotation_rule": "first 12 normalized words of the record (records shorter than 20 normalized characters cannot be checked) appearing verbatim in documentation, prompts, configuration, code, tests, or result reports",
+  "record_references_by_exposure_kind": {
+    "development": 4099,
+    "evaluation": 1232,
+    "planning": 1216
+  },
+  "record_references_by_role": {
+    "documentation_or_manual_inspection": 5,
+    "historical_execution_or_offline_analysis": 4090,
+    "historical_human_review_sheet": 16,
+    "human_label_retrospective_evaluation": 16,
+    "m5.1_stage_d_held_out_execution": 1200,
+    "m5.3.2_targeted_design_selection_without_outcomes": 300,
+    "m5.3.2_unexecuted_targeted_validation_plan": 300,
+    "m5.3.4_audit_archive_without_outcomes": 316,
+    "m5.3.4_prospective_planning_without_outcomes": 300,
+    "test_fixture_development": 4
+  },
+  "registries_reconstructed": {
+    "design_selection_without_outcomes": "M5.3.2 targeted design and M5.3.4 planning",
+    "historical_provider_execution": "results/** sessions and analyses (all milestones)",
+    "human_review": "results/milestone_5_3_5-6, M5.3.4 historical review sheets, labels",
+    "manual_inspection": "docs/** and results/**/*.md IDs and verbatim quotes",
+    "offline_optimizer_development": "results/** analysis files and src/** code",
+    "prompt_development_examples": "configs/**, src/**, docs/** IDs and verbatim quotes"
+  },
+  "remaining_unobservable_exposure": [
+    "Undocumented manual browsing of raw source files or snapshots (no inspection log was ever kept); it leaves no repository trace.",
+    "Exposure of these public datasets in the model's pretraining data."
+  ],
+  "scan_complete": true,
+  "scan_roots": [
+    "results",
+    "docs",
+    "configs",
+    "experiments",
+    "src",
+    "tests",
+    "data/labels",
+    "<repository root>/*.zip"
+  ],
+  "schema_version": "m5.4-independence-audit-v1",
+  "snapshot_partition_roles": [
+    {
+      "exposure_kind": "development",
+      "partition": "*",
+      "role": "m4.6_generalization_study_snapshot",
+      "snapshot": "data/milestone_4_6"
+    },
+    {
+      "exposure_kind": "development",
+      "partition": "development",
+      "role": "m5_stage_a_development",
+      "snapshot": "data/milestone_5"
+    },
+    {
+      "exposure_kind": "working_pool",
+      "partition": "evaluation",
+      "role": "m5_reserved_evaluation_later_m5.3_working_pool",
+      "snapshot": "data/milestone_5"
+    },
+    {
+      "exposure_kind": "development",
+      "partition": "pilot",
+      "role": "m5_stage_b_pilot_execution",
+      "snapshot": "data/milestone_5"
+    },
+    {
+      "exposure_kind": "development",
+      "partition": "selection",
+      "role": "m5_stage_c_plan_selection",
+      "snapshot": "data/milestone_5"
+    },
+    {
+      "exposure_kind": "development",
+      "partition": "development",
+      "role": "m5.1_development",
+      "snapshot": "data/milestone_5_1"
+    },
+    {
+      "exposure_kind": "evaluation",
+      "partition": "evaluation",
+      "role": "m5.1_stage_d_held_out",
+      "snapshot": "data/milestone_5_1"
+    },
+    {
+      "exposure_kind": "development",
+      "partition": "pilot",
+      "role": "m5.1_pilot",
+      "snapshot": "data/milestone_5_1"
+    },
+    {
+      "exposure_kind": "development",
+      "partition": "selection",
+      "role": "m5.1_selection_stage",
+      "snapshot": "data/milestone_5_1"
+    }
+  ],
+  "snapshot_role_evidence": {
+    "data/milestone_4_6": "docs/milestone_4_6_research_report.md: generalization study data",
+    "data/milestone_5": "docs/milestone_5_experimental_protocol.md: Stage A development, Stage B pilot execution, Stage C plan freeze from pilot and selection evidence; Stage D over the evaluation partition was never executed for this snapshot",
+    "data/milestone_5_1": "docs/milestone_5_1_selection_stage_protocol.md and stage_d_protocol.md: development and pilot for implementation, selection to freeze plans, evaluation for Stage D (executed: results/milestone_5_1/stage_d_live_v3)"
+  },
+  "unreadable_sources": []
+}

@@ -1,0 +1,55 @@
+{
+  "allowed_judgments": [
+    "TRUE",
+    "FALSE",
+    "AMBIGUOUS",
+    "INSUFFICIENT_EVIDENCE",
+    "INVALID_ITEM"
+  ],
+  "blinding": {
+    "model_outputs_shown": false,
+    "other_reviewer_judgments_shown": false,
+    "policy_outputs_shown": false
+  },
+  "calibration_records_reused_in_evaluation": false,
+  "focus_predicates": [
+    "banking_card_related",
+    "beauty_hard_to_use",
+    "beauty_malfunction"
+  ],
+  "gates": {
+    "distinct_reviewers_required": 2,
+    "minimum_kappa_per_focus_predicate": 0.6,
+    "minimum_overall_kappa": 0.6,
+    "minimum_raw_agreement_per_focus_predicate": 0.8
+  },
+  "items": 160,
+  "items_by_predicate": {
+    "banking_card_related": 20,
+    "banking_refund_or_reversal": 20,
+    "banking_unauthorized_activity": 20,
+    "beauty_hard_to_use": 20,
+    "beauty_malfunction": 20,
+    "sms_contact_action": 20,
+    "sms_prize_or_reward": 20,
+    "sms_urgency_pressure": 20
+  },
+  "limitation": "20 records per workload give wide agreement intervals; gates screen for gross misunderstanding, and disagreement review is the main purpose.",
+  "procedure": [
+    "Two reviewers label every calibration item independently from the blinded sheet, giving their own identifier, the actual submission time, and a rationale.",
+    "Submissions are validated; incomplete or unattributable files are rejected.",
+    "Agreement is computed per predicate; gates are checked.",
+    "Every disagreement is adjudicated by a human with recorded provenance.",
+    "If a gate fails or adjudication shows a wording problem, the rubric is revised as a new draft version and calibrated again on fresh calibration records.",
+    "A recorded human decision freezes the rubric before prospective labeling."
+  ],
+  "records": 60,
+  "required_fields": [
+    "reviewer_id",
+    "submitted_at_utc",
+    "judgment",
+    "rationale"
+  ],
+  "rubric_version": "m5.4-semantic-rubric-v4-draft",
+  "schema_version": "m5.4-reviewer-calibration-v1"
+}

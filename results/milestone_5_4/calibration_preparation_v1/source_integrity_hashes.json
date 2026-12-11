@@ -1,0 +1,107 @@
+{
+  "closed_outputs": {
+    "historical_m532_to_m536": {
+      "results/milestone_5_3_2/offline_analysis": {
+        "mismatches": [],
+        "status": "PASS"
+      },
+      "results/milestone_5_3_3/offline_analysis_v1": {
+        "mismatches": [],
+        "status": "PASS"
+      },
+      "results/milestone_5_3_3/offline_analysis_v2": {
+        "mismatches": [],
+        "status": "PASS"
+      },
+      "results/milestone_5_3_4/offline_preparation_v3": {
+        "generated_artifact_mismatches": [],
+        "historical_sources_match": true,
+        "m534_v1_matches": true,
+        "m534_v2_matches": true,
+        "manifest_fingerprint": "979bba3ee80f5caac746fdc6548637fc08304a7e93194bb56a2150b644d89160",
+        "status": "PASS"
+      },
+      "results/milestone_5_3_5/retrospective_diagnostic_v1": {
+        "generated_artifact_mismatches": [],
+        "manifest_fingerprint": "1663228e62b4ed4979037c1abe2519617ef49e3c8f29d4edbb82eeab1f07cc0b",
+        "source_artifact_mismatches": [],
+        "status": "PASS"
+      },
+      "results/milestone_5_3_6/provisional_adjudication_v1": {
+        "generated_artifact_mismatches": [],
+        "implementation_files_changed_after_generation": [
+          "experiments/milestone_5_3_6/run_adjudication.py",
+          "src/semanticflow/optimizer/m536_adjudication.py"
+        ],
+        "manifest_fingerprint": "e493d971fe4d59cba263815f28dca3dc932f0a26b72f7143d5956db117c51bbb",
+        "source_artifact_mismatches": [],
+        "status": "PASS"
+      }
+    },
+    "historical_note": "Generated and source artifacts of every historical output verify. The M5.3.6 provisional output records implementation hashes for code that changed after it was generated (the later M5.3.6 approval-workflow simplification); its evidence files are unchanged and its own verifier passes.",
+    "incomplete_staging_directories": [],
+    "m541_v2": {
+      "artifacts": 11,
+      "checks": {
+        "holdout_reused_by_pin": true,
+        "manifest_fingerprint_matches_pin": true,
+        "manifest_sha256_matches_pin": true,
+        "no_external_holdout_replacement": true,
+        "no_orphaned_staging": true,
+        "provider_requests_made": true,
+        "status_pass": true
+      },
+      "manifest_fingerprint": "8cb936c83945e9ebcc194c8f3ad9d9bfa633514d1a4d516e5b678c56c2d34657",
+      "manifest_sha256": "d45b42eea7bb6d6c7af30118c092231c4d74bfb170f24695d5c9af798ca69fcd",
+      "output": "results/milestone_5_4/offline_preparation_v2",
+      "verification": {
+        "checks": {
+          "configuration_fingerprint": true,
+          "expected_artifacts": true,
+          "experiment_id": true
+        },
+        "external_artifact_mismatches": [],
+        "external_artifacts_missing": [],
+        "generated_artifact_mismatches": [],
+        "manifest_fingerprint_valid": true,
+        "missing_artifacts": [],
+        "orphaned_staging": [],
+        "source_artifact_mismatches": [],
+        "status": "PASS",
+        "unexpected_files": [],
+        "v1_verification": "PASS"
+      }
+    },
+    "m54_v1": {
+      "manifest_sha256": "e7838e155086037ea9ee22bff1c9eb10bc369e9e54d581bcefa205bd56c8697c",
+      "output": "results/milestone_5_4/offline_preparation_v1",
+      "status": "PASS"
+    }
+  },
+  "gates_verification": {
+    "allowed_judgments_equal": true,
+    "focus_predicates_equal": true,
+    "gates": {
+      "distinct_reviewers_required": 2,
+      "minimum_kappa_per_focus_predicate": 0.6,
+      "minimum_overall_kappa": 0.6,
+      "minimum_raw_agreement_per_focus_predicate": 0.8
+    },
+    "gates_equal_frozen_draft_protocol": true,
+    "items": true,
+    "source": "results/milestone_5_4/offline_preparation_v1/reviewer_calibration_package/calibration_protocol.json"
+  },
+  "pinned_inputs": {
+    "data/prospective_m5_4/candidate_holdout_v1.parquet": "66f9e8fa0e79915f734cd105d5b75e1a2e438a1dbd9082df83fe647c79e79c4b",
+    "data/prospective_m5_4/candidate_holdout_v1.parquet.manifest.json": "630182803336bef29b767962c12202befeb8ed586960129fa09589debe0577a6",
+    "data/raw/milestone_4_6/All_Beauty.jsonl.gz": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+    "data/raw/milestone_5/SMSSpamCollection": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+    "data/raw/milestone_5/banking77_combined.csv": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+    "results/milestone_5_4/offline_preparation_v1/budget_forecast.json": "cedba7f56fcf1142b0a9797fcd11d3bf5fd38e01f55a9830d36130a3d8b11278",
+    "results/milestone_5_4/offline_preparation_v1/reviewer_calibration_package/calibration_protocol.json": "31414c15fe9bb7274d457a0c275dbf49150e30efd829068789ccfbce26cbd346",
+    "results/milestone_5_4/offline_preparation_v1/reviewer_calibration_package/reviewer_distribution/blinded_calibration_sheet.csv": "c561addc2e0d801b614e4e6553cc50d05bca3eecf82c3334f18e0487a05a410d",
+    "results/milestone_5_4/offline_preparation_v1/rubric/rubric_v4_draft.json": "2260706150a2b25e6a194701719c7b142a928895b95b78f9a7571ea6e9da2694"
+  },
+  "rubric_fingerprint": "47b314484a9e3631cafd492e30aa299c46e95b2942b290e06a532dd14c9205df",
+  "schema_version": "m5.4.2-source-integrity-v1"
+}

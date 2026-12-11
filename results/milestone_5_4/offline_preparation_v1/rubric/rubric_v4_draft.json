@@ -1,0 +1,366 @@
+{
+  "applies_to": "M5.4 prospective review items only. Historical M5.3.4-M5.3.6 labels keep the frozen v3 rubric.",
+  "base_rubric": {
+    "modified": false,
+    "path": "results/milestone_5_3_4/offline_preparation_v3/historical_human_review/reviewer_distribution_package/review_protocol.json",
+    "sha256": "e79cf871d96174cc7c180e58afd8e97bbd724ada986c733845c098590338cd1a",
+    "version": "m5.3.4-semantic-rubric-v3"
+  },
+  "datasets": {
+    "amazon_all_beauty": {
+      "guidance": "Classify only experiences attributed to the reviewed product. Distinguish functional failure from dislike, and substantial usability difficulty from minor preference. Respect negation, hypotheticals, and missing causal context. v4: A defect or breakage is a malfunction, not a usability difficulty, unless the reviewer also describes difficulty operating or applying the product. Dissatisfaction with appearance, fit, scent, or results is neither. Expected or hypothetical problems are not reported experiences.",
+      "predicates": {
+        "beauty_hard_to_use": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "source": "synthetic_v4",
+              "text": "It takes me twenty minutes to get these lashes on straight."
+            },
+            {
+              "judgment": "FALSE",
+              "source": "synthetic_v4",
+              "text": "The clasp snapped the first time I wore it."
+            },
+            {
+              "judgment": "FALSE",
+              "source": "synthetic_v4",
+              "text": "Maybe I applied it wrong; the colour looks patchy."
+            },
+            {
+              "judgment": "FALSE",
+              "source": "synthetic_v4",
+              "text": "I wish it came in a darker shade."
+            }
+          ],
+          "instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction",
+          "v4_clarifications": [
+            {
+              "case": "The product breaks, leaks, or stops working during normal use",
+              "judgment": "FALSE",
+              "rule": "this is a malfunction (judge beauty_malfunction), not a usability difficulty, unless difficulty operating it is also described"
+            },
+            {
+              "case": "Defective on arrival (non-sticky adhesive, damaged, empty, missing parts)",
+              "judgment": "FALSE",
+              "rule": "a defect, not difficulty using a working product"
+            },
+            {
+              "case": "Stated difficulty applying, operating, assembling, or understanding the product that materially impedes use (repeated attempts, cannot apply evenly, cannot figure out, hard to correct mistakes)",
+              "judgment": "TRUE",
+              "rule": "substantial difficulty is reported"
+            },
+            {
+              "case": "Minor effort, preference, or comfort comments",
+              "judgment": "FALSE",
+              "rule": "the instruction excludes minor preference"
+            },
+            {
+              "case": "Size, fit, scent, colour, look, or result dissatisfaction",
+              "judgment": "FALSE",
+              "rule": "not a difficulty of use"
+            },
+            {
+              "case": "The reviewer speculates they may have used it wrong but reports no actual difficulty",
+              "judgment": "FALSE; AMBIGUOUS only if the text equally supports a reported struggle",
+              "rule": "speculation is not a reported difficulty"
+            },
+            {
+              "case": "Expected or hypothetical difficulty ('would be hard', 'probably tricky')",
+              "judgment": "FALSE",
+              "rule": "respect hypotheticals"
+            }
+          ]
+        },
+        "beauty_malfunction": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "source": "synthetic_v4",
+              "text": "The polish chipped off within a day."
+            },
+            {
+              "judgment": "TRUE",
+              "source": "synthetic_v4",
+              "text": "The clasp snapped the first time I wore it."
+            },
+            {
+              "judgment": "FALSE",
+              "source": "synthetic_v4",
+              "text": "The colour is uglier than in the picture."
+            },
+            {
+              "judgment": "FALSE",
+              "source": "synthetic_v4",
+              "text": "I expect the strap will break soon."
+            }
+          ],
+          "instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states.",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction",
+          "v4_clarifications": [
+            {
+              "case": "Breaks, leaks, stops working, or fails to perform its function, as observed",
+              "judgment": "TRUE",
+              "rule": "listed failure modes"
+            },
+            {
+              "case": "Lasts or holds far less than the product's intended function, as observed (for example wears off within a day)",
+              "judgment": "TRUE",
+              "rule": "did not perform its intended function"
+            },
+            {
+              "case": "Defective on arrival",
+              "judgment": "TRUE",
+              "rule": "fails to perform as delivered"
+            },
+            {
+              "case": "Works as intended but the reviewer dislikes the result or appearance",
+              "judgment": "FALSE",
+              "rule": "dislike is not failure"
+            },
+            {
+              "case": "Expected or hypothetical failure",
+              "judgment": "FALSE",
+              "rule": "respect hypotheticals"
+            }
+          ]
+        }
+      }
+    },
+    "banking77_queries": {
+      "guidance": "Classify only the stated customer issue. Implicit meaning is allowed when the text clearly entails the predicate; do not infer an unstated event. Respect negation and distinguish a card event from transfers, cash withdrawals, or general account access. v4: An 'including' list in a predicate is illustrative, not exhaustive. A predicate is FALSE when the text does not state or clearly entail it; use AMBIGUOUS only when the text itself supports two reasonable readings with different judgments. Judge each predicate independently of the others.",
+      "predicates": {
+        "banking_card_related": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "source": "synthetic_v4",
+              "text": "Is there a fee for ordering a second card?"
+            },
+            {
+              "judgment": "TRUE",
+              "source": "synthetic_v4",
+              "text": "Why was I charged for topping up with my debit card?"
+            },
+            {
+              "judgment": "TRUE",
+              "source": "synthetic_v4",
+              "text": "The ATM kept my card."
+            },
+            {
+              "judgment": "FALSE",
+              "source": "synthetic_v4",
+              "text": "What is the monthly fee for my account?"
+            },
+            {
+              "judgment": "FALSE",
+              "source": "synthetic_v4",
+              "text": "There is a payment I don't recognise on my statement."
+            },
+            {
+              "judgment": "FALSE",
+              "source": "synthetic_v4",
+              "text": "The ATM gave me less cash than I asked for."
+            }
+          ],
+          "instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction",
+          "v4_clarifications": [
+            {
+              "case": "Obtaining, adding, ordering, replacing, delivering, or activating a card, including fees for doing so",
+              "judgment": "TRUE",
+              "rule": "the payment card is the subject of the issue; the 'including' list is illustrative"
+            },
+            {
+              "case": "Fees or charges for using a card: card payments, top-ups made with a card, topping up a card, card delivery or replacement",
+              "judgment": "TRUE",
+              "rule": "the fee attaches to a card or a card transaction"
+            },
+            {
+              "case": "Card payments that are pending, declined, duplicated, or for a wrong amount",
+              "judgment": "TRUE",
+              "rule": "card payment is a listed example"
+            },
+            {
+              "case": "Unauthorized or unrecognized activity that the text attributes to a card",
+              "judgment": "TRUE",
+              "rule": "card use is the subject; judge banking_unauthorized_activity separately"
+            },
+            {
+              "case": "Unrecognized payment or transaction whose method the text does not state or imply",
+              "judgment": "FALSE",
+              "rule": "card involvement is not entailed; do not infer a card from 'payment' alone"
+            },
+            {
+              "case": "Account, transfer, exchange-rate, or subscription fees not tied to a card or a card transaction",
+              "judgment": "FALSE",
+              "rule": "the card is not the subject"
+            },
+            {
+              "case": "Cash withdrawals and ATM events",
+              "judgment": "FALSE unless the card itself is the problem",
+              "rule": "v3 guidance separates card events from cash withdrawals; a retained, blocked, or non-working card at an ATM is TRUE"
+            },
+            {
+              "case": "Transfers and general account access",
+              "judgment": "FALSE unless the card is the subject",
+              "rule": "v3 guidance separates card events from transfers and account access"
+            }
+          ]
+        },
+        "banking_refund_or_reversal": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "The reversed card payment has not returned."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "My card was stolen."
+            }
+          ],
+          "instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        },
+        "banking_unauthorized_activity": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "I do not recognize this payment."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "I made the payment but want a refund."
+            }
+          ],
+          "instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        }
+      }
+    },
+    "sms_spam": {
+      "guidance": "Classify the message's literal and clearly implied solicitation. A prize must be claimed or offered, urgency must pressure prompt action, and contact action must identify an instruction to call, text, click, visit, or contact a destination. Respect negation.",
+      "predicates": {
+        "sms_contact_action": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "Call 0800 now."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "Congratulations on your reward."
+            }
+          ],
+          "instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        },
+        "sms_prize_or_reward": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "You have won a voucher."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "Our sale starts today."
+            }
+          ],
+          "instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        },
+        "sms_urgency_pressure": {
+          "ambiguous": "two reasonable readings lead to different judgments",
+          "boundary_examples": [
+            {
+              "judgment": "TRUE",
+              "text": "Claim by midnight or lose it."
+            },
+            {
+              "judgment": "FALSE",
+              "text": "Visit whenever convenient."
+            }
+          ],
+          "instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?",
+          "insufficient_evidence": "required context is absent",
+          "negation": "apply negation before deciding",
+          "negative": "the record contradicts or does not entail the instruction",
+          "positive": "the record explicitly or clearly implicitly satisfies the instruction"
+        }
+      }
+    }
+  },
+  "freeze_requirements": [
+    "two genuine, blinded reviewer submissions on the calibration cohort",
+    "calibration gates met (see calibration protocol)",
+    "every calibration disagreement adjudicated by a human with recorded provenance",
+    "any further wording change produces a new draft version and fresh calibration records",
+    "a recorded human decision freezes the rubric before any prospective label or model result is collected"
+  ],
+  "historical_labels_changed": false,
+  "judgment_use": {
+    "AMBIGUOUS": "the text itself supports two reasonable readings with different judgments",
+    "FALSE": "the text contradicts or does not entail the predicate",
+    "INSUFFICIENT_EVIDENCE": "required context is absent from the text",
+    "INVALID_ITEM": "the record is unreadable or outside the dataset's scope",
+    "TRUE": "the text states or clearly entails the predicate"
+  },
+  "motivating_v3_disagreements": {
+    "banking_card_related": [
+      "m534review_aef4e86fa77f6af3ba217800",
+      "m534review_4680db1376f00e3719a99fef",
+      "m534review_12f2859a28864e84e041e5d2",
+      "m534review_a416c4db948e25b887993b1a"
+    ],
+    "beauty_hard_to_use": [
+      "m534review_06674f3bb72e60e0e4719f6e",
+      "m534review_5f7abfe4abf4af5553c960fe",
+      "m534review_7905d6ed8d05520a5053a006",
+      "m534review_37234666a4cba7b56525bfa4"
+    ],
+    "beauty_malfunction": [
+      "m534review_b74fe48d07a46ba1188cf8de",
+      "m534review_421e021edf5776b2cb05f24a"
+    ]
+  },
+  "purpose": "intended human semantics; written from the instruction wording without consulting model outputs or historical model scores",
+  "query_semantics": {
+    "operator": "AND",
+    "resolved_false": "at least one required predicate judgment is FALSE; FALSE dominates missing or unresolved co-predicates for conjunction membership",
+    "resolved_true": "all required predicate judgments are TRUE",
+    "unresolved": "when no approved FALSE exists and at least one required judgment is AMBIGUOUS, INSUFFICIENT_EVIDENCE, INVALID_ITEM, or missing; unresolved is never silently FALSE",
+    "version_change": "v3 preserves the three-valued rule and binds exact reviewer-visible UTF-8 content, source identity, rubric, and predicate identity to each review item"
+  },
+  "rubric_fingerprint": "47b314484a9e3631cafd492e30aa299c46e95b2942b290e06a532dd14c9205df",
+  "schema_version": "m5.4-semantic-rubric-v4-draft",
+  "status": "DRAFT_PENDING_CALIBRATION"
+}

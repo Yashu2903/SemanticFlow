@@ -1,0 +1,296 @@
+{
+  "action_plan_reproduction": {
+    "checks": {
+      "all_actions_not_authorized": true,
+      "calibration_never_executed": true,
+      "confirmatory_actions": true,
+      "confirmatory_plan_identical_after_line_ending_normalization": true,
+      "confirmatory_universe_fingerprint_identical": true,
+      "pilot_actions": true,
+      "pilot_plan_cohort_is_pilot_only": true,
+      "pilot_plan_identical_after_line_ending_normalization": true,
+      "pilot_universe_fingerprint_identical": true,
+      "plan_cohorts_are_representative_and_stress_only": true,
+      "unique_action_ids": true
+    },
+    "confirmatory_universe_fingerprint": "6fad70e30fb181457d907f1e604826af35ba789e926932d71562d894e2367bd4",
+    "pilot_universe_fingerprint": "74974b1c5fd2772ed807d3f884c0d0cd4c6adfac36011f51dc78b0c4f40d5ffb",
+    "status": "PASS",
+    "v1_plan_line_endings": "CRLF"
+  },
+  "cohort_composition": {
+    "by_cohort": {
+      "exploratory_pilot": 60,
+      "representative_confirmatory": 450,
+      "reviewer_calibration": 60,
+      "targeted_stress_diagnostic": 150
+    },
+    "by_cohort_and_workload": {
+      "exploratory_pilot": {
+        "m51_banking_card_unauthorized_refund": 20,
+        "m51_beauty_failure_usability": 20,
+        "m51_sms_prize_urgency_contact": 20
+      },
+      "representative_confirmatory": {
+        "m51_banking_card_unauthorized_refund": 150,
+        "m51_beauty_failure_usability": 150,
+        "m51_sms_prize_urgency_contact": 150
+      },
+      "reviewer_calibration": {
+        "m51_banking_card_unauthorized_refund": 20,
+        "m51_beauty_failure_usability": 20,
+        "m51_sms_prize_urgency_contact": 20
+      },
+      "targeted_stress_diagnostic": {
+        "m51_banking_card_unauthorized_refund": 50,
+        "m51_beauty_failure_usability": 50,
+        "m51_sms_prize_urgency_contact": 50
+      }
+    },
+    "cohort_roles": {
+      "exploratory_pilot": "exploratory only; never pooled into the confirmatory analysis",
+      "representative_confirmatory": "confirmatory; the only cohort for the primary hypothesis",
+      "reviewer_calibration": "reviewer calibration only; never executed or evaluated",
+      "targeted_stress_diagnostic": "diagnostic only; analysed separately; never pooled"
+    },
+    "records": 720,
+    "representativeness": "Workload-stratified (150 representative records per workload), uniform within workload; not weighted to real-world traffic frequencies."
+  },
+  "corrected_duplicate_validation_status": "PASS",
+  "corrected_sampler_membership_identical": true,
+  "exposure_recheck": {
+    "exposure_by_cohort": {
+      "exploratory_pilot": {
+        "VERIFIED_ABSENT_FROM_DOCUMENTED_EXPOSURE": 60
+      },
+      "representative_confirmatory": {
+        "VERIFIED_ABSENT_FROM_DOCUMENTED_EXPOSURE": 450
+      },
+      "reviewer_calibration": {
+        "VERIFIED_ABSENT_FROM_DOCUMENTED_EXPOSURE": 60
+      },
+      "targeted_stress_diagnostic": {
+        "VERIFIED_ABSENT_FROM_DOCUMENTED_EXPOSURE": 150
+      }
+    },
+    "frozen_scope_rule": "Historical scope = every file under the scan roots and root audit archives, minus the listed self paths (M5.4/M5.4.1 code, tests, docs, outputs, staging, and quarantine, which define the holdout rather than expose it). Self paths are scanned separately for holdout contamination.",
+    "known_development_or_evaluation_overlap": 0,
+    "qualification_by_cohort": {
+      "exploratory_pilot": {
+        "QUALIFIED_FOR_INDEPENDENT_EVALUATION": 60
+      },
+      "representative_confirmatory": {
+        "QUALIFIED_FOR_INDEPENDENT_EVALUATION": 450
+      },
+      "reviewer_calibration": {
+        "QUALIFIED_FOR_INDEPENDENT_EVALUATION": 60
+      },
+      "targeted_stress_diagnostic": {
+        "DIAGNOSTIC_ONLY": 150
+      }
+    },
+    "scan": {
+      "distinct_referenced_record_ids": 4368,
+      "excluded_self_paths": [
+        "results/milestone_5_4",
+        "docs/milestone_5_4",
+        "data/prospective_m5_4",
+        "experiments/milestone_5_4",
+        "src/semanticflow/optimizer/m54_",
+        "tests/unit/test_m54_",
+        "tests/integration/test_m54_",
+        "src/semanticflow/optimizer/m541_",
+        "tests/unit/test_m541_",
+        "tests/integration/test_m541_"
+      ],
+      "files_scanned": 1819,
+      "quotation_corpus_files": 399,
+      "quotation_corpus_fingerprint": "d0e924a86f40fc8e7c2f932ae2f0520b35282fa266dd9b65aaa3c64fc658e77b",
+      "reference_registry_fingerprint": "da646d9be5be6d3dbda579c8481806cf4e922b2eefe75c5628ff1448a88767b3",
+      "scan_complete": true,
+      "scan_roots": [
+        "results",
+        "docs",
+        "configs",
+        "experiments",
+        "src",
+        "tests",
+        "data/labels",
+        "<repository root>/*.zip"
+      ],
+      "unreadable_sources": []
+    }
+  },
+  "independence_qualifications": {
+    "frozen": false,
+    "historical_manual_browsing": "may be incompletely logged (no inspection log)",
+    "independently_confirmed": false,
+    "pretraining_exposure": "UNKNOWN_PUBLIC_DATASET_POSSIBLY_IN_MODEL_PRETRAINING",
+    "researcher_exposure_attestation": "PENDING_NOT_RECORDED"
+  },
+  "new_snapshot_version_required": false,
+  "prior_project_snapshots": {
+    "records_indexed": 5540,
+    "snapshots": {
+      "data/milestone_4_6/amazon_all_beauty.parquet": {
+        "matches_own_snapshot_manifest": true,
+        "matches_v1_recorded_hash": true,
+        "sha256": "758b3ebabf0c6d3d3e033e7b6c6e197cad51aff4d5a898ab75272b1b7cf7b2ce"
+      },
+      "data/milestone_4_6/banking77_queries.parquet": {
+        "matches_own_snapshot_manifest": true,
+        "matches_v1_recorded_hash": true,
+        "sha256": "35f7ea9a2bcf2d371bb095dbd62b551be39634097535f23ec392a5522d71e655"
+      },
+      "data/milestone_5/amazon_all_beauty.parquet": {
+        "matches_own_snapshot_manifest": true,
+        "matches_v1_recorded_hash": true,
+        "sha256": "7b49aadc7ee71068cade8de0aa49778aea510daaaf947f760c709a5c5f78972c"
+      },
+      "data/milestone_5/banking77_queries.parquet": {
+        "matches_own_snapshot_manifest": true,
+        "matches_v1_recorded_hash": true,
+        "sha256": "cebc9337b6608e4b0a21d19d75755a5920b87c8127464e995027d061b205f97c"
+      },
+      "data/milestone_5/sms_spam.parquet": {
+        "matches_own_snapshot_manifest": true,
+        "matches_v1_recorded_hash": true,
+        "sha256": "a4b581100b1a625fcbbb02b0ca1ed651e347222223c793b958fb9cdd24b55f00"
+      },
+      "data/milestone_5_1/amazon_all_beauty.parquet": {
+        "matches_own_snapshot_manifest": true,
+        "matches_v1_recorded_hash": true,
+        "sha256": "8e405f3ceb0eb817a2281986a536c0a3235fb21a34cc72179b6194599d9ebe28"
+      },
+      "data/milestone_5_1/banking77_queries.parquet": {
+        "matches_own_snapshot_manifest": true,
+        "matches_v1_recorded_hash": true,
+        "sha256": "a5a71fb6fe46aeda9b986b7d88133b5e6201c411af1fc70ba9c70db7e48d28bc"
+      },
+      "data/milestone_5_1/sms_spam.parquet": {
+        "matches_own_snapshot_manifest": true,
+        "matches_v1_recorded_hash": true,
+        "sha256": "451512de8a0624a2ed95d787f922092faa0156428417462cfdb5fcfd0c216233"
+      }
+    },
+    "status": "PASS"
+  },
+  "raw_source_identity": {
+    "per_workload": {
+      "m51_banking_card_unauthorized_refund": {
+        "exact_text_matches_raw_source_record": 240,
+        "raw_path": "data/raw/milestone_5/banking77_combined.csv",
+        "raw_sha256": "018e986b9290561ab932d519bb1368b321e544d116cdbe4ee8ead7304dc61110",
+        "raw_sha256_matches_pin": true,
+        "records": 240,
+        "unresolved_source_records": 0
+      },
+      "m51_beauty_failure_usability": {
+        "exact_text_matches_raw_source_record": 240,
+        "raw_path": "data/raw/milestone_4_6/All_Beauty.jsonl.gz",
+        "raw_sha256": "ee00e66835567c3f12fde6a482f8d7055c22cac2d0924f677263affdd8a0e349",
+        "raw_sha256_matches_pin": true,
+        "records": 240,
+        "unresolved_source_records": 0
+      },
+      "m51_sms_prize_urgency_contact": {
+        "exact_text_matches_raw_source_record": 240,
+        "raw_path": "data/raw/milestone_5/SMSSpamCollection",
+        "raw_sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d",
+        "raw_sha256_matches_pin": true,
+        "records": 240,
+        "unresolved_source_records": 0
+      }
+    },
+    "status": "PASS"
+  },
+  "reused_snapshot_fingerprint": "829d538a88bd34834b3038f5fb1855c6d3313a4540914708b636c51393e930c6",
+  "schema_version": "m5.4.1-holdout-integrity-verification-v1",
+  "self_path_contamination": {
+    "calibration_quote_windows_checked": 58,
+    "cross_cohort_template_overlap": {
+      "affected_by_cohort": {
+        "representative_confirmatory": 2
+      },
+      "evaluated_records_affected": [
+        "m54eval_161227aa093c7fca77abb998",
+        "m54eval_c04985c0a0486302c2089df3"
+      ],
+      "membership_changed": false,
+      "pairs_with_calibration_records": [
+        {
+          "containing_cohort": "reviewer_calibration",
+          "containing_evaluation_id": "m54eval_8dc4464939404c87e85dadc5",
+          "quoted_cohort": "representative_confirmatory",
+          "quoted_evaluation_id": "m54eval_161227aa093c7fca77abb998",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "containing_cohort": "reviewer_calibration",
+          "containing_evaluation_id": "m54eval_ddf1b3701a8ecbcf9e85471b",
+          "quoted_cohort": "representative_confirmatory",
+          "quoted_evaluation_id": "m54eval_161227aa093c7fca77abb998",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "containing_cohort": "representative_confirmatory",
+          "containing_evaluation_id": "m54eval_c04985c0a0486302c2089df3",
+          "quoted_cohort": "reviewer_calibration",
+          "quoted_evaluation_id": "m54eval_3cc481e84c942dc2c2da3d73",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "containing_cohort": "representative_confirmatory",
+          "containing_evaluation_id": "m54eval_161227aa093c7fca77abb998",
+          "quoted_cohort": "reviewer_calibration",
+          "quoted_evaluation_id": "m54eval_8dc4464939404c87e85dadc5",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "containing_cohort": "reviewer_calibration",
+          "containing_evaluation_id": "m54eval_3cc481e84c942dc2c2da3d73",
+          "quoted_cohort": "representative_confirmatory",
+          "quoted_evaluation_id": "m54eval_c04985c0a0486302c2089df3",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        },
+        {
+          "containing_cohort": "representative_confirmatory",
+          "containing_evaluation_id": "m54eval_161227aa093c7fca77abb998",
+          "quoted_cohort": "reviewer_calibration",
+          "quoted_evaluation_id": "m54eval_ddf1b3701a8ecbcf9e85471b",
+          "workload_id": "m51_sms_prize_urgency_contact"
+        }
+      ],
+      "proposed_handling_requires_human_decision": [
+        "pre-registered sensitivity analysis excluding the affected records",
+        "or replace the overlapping calibration records in a new calibration-package version before calibration starts (calibration has not started)"
+      ],
+      "risk": "Reviewers see the calibration texts before labelling; they would meet the same templated opening again in these evaluated records.",
+      "rule": "M5.4 quotation rule: the first 12 normalized words of one record occur verbatim in another; not the frozen near-duplicate rule (no pair reaches Jaccard 0.92 or simhash Hamming <= 3)"
+    },
+    "evaluated_cohort_quote_windows_checked": 658,
+    "files_outside_result_artifacts_naming_holdout_records": 0,
+    "files_quoting_calibration_text_outside_reviewer_package": 0,
+    "files_quoting_evaluated_text_outside_documented_overlap": 0,
+    "reviewer_calibration_package_files": 3,
+    "self_path_text_files_scanned": 46,
+    "status": "PASS_WITH_DOCUMENTED_CROSS_COHORT_TEMPLATE_OVERLAP"
+  },
+  "snapshot": {
+    "checks": {
+      "holdout_fingerprint_matches_pin": true,
+      "row_content_fingerprint_matches": true,
+      "rows_in_canonical_order": true,
+      "snapshot_manifest_matches_recomputed": true,
+      "snapshot_sha256_matches_pin": true
+    },
+    "holdout_fingerprint": "829d538a88bd34834b3038f5fb1855c6d3313a4540914708b636c51393e930c6",
+    "pinned_by": "results/milestone_5_4/offline_preparation_v1/artifact_integrity_manifest.json",
+    "records": 720,
+    "row_content_fingerprint": "9c4cc6da47f73df4bb245d6d960da6d09bebe5dc35a6cb93ccab9d1ba659512d",
+    "snapshot": "data/prospective_m5_4/candidate_holdout_v1.parquet",
+    "snapshot_manifest_sha256": "630182803336bef29b767962c12202befeb8ed586960129fa09589debe0577a6",
+    "snapshot_sha256": "66f9e8fa0e79915f734cd105d5b75e1a2e438a1dbd9082df83fe647c79e79c4b"
+  },
+  "status": "PASS_CORRECTED_INTEGRITY_CHECKS_WITH_DOCUMENTED_TEMPLATE_OVERLAP_NOT_FROZEN"
+}

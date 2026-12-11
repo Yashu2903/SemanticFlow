@@ -1,0 +1,42 @@
+# Frozen-source newline portability
+
+The M5.3.1 and M5.3.2 frozen experiment configurations record SHA-256 hashes of nine distinct
+source/configuration files as LF bytes. Earlier Git blobs contain the same text with CRLF line
+endings, so a Windows checkout could fail a frozen-configuration guard before an M5.3.4 offline
+regeneration.
+
+The repository now declares `text eol=lf` for exactly those nine frozen inputs in
+`.gitattributes`. This is a checkout migration only: it does not rewrite the M5.3.1 manifest,
+M5.3.4 manifests, labels, or recorded evidence. The pre-migration provenance remains available in
+the parent commit and the frozen M5.3.1 configuration continues to be the authority for the
+expected SHA-256 values.
+
+Verify the migration and reproduce M5.3.4 offline with:
+
+```powershell
+@'
+import hashlib, json
+from pathlib import Path
+
+manifest = json.loads(Path(
+    "results/milestone_5_3_1/live_validation_session_01/frozen_experiment_config.json"
+).read_text(encoding="utf-8"))
+expected = dict(manifest["source_code_sha256"])
+expected["configs/milestone_5_1/workloads.yaml"] = manifest["workload_config_sha256"]
+for name, digest in expected.items():
+    assert hashlib.sha256(Path(name).read_bytes()).hexdigest() == digest, name
+
+manifest = json.loads(Path(
+    "results/milestone_5_3_2/repeatability_session_01/frozen_experiment_config.json"
+).read_text(encoding="utf-8"))
+for name, digest in manifest["source_code_sha256"].items():
+    assert hashlib.sha256(Path(name).read_bytes()).hexdigest() == digest, name
+'@ | .\.venv\Scripts\python.exe -
+
+.\.venv\Scripts\python.exe experiments/milestone_5_3_4/run_offline.py `
+  --output .tmp/m534_reproduction
+.\.venv\Scripts\python.exe experiments/milestone_5_3_4/run_offline.py `
+  --output .tmp/m534_reproduction --verify-only
+```
+
+The reproduction is offline and makes no provider requests.

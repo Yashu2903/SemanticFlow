@@ -54,3 +54,8 @@ That downstream pin is the CRLF representation of the same JSON text. The manife
 that exact representation under the existing `results/milestone_5_3_5/** -text` rule; its parsed
 content and self-fingerprint are unchanged, and both the M5.3.5 verifier and the M5.3.6 source
 integrity check must pass.
+
+The M5.3.3 v2 artifact manifest separately records LF-byte hashes for the three implementation
+files used during execution. Exact `text eol=lf` rules cover those paths so the downstream
+`replay_implementation_matches_v2_executed_source` check is stable on Windows. Their LF candidates
+were required to match the recorded executed-source hashes before applying the migration.

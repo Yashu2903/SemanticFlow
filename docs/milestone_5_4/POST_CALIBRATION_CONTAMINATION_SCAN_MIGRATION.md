@@ -20,6 +20,13 @@ byte-for-byte unchanged. A current-tree reproduction records an implementation-h
 count and fingerprint changes caused by later files. The offline reproduction test permits only that
 named source migration and continues to compare every other generated field and artifact.
 
+The committed M5.4.2 calibration-preparation manifest also records the implementation hash of
+`m541_protocol.py`. Its offline reproduction test applies the same single-file allowance and
+additionally requires the committed value to equal the pre-migration source
+(`391226f5a682546338c8cae66d37f81cb2a33168b28823b11c30875cedb6bbf8`, the blob at the migration
+commit's parent). Without that allowance the M5.4.2 reproduction failed on every platform after
+the migration. The committed M5.4.2 output and manifest are unchanged.
+
 Run the focused offline reproduction with:
 
 ```powershell

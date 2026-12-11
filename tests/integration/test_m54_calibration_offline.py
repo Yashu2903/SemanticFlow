@@ -34,6 +34,15 @@ from semanticflow.optimizer.m541_publication import GenerationFailure, PreparedO
 COMMITTED = ROOT / DEFAULT_OUTPUT
 PROVENANCE = "calibration_provenance_manifest.json"
 MANIFEST = "artifact_integrity_manifest.json"
+# The documented M5.4.1 contamination-scan migration
+# (docs/milestone_5_4/POST_CALIBRATION_CONTAMINATION_SCAN_MIGRATION.md) changed this source after
+# M5.4.2 was generated. A current-tree reproduction may differ only there, and the committed record
+# must be exactly the pre-migration source (the blob at the migration commit's parent).
+DOCUMENTED_IMPLEMENTATION_MIGRATIONS = {
+    "src/semanticflow/optimizer/m541_protocol.py": (
+        "391226f5a682546338c8cae66d37f81cb2a33168b28823b11c30875cedb6bbf8"
+    ),
+}
 
 
 def _tree(root: Path) -> dict[str, str]:
@@ -114,6 +123,14 @@ def test_generation_reproduces_committed_output_byte_for_byte(generated) -> None
         for manifest in (old_manifest, new_manifest):
             manifest.pop("manifest_fingerprint")
             manifest["generated_artifact_sha256"].pop(PROVENANCE)
+        old_sources = old_manifest["implementation_sha256"]
+        new_sources = new_manifest["implementation_sha256"]
+        assert set(old_sources) == set(new_sources)
+        migrated = {path for path in old_sources if old_sources[path] != new_sources[path]}
+        assert migrated <= set(DOCUMENTED_IMPLEMENTATION_MIGRATIONS)
+        for path in migrated:
+            assert old_sources.pop(path) == DOCUMENTED_IMPLEMENTATION_MIGRATIONS[path]
+            new_sources.pop(path)
         assert old_manifest == new_manifest
 
 

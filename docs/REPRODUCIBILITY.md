@@ -80,6 +80,32 @@ them in full: the M5.3.1 fresh-record exclusion reads every file under `results/
 `configs/`, `experiments/`, `src/`, `tests/`, plus every repository-root ZIP. An extra local file
 there changes those results, so it is reported.
 
+### Reproduction platform
+
+The frozen outputs were generated on Windows, and a few generators serialize platform-dependently.
+Byte-for-byte regeneration therefore needs a Windows checkout made with `core.autocrlf=false`
+(and a short clone path, because the M5.4 scan reads deep M4.6 paths that exceed the 260-character
+Windows limit under long directories):
+
+```powershell
+git clone -c core.autocrlf=false -c core.longpaths=true https://github.com/Yashu2903/SemanticFlow.git C:\sf
+```
+
+On Linux every other controlled test passes; four byte-for-byte regeneration checks cannot match
+the Windows-generated originals:
+
+| Test | Platform-dependent bytes |
+|---|---|
+| `test_m536_offline::test_committed_results_verify` | M5.3.6 writes text with the platform newline; every regenerated file equals the CRLF original with LF line endings |
+| `test_m541_offline::test_generation_reproduces_committed_v2_byte_for_byte` | last-digit floating-point differences (about 1e-16 relative) in power, decision-rule, and sample-size values; a reported numerical-integration error estimate differs (about 1.5e-9 versus 2.2e-9) |
+| `test_m54_calibration_offline::test_generation_reproduces_committed_output_byte_for_byte` | the same floating-point differences, and workbook ZIP headers record the creating OS (`create_system`) |
+| `test_m556_offline::test_generation_reproduces_committed_output_byte_for_byte` | last-digit floating-point differences in consolidated values and tables |
+
+These generators are pinned implementations of published outputs, so they are not changed to
+make Linux bytes match. On Windows with `core.autocrlf=true`, LF-pinned implementation sources
+check out as CRLF and the M5.4.1, M5.4.2, and M5.5.6 regenerations report them as changed; use
+`core.autocrlf=false` as above.
+
 ### Analyses that need controlled inputs
 
 | Analysis | Inputs |
@@ -114,4 +140,7 @@ also [newline portability](milestone_5_3_4/NEWLINE_PORTABILITY.md)).
   checkout satisfies both, no public test verifies them, and they are left unchanged.
 - On Windows with `core.autocrlf=true`, about forty source and documentation files whose LF bytes
   are pinned by later implementation-hash records check out as CRLF. This does not affect Linux
-  CI; for a Windows controlled reproduction, clone with `git clone -c core.autocrlf=false`.
+  CI; for a Windows controlled reproduction, clone as described under *Reproduction platform*.
+- Byte-for-byte regeneration of M5.3.6, M5.4.1, M5.4.2, and M5.5.6 is platform-specific (see
+  *Reproduction platform*); on Linux those four checks fail on line endings, ZIP host metadata,
+  and floating-point values that differ only in their last digits.

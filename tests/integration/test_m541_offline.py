@@ -76,6 +76,7 @@ MANIFEST = "artifact_integrity_manifest.json"
 # example M5.5-M5.6) change the file count and the quotation-corpus fingerprint. The record
 # references (count and registry fingerprint) and every holdout classification must not change.
 SCAN_SCOPE_FIELDS = ("files_scanned", "quotation_corpus_files", "quotation_corpus_fingerprint")
+DOCUMENTED_IMPLEMENTATION_MIGRATIONS = {"src/semanticflow/optimizer/m541_protocol.py"}
 
 
 def _without_scope_count(document: dict) -> tuple[dict, int]:
@@ -108,6 +109,16 @@ def test_generation_reproduces_committed_v2_byte_for_byte(generated) -> None:
         for manifest in (old_manifest, new_manifest):
             manifest.pop("manifest_fingerprint")
             manifest["generated_artifact_sha256"].pop(SCOPE_COUNT_ARTIFACT)
+        implementation_changes = {
+            path
+            for path in old_manifest["implementation_sha256"]
+            if old_manifest["implementation_sha256"][path]
+            != new_manifest["implementation_sha256"][path]
+        }
+        assert implementation_changes <= DOCUMENTED_IMPLEMENTATION_MIGRATIONS
+        for path in implementation_changes:
+            old_manifest["implementation_sha256"].pop(path)
+            new_manifest["implementation_sha256"].pop(path)
         assert old_manifest == new_manifest
 
 

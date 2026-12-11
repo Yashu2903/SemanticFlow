@@ -510,6 +510,10 @@ def _self_text_files() -> list[Path]:
 
 
 CALIBRATION_PACKAGE_PREFIX = "reviewer_calibration_package/reviewer_distribution/"
+POST_CALIBRATION_BLINDED_INPUT = (
+    "results/milestone_5_4/post_calibration_correctness_diagnostic_v1/"
+    "blinded_input_manifest.json"
+)
 
 
 def _quote_windows(records: Sequence[HoldoutRecord]) -> set[str]:
@@ -561,13 +565,14 @@ def opening_window_overlaps(records: Sequence[HoldoutRecord]) -> list[dict[str, 
 
 
 def contamination_check(records: Sequence[HoldoutRecord]) -> dict[str, Any]:
-    """Self paths must not quote holdout text, except calibration text inside the blinded
-    reviewer calibration package; record IDs may appear only in result artifacts.
+    """Self paths must not quote holdout text, except calibration text inside documented
+    blinded-input artifacts; record IDs may appear only in result artifacts.
 
-    Calibration texts legitimately reach reviewers. Where a representative, pilot, or stress
-    record shares its 12-word opening with a calibration record (templated messages), the
-    package necessarily contains that opening; this is reported as a cross-cohort template
-    overlap for a human decision rather than silently ignored or silently fixed.
+    Calibration texts legitimately reach reviewers and the post-calibration diagnostic runner.
+    Where a representative, pilot, or stress record shares its 12-word opening with a calibration
+    record (templated messages), an authorized blinded-input artifact necessarily contains that
+    opening; this is reported as a cross-cohort template overlap for a human decision rather than
+    silently ignored or silently fixed.
     """
 
     calibration = [r for r in records if r.cohort == COHORT_CALIBRATION]
@@ -590,12 +595,17 @@ def contamination_check(records: Sequence[HoldoutRecord]) -> dict[str, Any]:
         relative = path.relative_to(ROOT).as_posix()
         data = path.read_text("utf-8", errors="ignore")
         corpus = " " + normalize_text(data) + " "
-        in_package = CALIBRATION_PACKAGE_PREFIX in relative
-        package_files += in_package
+        in_reviewer_package = CALIBRATION_PACKAGE_PREFIX in relative
+        in_documented_blinded_input = (
+            in_reviewer_package or relative == POST_CALIBRATION_BLINDED_INPUT
+        )
+        package_files += in_reviewer_package
         hits = {evaluated[w] for w in evaluated if w in corpus}
-        if (hits - template_overlap) or (hits and not in_package):
+        if (hits - template_overlap) or (hits and not in_documented_blinded_input):
             evaluated_files.append(relative)
-        if not in_package and any(window in corpus for window in calibration_windows):
+        if not in_documented_blinded_input and any(
+            window in corpus for window in calibration_windows
+        ):
             calibration_files.append(relative)
         is_result = relative.startswith(("results/milestone_5_4/", "data/prospective_m5_4/"))
         if not is_result and any(identifier in data for identifier in identifiers):

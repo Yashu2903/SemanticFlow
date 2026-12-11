@@ -1,0 +1,15 @@
+{
+  "diagnostic_records": 32,
+  "held_out_evaluation_records": 16,
+  "human_approved_labels": 0,
+  "limitations": [
+    "separate execution is an operator-consistency reference, not semantic truth",
+    "diagnostic groups are targeted and cannot estimate production prevalence",
+    "provider repetitions are dependent observations within each record",
+    "held-out workload and group cells are very small",
+    "development stability scores are ordinal and not calibrated probabilities",
+    "replay cannot measure live control-flow latency",
+    "no repository-backed M5.4 implementation or frozen M5.4 result exists"
+  ],
+  "semantic_accuracy_identifiable": false
+}

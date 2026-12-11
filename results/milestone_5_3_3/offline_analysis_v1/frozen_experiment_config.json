@@ -1,0 +1,76 @@
+{
+  "development_profile_fingerprint": "904d4e1ee673af710019f4f9b2c9671e20b247ca41274f7487b3d26e22a57a9a",
+  "development_records": 16,
+  "evaluation_records": 16,
+  "experiment_fingerprint": "9c15cf9286cecdfd1dbb103e8f90787f573e7a157fdb0d80c3beb5d85bed1c1d",
+  "human_ground_truth_available": false,
+  "policies": [
+    {
+      "margin": null,
+      "max_verifications": 0,
+      "minimum_ordinal_score": 0.0,
+      "mode": "always_batch",
+      "name": "always_batch",
+      "use_cost": false,
+      "use_query_impact": false,
+      "use_stability": false,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    },
+    {
+      "margin": null,
+      "max_verifications": null,
+      "minimum_ordinal_score": 0.0,
+      "mode": "always_separate",
+      "name": "always_separate",
+      "use_cost": false,
+      "use_query_impact": false,
+      "use_stability": false,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    },
+    {
+      "margin": 0.05,
+      "max_verifications": 2,
+      "minimum_ordinal_score": 0.0,
+      "mode": "selective",
+      "name": "fixed_margin_0_05",
+      "use_cost": false,
+      "use_query_impact": false,
+      "use_stability": false,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    },
+    {
+      "margin": 0.1,
+      "max_verifications": 2,
+      "minimum_ordinal_score": 0.0,
+      "mode": "selective",
+      "name": "stability_aware",
+      "use_cost": false,
+      "use_query_impact": true,
+      "use_stability": true,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    },
+    {
+      "margin": 0.1,
+      "max_verifications": 2,
+      "minimum_ordinal_score": 0.6,
+      "mode": "selective",
+      "name": "cost_risk_aware",
+      "use_cost": true,
+      "use_query_impact": true,
+      "use_stability": true,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    }
+  ],
+  "primary_reconciliation": "trust_verified_separate",
+  "provider_calls_permitted": false,
+  "schema_version": "m5.3.3-offline-experiment-v1",
+  "source_action_universe_fingerprint": "b25707eed1a005f1450f38420c52140e5ef57f897e2af325e24e7bd53a888d6e",
+  "source_configuration_fingerprint": "055476d8ae133d557d0a41f03bd03f0753d9d28d023de96554b89e51f7c9918f",
+  "split_fingerprint": "127cac0f50fa1132219641d5208df156ce2e8fbf42325c621ab89a2f783d900a",
+  "threshold": 0.5
+}

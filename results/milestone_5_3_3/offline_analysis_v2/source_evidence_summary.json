@@ -1,0 +1,17 @@
+{
+  "batch_cost_reduction_relative_to_full_separate": 0.5580705265337103,
+  "batch_cost_usd": 0.0016138080000000002,
+  "batch_tokens": 44355,
+  "complete_query_disagreement_records": 3,
+  "complete_query_disagreements": 4,
+  "dependent_record_repetitions": 96,
+  "diagnostic_sample_not_population_prevalence": true,
+  "paired_complete_query_comparisons": 96,
+  "paired_predicate_comparisons": 261,
+  "predicate_disagreements": 12,
+  "separate_full_cost_usd": 0.003651731999999998,
+  "separate_full_tokens": 95973,
+  "unique_records": 32,
+  "unstable_within_operator_series": 10,
+  "within_operator_series": 174
+}

@@ -1,0 +1,15 @@
+{
+  "available_compatible_predicate_counterfactuals": 132,
+  "coverage_rate": 1.0,
+  "evaluation_trials": 48,
+  "policy_verification_actions": {
+    "always_batch": 0,
+    "always_separate": 0,
+    "cost_risk_aware": 4,
+    "fixed_margin_0_05": 24,
+    "stability_aware": 33
+  },
+  "required_predicate_counterfactuals": 132,
+  "rule": "only exact record/repetition/predicate/operator matches are replayable; incomplete trials are rejected during evidence loading",
+  "unsupported_actions_fabricated": 0
+}

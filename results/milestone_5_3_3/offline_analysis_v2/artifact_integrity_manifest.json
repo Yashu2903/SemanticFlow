@@ -1,0 +1,39 @@
+{
+  "code_provenance": {
+    "executed_source_sha256": {
+      "experiments/milestone_5_3_3/run_offline.py": "733cd0719e7e641a172d53c12cd5385fdb3d5259c68dd82e229ccec3c73ab782",
+      "src/semanticflow/optimizer/m533_analysis.py": "524a470d7b9f7fcdc0be37e8056d2bed6890d433d4bdecf6dfb320142987fa79",
+      "src/semanticflow/optimizer/m533_stability.py": "e73b80eb1aaf2b908d52136c86c2cc391b3696f0372a8dac03d8576faf276a77"
+    },
+    "git_commit_does_not_capture_uncommitted_changes": true,
+    "git_commit_sha": "1a18bcf365f45d774bb12786d636789be6ace212"
+  },
+  "generated_artifact_count": 17,
+  "generated_artifact_hashes": {
+    "M5.3.3_CORRECTED_OFFLINE_RESULTS.md": "24abc69c806fd82be64aaa67d2ba2a4c08622f8cbb810aa18871618f2d35d6fd",
+    "ablation_results.csv": "0f73b289653449ebd0e14b3ac2384da9d022a0d5f5c2cdbd632ed5a680addfd7",
+    "budget_sensitivity_results.csv": "3231739b73a162419be0e85bdf06f80ded2a5b9773fe6e31a5acee90ba867d9f",
+    "counterfactual_coverage.json": "109e972f01995719f4f3d75649c5d2ed5d448c43bec043158bfbe75542370e13",
+    "development_stability_profile.csv": "9d83de69dca19d3d6fb572b45972c24193080ae7680e7cf2970f42191aea8447",
+    "frozen_experiment_config.json": "83596306621ecd5ad47360defb763a3ef0d9b715f351774723f5521575e123e5",
+    "margin_sensitivity_results.csv": "4d87659effe252ce5d9cfa67401e84a3fde6d1c83f222eb07d12f480758ab433",
+    "paired_policy_comparisons.csv": "f0adba355a801c9a488997f1fc1d02583fcff7643dd2656e3f173d22f91ebb4d",
+    "primary_policy_summary.csv": "4be182d270d34ef6f295a776b1d12fd9413af624486875b05d4b559670f677c6",
+    "primary_trial_results.csv": "0b1855205afe256aff902c3f2bd32386a7e7ca77bed9cf6920ad0bf7ff6cccdc",
+    "reconciliation_results.csv": "f21d2ce406d32bd985a23f40a60f7e4246e71538ad1cda1f1dbd91d828a43cce",
+    "record_partition_manifest.csv": "94ca1e19aca6fe4bbafc71f3eb29eb08587e6d15dc5744ea0ec691484a63bb46",
+    "research_limitations.json": "b939ad4d1fccfe9ef0f9c503532e7c8bda7e74b0db6f9dc9e4cc4fd87615ebaa",
+    "selective_vs_complete_results.csv": "cf3d9fd09b9a3181c91428ac362bd9ab0fe522cc93d1fc39a4e08f31212962b0",
+    "source_evidence_summary.json": "508e3d8480a9ed34d08dfaddac9aa3409cf07926f0310de77d4261b67310f776",
+    "v1_v2_comparison.json": "b64f957a350fbf6174559cd23c7afd80eaf839e2bc2607a0a67f7575367c0b7f",
+    "v1_v2_policy_comparison.csv": "7e1041105606085d86be751ec285561193cd5ef0077082a22f4274acdf1fdba2"
+  },
+  "manifest_fingerprint": "72e365afffc73f4ffece783be3b56837644cdf52457f37ae7b44c523a060babf",
+  "schema_version": "m5.3.3-artifact-integrity-v2",
+  "source_artifact_hashes": {
+    "results/milestone_5_3_2/offline_analysis/human_review_decision_ledger.json": "79cc16b7771aa8080ea0e55de44bd29007e2672c7f7485386ca631b114da09b5",
+    "results/milestone_5_3_2/repeatability_session_01/authorized_action_universe.json": "f3255b2cd57fd4c9d43af433f71ce68b16af90020ed966cca006e0ace0d1bce1",
+    "results/milestone_5_3_2/repeatability_session_01/execution_events.jsonl": "05f128cef3829547cd4b3fecb6d6a9d5cc1f9ef9a0c3122aa9e0b9732d01ee0c",
+    "results/milestone_5_3_2/repeatability_session_01/frozen_experiment_config.json": "75106872f89ae446f9db493e415040aa12de1e32cc10c7765302f7e2a3f8bb3e"
+  }
+}

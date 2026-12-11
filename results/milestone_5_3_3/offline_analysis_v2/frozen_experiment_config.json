@@ -1,0 +1,123 @@
+{
+  "bootstrap": {
+    "aggregation_unit": "independent_record",
+    "iterations": 2000,
+    "seed": 53302
+  },
+  "code_provenance": {
+    "executed_source_sha256": {
+      "experiments/milestone_5_3_3/run_offline.py": "733cd0719e7e641a172d53c12cd5385fdb3d5259c68dd82e229ccec3c73ab782",
+      "src/semanticflow/optimizer/m533_analysis.py": "524a470d7b9f7fcdc0be37e8056d2bed6890d433d4bdecf6dfb320142987fa79",
+      "src/semanticflow/optimizer/m533_stability.py": "e73b80eb1aaf2b908d52136c86c2cc391b3696f0372a8dac03d8576faf276a77"
+    },
+    "git_commit_does_not_capture_uncommitted_changes": true,
+    "git_commit_sha": "1a18bcf365f45d774bb12786d636789be6ace212"
+  },
+  "cvar": {
+    "alpha": 0.9,
+    "primary_aggregation_unit": "independent_record_mean_across_repetitions",
+    "tail_rounding": "ceil((1-alpha)*n), minimum one",
+    "ties": "fixed tail count; boundary ties are not expanded",
+    "trial_level_metric_is_diagnostic": true
+  },
+  "development_profile_fingerprint": "904d4e1ee673af710019f4f9b2c9671e20b247ca41274f7487b3d26e22a57a9a",
+  "development_records": 16,
+  "evaluation_records": 16,
+  "experiment_fingerprint": "a0533ba0a392fe3d433eaa442221b9153c57508474f450fc61ebcfa0a88bf700",
+  "experiment_id": "semanticflow-m5.3.3-offline-corrected-v2",
+  "human_ground_truth_available": false,
+  "margin_sensitivity_grid": [
+    0.02,
+    0.05,
+    0.1,
+    0.15
+  ],
+  "policies": [
+    {
+      "margin": null,
+      "max_verifications": 0,
+      "minimum_ordinal_score": 0.0,
+      "mode": "always_batch",
+      "name": "always_batch",
+      "use_cost": false,
+      "use_query_impact": false,
+      "use_stability": false,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    },
+    {
+      "margin": null,
+      "max_verifications": null,
+      "minimum_ordinal_score": 0.0,
+      "mode": "always_separate",
+      "name": "always_separate",
+      "use_cost": false,
+      "use_query_impact": false,
+      "use_stability": false,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    },
+    {
+      "margin": 0.05,
+      "max_verifications": 2,
+      "minimum_ordinal_score": 0.0,
+      "mode": "selective",
+      "name": "fixed_margin_0_05",
+      "use_cost": false,
+      "use_query_impact": false,
+      "use_stability": false,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    },
+    {
+      "margin": 0.1,
+      "max_verifications": 2,
+      "minimum_ordinal_score": 0.0,
+      "mode": "selective",
+      "name": "stability_aware",
+      "use_cost": false,
+      "use_query_impact": true,
+      "use_stability": true,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    },
+    {
+      "margin": 0.1,
+      "max_verifications": 2,
+      "minimum_ordinal_score": 0.6,
+      "mode": "selective",
+      "name": "cost_risk_aware",
+      "use_cost": true,
+      "use_query_impact": true,
+      "use_stability": true,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    }
+  ],
+  "primary_reconciliation": "trust_verified_separate",
+  "provider_calls_permitted": false,
+  "reconciliation_configurations": [
+    "trust_verified_separate",
+    "conservative_reject",
+    "abstain_on_disagreement",
+    "repeated_separate_majority"
+  ],
+  "record_partition_fingerprint": "127cac0f50fa1132219641d5208df156ce2e8fbf42325c621ab89a2f783d900a",
+  "resolved_source_session": "C:\\Users\\flood\\Desktop\\SemanticFlow\\results\\milestone_5_3_2\\repeatability_session_01",
+  "schema_version": "m5.3.3-offline-experiment-corrected-v2",
+  "source_action_universe_fingerprint": "b25707eed1a005f1450f38420c52140e5ef57f897e2af325e24e7bd53a888d6e",
+  "source_configuration_fingerprint": "055476d8ae133d557d0a41f03bd03f0753d9d28d023de96554b89e51f7c9918f",
+  "source_evidence_fingerprints": {
+    "authorized_action_universe_sha256": "f3255b2cd57fd4c9d43af433f71ce68b16af90020ed966cca006e0ace0d1bce1",
+    "execution_events_sha256": "05f128cef3829547cd4b3fecb6d6a9d5cc1f9ef9a0c3122aa9e0b9732d01ee0c",
+    "frozen_experiment_config_sha256": "75106872f89ae446f9db493e415040aa12de1e32cc10c7765302f7e2a3f8bb3e"
+  },
+  "source_session_identity": "9f1a1288604d6afb9b0244491f9d58c0149e32170f2ae89c2eb9482cc8286128",
+  "threshold": 0.5,
+  "verification_budget_grid": [
+    0,
+    1,
+    2,
+    3
+  ]
+}

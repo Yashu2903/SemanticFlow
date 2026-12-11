@@ -1,0 +1,13 @@
+policy,baseline,metric,independent_record_pairs,mean_paired_difference,bootstrap_95pct_lower,bootstrap_95pct_upper,repetitions_aggregated_within_record
+always_separate,always_batch,cost_usd,16,9.0615e-06,3.60325e-06,1.441125e-05,True
+always_separate,always_batch,physical_requests,16,0.8125,0.4583333333333333,1.2083333333333333,True
+always_separate,always_batch,query_mismatch_relative_to_separate,16,-0.08333333333333333,-0.1875,0.0,True
+cost_risk_aware,always_batch,cost_usd,16,1.1121250000000002e-06,0.0,3.0432500000000005e-06,True
+cost_risk_aware,always_batch,physical_requests,16,0.08333333333333333,0.0,0.22916666666666666,True
+cost_risk_aware,always_batch,query_mismatch_relative_to_separate,16,-0.041666666666666664,-0.125,0.0,True
+fixed_margin_0_05,always_batch,cost_usd,16,7.014875e-06,3.9095000000000004e-06,1.013425e-05,True
+fixed_margin_0_05,always_batch,physical_requests,16,0.5,0.27083333333333337,0.7083333333333334,True
+fixed_margin_0_05,always_batch,query_mismatch_relative_to_separate,16,-0.0625,-0.16666666666666666,0.0,True
+stability_aware,always_batch,cost_usd,16,9.690625e-06,5.284125e-06,1.4406e-05,True
+stability_aware,always_batch,physical_requests,16,0.6875,0.3958333333333333,1.0208333333333333,True
+stability_aware,always_batch,query_mismatch_relative_to_separate,16,-0.08333333333333333,-0.1875,0.0,True

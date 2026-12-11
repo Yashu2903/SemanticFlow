@@ -4,9 +4,12 @@ import hashlib
 import json
 from pathlib import Path
 
+import pytest
+
 from semanticflow.optimizer.m534_analysis import generate, verify_artifacts
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_offline_pipeline_is_deterministic_and_preserves_historical_evidence(
     tmp_path: Path,
 ) -> None:
@@ -33,6 +36,7 @@ def test_offline_pipeline_is_deterministic_and_preserves_historical_evidence(
     assert (tmp_path / "first/historical_human_review/restricted_research_audit_package").is_dir()
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_artifact_verification_detects_mutation(tmp_path: Path) -> None:
     output = tmp_path / "output"
     generate(output)

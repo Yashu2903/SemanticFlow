@@ -40,6 +40,10 @@ MODEL_OUTPUT_COLUMNS = {
     "correct_if_scorable",
 }
 
+CONTROLLED = pytest.mark.controlled_evidence(
+    "m532_replay", "m535_reference_package", "m536_coding_input_package"
+)
+
 
 def _tree_hashes() -> dict[str, str]:
     hashes: dict[str, str] = {}
@@ -85,6 +89,7 @@ def generated(offline: None, tmp_path_factory: pytest.TempPathFactory) -> tuple[
     return output, result
 
 
+@CONTROLLED
 def test_generation_is_offline_complete_and_provisional(generated) -> None:
     output, result = generated
     assert result["status"] == "COMPLETE"
@@ -110,6 +115,7 @@ def test_generation_is_offline_complete_and_provisional(generated) -> None:
     )
 
 
+@CONTROLLED
 def test_regeneration_is_byte_identical(generated, tmp_path: Path) -> None:
     output, _ = generated
     second = tmp_path / "second"
@@ -118,6 +124,7 @@ def test_regeneration_is_byte_identical(generated, tmp_path: Path) -> None:
     assert verify_artifacts(second)["status"] == "PASS"
 
 
+@CONTROLLED
 def test_committed_results_verify(generated) -> None:
     output, _ = generated
     committed = ROOT / DEFAULT_OUTPUT
@@ -139,6 +146,7 @@ def test_committed_results_verify(generated) -> None:
     }
 
 
+@CONTROLLED
 def test_verification_detects_tampering(generated, tmp_path: Path) -> None:
     output, _ = generated
     copy = tmp_path / "copy"
@@ -155,6 +163,7 @@ def test_verification_detects_tampering(generated, tmp_path: Path) -> None:
     assert "extra.json" in verify_artifacts(copy)["unexpected_files"]
 
 
+@CONTROLLED
 def test_combined_labels_file_contains_no_human_approval(generated) -> None:
     output, _ = generated
     with (output / "combined_provisional_labels.csv").open(encoding="utf-8") as handle:
@@ -167,6 +176,7 @@ def test_combined_labels_file_contains_no_human_approval(generated) -> None:
     assert {r["judgment_provenance"] for r in disputed} == {"USER_SELECTED_PROVISIONAL"}
 
 
+@CONTROLLED
 def test_adjudicator_packet_reveals_no_model_outputs(generated) -> None:
     output, _ = generated
     with (output / "adjudicator_packet/approval_worklist.csv").open(encoding="utf-8") as handle:

@@ -231,6 +231,7 @@ def test_false_dominant_three_valued_conjunction(
     assert derive_query_truths(_synthetic_review(judgments)) == {"dataset:record": expected}
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_real_labels_derive_expected_query_truth_and_coverage() -> None:
     truths = derive_query_truths(review())
     assert sum(truth == QueryTruth.TRUE for truth in truths.values()) == 2
@@ -247,6 +248,7 @@ def test_real_labels_derive_expected_query_truth_and_coverage() -> None:
         assert predicates
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_ambiguous_query_outcomes_are_excluded_from_denominators_but_reported() -> None:
     results = compute_results(review(), m532().trials, joined())
     summary = {(row["source"], row["policy"]): row for row in results["policy_summary"]}
@@ -271,6 +273,7 @@ def _with_replaced(original, changed):
     return [changed if row is original else row for row in m533().rows]
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 @pytest.mark.parametrize(
     ("policy", "change", "message"),
     [
@@ -296,12 +299,14 @@ def test_incorrect_policy_evidence_joins_are_rejected(
         join_m533_rows(rows, m532().trials, review())
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_duplicate_policy_observation_is_rejected() -> None:
     rows = [*m533().rows, m533().rows[0]]
     with pytest.raises(EvidenceJoinError, match="duplicate M5.3.3 policy observation"):
         join_m533_rows(rows, m532().trials, review())
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_missing_policy_counterfactual_is_rejected() -> None:
     target = _first_row("cost_risk_aware")
     rows = [row for row in m533().rows if row is not target]
@@ -309,6 +314,7 @@ def test_missing_policy_counterfactual_is_rejected() -> None:
         join_m533_rows(rows, m532().trials, review())
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_missing_repetition_is_rejected() -> None:
     record = m533().rows[0].record_id
     rows = [row for row in m533().rows if not (row.record_id == record and row.repetition == 3)]
@@ -316,6 +322,7 @@ def test_missing_repetition_is_rejected() -> None:
         join_m533_rows(rows, m532().trials, review())
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_unsupported_counterfactual_row_is_rejected() -> None:
     original = _first_row("stability_aware")
     rows = _with_replaced(original, replace(original, unsupported_counterfactual=True))
@@ -323,6 +330,7 @@ def test_unsupported_counterfactual_row_is_rejected() -> None:
         join_m533_rows(rows, m532().trials, review())
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_missing_m532_observation_is_rejected() -> None:
     trials = dict(m532().trials)
     record = review().labels[0].record_id
@@ -331,6 +339,7 @@ def test_missing_m532_observation_is_rejected() -> None:
         m532_query_observations(review(), trials, derive_query_truths(review()))
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_native_replay_rejects_consistently_rehashed_frozen_rows(tmp_path: Path) -> None:
     source = resolve_repo_path(M533_V2_OUTPUT)
     copy = tmp_path / "offline_analysis_v2"
@@ -466,6 +475,7 @@ def test_dependent_repetitions_are_aggregated_within_records() -> None:
 # ---------------------------------------------------------------------------
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_real_evidence_reproduces_reported_diagnostics() -> None:
     results = compute_results(review(), m532().trials, joined())
     summary = {(row["source"], row["policy"]): row for row in results["policy_summary"]}
@@ -492,6 +502,7 @@ def test_real_evidence_reproduces_reported_diagnostics() -> None:
     ) == (26, 1, 1, 5)
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_evidence_provenance_is_bound_to_trusted_anchors() -> None:
     assert m532().provenance["session_artifact_integrity"]["matched"] == 9
     assert m532().provenance["loader_matches_durable_authority_for_all_trials"] is True

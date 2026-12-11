@@ -4,15 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 
-import pytest
-
 from semanticflow.optimizer.m522_preflight import generate
-
-pytestmark = pytest.mark.research_artifacts(
-    "results/milestone_5_1/selection_stage_results/frozen_strategy_selections.json",
-    "results/milestone_5_2/offline_development/artifact_integrity_manifest.json",
-    "results/milestone_5_2_1/offline_development/artifact_integrity_manifest.json",
-)
 
 
 def tree_hash(root: Path) -> str:

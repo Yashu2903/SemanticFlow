@@ -65,6 +65,7 @@ def generated(offline: None, tmp_path_factory: pytest.TempPathFactory) -> tuple[
     return output, result
 
 
+@pytest.mark.controlled_evidence("m532_replay", "m535_reference_package")
 def test_generation_is_offline_complete_and_preserves_history(
     generated: tuple[Path, dict],
 ) -> None:
@@ -113,6 +114,7 @@ def test_generation_is_offline_complete_and_preserves_history(
     assert "accuracy improvement" not in report.replace("not an accuracy improvement", "")
 
 
+@pytest.mark.controlled_evidence("m532_replay", "m535_reference_package")
 def test_rerun_is_byte_identical(
     generated: tuple[Path, dict], tmp_path: Path, offline: None
 ) -> None:
@@ -129,6 +131,7 @@ def test_rerun_is_byte_identical(
     assert first_manifest["experiment_id"] == EXPERIMENT_ID
 
 
+@pytest.mark.controlled_evidence("m532_replay", "m535_reference_package")
 def test_regenerating_into_own_output_is_allowed(tmp_path: Path, offline: None) -> None:
     output = tmp_path / "out"
     first = generate(output)
@@ -136,6 +139,7 @@ def test_regenerating_into_own_output_is_allowed(tmp_path: Path, offline: None) 
     assert again["manifest_fingerprint"] == first["manifest_fingerprint"]
 
 
+@pytest.mark.controlled_evidence("m532_replay", "m535_reference_package")
 def test_verification_detects_mutation_and_extra_files(
     generated: tuple[Path, dict], tmp_path: Path
 ) -> None:

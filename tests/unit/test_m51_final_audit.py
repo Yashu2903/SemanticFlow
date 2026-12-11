@@ -17,11 +17,6 @@ from semanticflow.optimizer.m51_final_audit import (
 
 AUDIT = Path("results/milestone_5_1/final_research_audit")
 
-pytestmark = pytest.mark.research_artifacts(
-    "results/milestone_5_1/selection_stage_results/frozen_strategy_selections.json",
-    "results/milestone_5_1/stage_d_live/session.json",
-)
-
 
 @pytest.fixture(scope="module")
 def audit_data() -> dict[str, object]:
@@ -29,6 +24,7 @@ def audit_data() -> dict[str, object]:
     return data
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_stage_d_request_reconciliation(audit_data: dict[str, object]) -> None:
     row = audit_data["reconciliation"]
     assert row["physical_requests"] == 10_800
@@ -49,6 +45,7 @@ def test_stage_d_request_reconciliation(audit_data: dict[str, object]) -> None:
     assert row["token_priced_cost_usd"] == pytest.approx(0.161602854)
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_quality_duplicate_is_reporting_only(audit_data: dict[str, object]) -> None:
     row = audit_data["dedup"]
     assert row["original_rows"] == 18
@@ -62,6 +59,7 @@ def test_quality_duplicate_is_reporting_only(audit_data: dict[str, object]) -> N
     assert duplicate["statistical_weight_duplicated"] is False
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_estimator_provenance_and_corrected_projection(
     audit_data: dict[str, object],
 ) -> None:
@@ -78,6 +76,7 @@ def test_estimator_provenance_and_corrected_projection(
     )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_complete_query_replay_and_quality_confusion_matrices(
     audit_data: dict[str, object],
 ) -> None:
@@ -115,6 +114,7 @@ def test_complete_query_replay_and_quality_confusion_matrices(
     assert all(row["eligible"] is False for row in zero_positive_full_batches)
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_workload_economics_and_frozen_policy(audit_data: dict[str, object]) -> None:
     aggregate = audit_data["aggregate"]
     assert aggregate["existing_adaptive_cost_usd"] == pytest.approx(0.054139134)
@@ -126,6 +126,7 @@ def test_workload_economics_and_frozen_policy(audit_data: dict[str, object]) -> 
     assert audit_data["findings"]["quality_admissible_improvement_over_existing_adaptive"] is False
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_primary_bootstrap_and_sms_degenerate_interval() -> None:
     uncertainty = json.loads(
         (AUDIT / "statistical_uncertainty_verified.json").read_text(encoding="utf-8")
@@ -143,6 +144,7 @@ def test_primary_bootstrap_and_sms_degenerate_interval() -> None:
     assert sms["bootstrap_bug_detected"] is False
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_fallback_regret_profiling_and_spend(audit_data: dict[str, object]) -> None:
     counts = audit_data["classifications"]["counts"]
     assert counts == {
@@ -176,6 +178,7 @@ def test_fallback_regret_profiling_and_spend(audit_data: dict[str, object]) -> N
     )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_historical_fingerprints_and_zero_provider_calls(audit_data: dict[str, object]) -> None:
     integrity = audit_data["integrity"]
     assert integrity["valid"] is True
@@ -186,6 +189,7 @@ def test_historical_fingerprints_and_zero_provider_calls(audit_data: dict[str, o
     assert integrity["provider_initialized"] is False
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_audit_never_initializes_real_provider(monkeypatch: pytest.MonkeyPatch) -> None:
     from semanticflow.providers.jev import JevProvider
 
@@ -197,6 +201,7 @@ def test_audit_never_initializes_real_provider(monkeypatch: pytest.MonkeyPatch) 
     assert data["integrity"]["new_jev_calls"] == 0
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_generator_is_idempotent(tmp_path: Path) -> None:
     output = tmp_path / "audit"
     report = tmp_path / "report.md"

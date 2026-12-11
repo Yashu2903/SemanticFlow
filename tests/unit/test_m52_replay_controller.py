@@ -22,15 +22,6 @@ from semanticflow.optimizer.m52_evidence import EvidenceTrack, QualityEvidence
 from semanticflow.optimizer.m52_planner import PolicyMode, policy_fingerprint, select_plan
 from semanticflow.optimizer.m52_replay import HistoricalReplayMatrix
 
-pytestmark = pytest.mark.research_artifacts(
-    "results/milestone_5_1/selection_stage_results/frozen_strategy_selections.json",
-    "results/milestone_5_1/selection_stage_preflight/selection_schedule.json",
-    "results/milestone_5_1/selection_stage_preflight/physical_plan_catalog.json",
-    "results/milestone_5_1/selection_stage_live_v2/session.json",
-    "results/milestone_5_1/selection_stage_live_v2/operators/"
-    "banking77_queries/fusion_f9b70e5f0e90e392/decisions.jsonl",
-)
-
 
 @pytest.fixture(scope="module")
 def selection_data() -> tuple[HistoricalReplayMatrix, dict[str, object], list[dict[str, object]]]:
@@ -74,12 +65,14 @@ def empty_evidence(plan: dict[str, object]) -> QualityEvidence:
     )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_unacquired_trace_is_invisible(selection_data: tuple[object, object, object]) -> None:
     matrix, _, _ = selection_data
     with pytest.raises(PermissionError, match="has not been acquired"):
         matrix.trace(str(matrix.rows[0]["request_id"]))
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_representative_pair_is_charged_and_reused(
     selection_data: tuple[HistoricalReplayMatrix, dict[str, object], list[dict[str, object]]],
 ) -> None:
@@ -110,6 +103,7 @@ def test_representative_pair_is_charged_and_reused(
     assert second.receipt.reused_measurement_ids
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_discovery_candidate_requires_paid_screen(
     selection_data: tuple[HistoricalReplayMatrix, dict[str, object], list[dict[str, object]]],
 ) -> None:
@@ -144,6 +138,7 @@ def test_discovery_candidate_requires_paid_screen(
     assert acquired.quality_measurement.track == EvidenceTrack.DISCOVERY
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_estimator_rejects_future_evaluation_partition(
     selection_data: tuple[HistoricalReplayMatrix, dict[str, object], list[dict[str, object]]],
 ) -> None:
@@ -154,6 +149,7 @@ def test_estimator_rejects_future_evaluation_partition(
         M52CostEstimator(rows, allowed_partition="selection")
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_cost_prediction_persists_selection_measurement_provenance(
     selection_data: tuple[HistoricalReplayMatrix, dict[str, object], list[dict[str, object]]],
 ) -> None:
@@ -176,6 +172,7 @@ def test_cost_prediction_persists_selection_measurement_provenance(
     assert fallback["plan_id"] != batch["plan_id"]
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_random_policy_deterministic_and_does_not_read_outcomes(
     selection_data: tuple[HistoricalReplayMatrix, dict[str, object], list[dict[str, object]]],
 ) -> None:
@@ -216,6 +213,7 @@ def test_random_policy_deterministic_and_does_not_read_outcomes(
     assert not matrix.visibility.acquired_measurement_ids
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_controller_falls_back_when_profiling_is_uneconomic(
     selection_data: tuple[HistoricalReplayMatrix, dict[str, object], list[dict[str, object]]],
 ) -> None:
@@ -259,6 +257,7 @@ def test_controller_falls_back_when_profiling_is_uneconomic(
     assert result.final_state.usage.physical_requests == 0
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_budget_exhaustion_is_distinct_stop_reason(
     selection_data: tuple[HistoricalReplayMatrix, dict[str, object], list[dict[str, object]]],
 ) -> None:
@@ -306,6 +305,7 @@ def test_budget_exhaustion_is_distinct_stop_reason(
     assert result.decision.used_fallback is True
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_planner_modes_and_policy_fingerprints(
     selection_data: tuple[HistoricalReplayMatrix, dict[str, object], list[dict[str, object]]],
 ) -> None:

@@ -44,10 +44,10 @@ from semanticflow.optimizer.m534_evaluation import (
     verify_durable_event_log,
     verify_replay_source_session,
 )
-from semanticflow.optimizer.m534_protocol import build_draft_experiment
 from semanticflow.optimizer.m534_review import (
     HumanJudgment,
 )
+from tests.committed_evidence import frozen_v3_draft_plan
 
 PREDICATES = {"w": ("p1",)}
 
@@ -366,6 +366,7 @@ def test_authoritative_evaluation_requires_validated_objects() -> None:
         evaluate_trusted_research({})
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_authoritative_offline_replay_entrypoint_accepts_validated_lineage() -> None:
     authority, trials, profile = _verified_historical_replay_fixture()
     trial = trials[0]
@@ -395,6 +396,7 @@ def test_authoritative_offline_replay_entrypoint_accepts_validated_lineage() -> 
     assert trusted_execution.rows[0]["record_id"] == trial.record_id
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_forged_self_consistent_replay_manifest_is_rejected() -> None:
     authority, trials, profile = _verified_historical_replay_fixture()
     trial = trials[0]
@@ -434,6 +436,7 @@ def test_forged_self_consistent_replay_manifest_is_rejected() -> None:
         )
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 @pytest.mark.parametrize(
     ("field", "replacement"),
     [
@@ -475,6 +478,7 @@ def test_replay_rows_must_exactly_match_verified_source_observations(field, repl
         )
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 @pytest.mark.parametrize(
     ("field", "replacement"),
     [
@@ -503,6 +507,7 @@ def test_source_request_plan_metadata_must_match_authorized_universe(
         verify_replay_source_session(session)
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 @pytest.mark.parametrize(
     "source_file",
     [
@@ -527,6 +532,7 @@ def test_arbitrary_authority_anchor_cannot_authorize_replay(tmp_path) -> None:
         verify_replay_source_session(M532_SESSION, authority_config=fake_authority)
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_verified_replay_authority_is_immutable_and_profile_tampering_is_rejected() -> None:
     authority, trials, profile = _verified_historical_replay_fixture()
     with pytest.raises(TypeError):
@@ -562,6 +568,7 @@ def test_verified_replay_authority_is_immutable_and_profile_tampering_is_rejecte
         )
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_replay_authority_verification_is_deterministic() -> None:
     first, _, _ = _verified_historical_replay_fixture()
     second = verify_replay_source_session(M532_SESSION)
@@ -705,7 +712,9 @@ def _verified_log_for_record(record: dict):
 
 @cache
 def _cached_provider_fixture(operator: str = "single"):
-    config, _, plan, _, _ = build_draft_experiment()
+    # The committed, manifest-pinned M5.3.4 v3 draft plan: identical rows to
+    # build_draft_experiment() without rebuilding them from historical sessions.
+    config, plan = frozen_v3_draft_plan()
     action = next(row for row in plan if row["physical_operator"] == operator)
     predicates = tuple(action["predicate_ids"])
     probabilities = {predicate: 0.75 for predicate in predicates}

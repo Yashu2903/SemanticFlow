@@ -67,6 +67,7 @@ def _rows(root: Path, name: str) -> list[dict[str, str]]:
     return list(csv.DictReader(io.StringIO((root / name).read_text("utf-8"))))
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_generation_reproduces_committed_output_byte_for_byte(generated) -> None:
     output, result = generated
     assert result["status"] == "COMPLETE"
@@ -76,6 +77,7 @@ def test_generation_reproduces_committed_output_byte_for_byte(generated) -> None
     assert set(_tree(output)) == EXPECTED_ARTIFACTS | {"artifact_integrity_manifest.json"}
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_reconciliation_and_history_are_recorded(generated) -> None:
     output, _ = generated
     provenance = _json(output, "source_provenance_manifest.json")
@@ -94,6 +96,7 @@ def test_reconciliation_and_history_are_recorded(generated) -> None:
     assert set(manifest["source_artifact_sha256"]) == set(source_hashes())
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_human_labels_are_never_presented_as_ground_truth(generated) -> None:
     output, _ = generated
     results = _json(output, "consolidated_results.json")
@@ -112,6 +115,7 @@ def test_human_labels_are_never_presented_as_ground_truth(generated) -> None:
     assert "not correctness" in results["interpretation"]["agreement_with_separate"]
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_tables_respect_record_units_and_coverage(generated) -> None:
     output, _ = generated
     policies = _rows(output, "tables/policy_comparison.csv")
@@ -128,6 +132,7 @@ def test_tables_respect_record_units_and_coverage(generated) -> None:
     assert coverage["unsupported_or_partial_comparisons"]
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_every_figure_has_a_table_view_and_no_record_identifiers(generated) -> None:
     output, _ = generated
     figures = sorted((output / "figures").glob("*.svg"))
@@ -141,6 +146,7 @@ def test_every_figure_has_a_table_view_and_no_record_identifiers(generated) -> N
             assert not RECORD_ID_PATTERN.search(path.read_text("utf-8")), path.name
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_regeneration_keeps_identical_output_and_refuses_different_content(offline) -> None:
     before = _tree(COMMITTED)
 
@@ -160,6 +166,7 @@ def test_regeneration_keeps_identical_output_and_refuses_different_content(offli
             generate(protected)
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_runner_verify_only(capsys) -> None:
     from experiments.milestone_5_5_6.run_consolidated_evaluation import main
 

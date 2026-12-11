@@ -95,6 +95,7 @@ def protocol(intake):
 # ---------------------------------------------------------------------------
 
 
+@pytest.mark.controlled_evidence("m536_coding_input_package")
 def test_source_package_matches_manifest_pins_zip_and_frozen_v3(intake) -> None:
     report = intake.package.report()
     assert report["original_zip"]["status"] == "VERIFIED_BYTE_IDENTICAL_TO_COPIES"

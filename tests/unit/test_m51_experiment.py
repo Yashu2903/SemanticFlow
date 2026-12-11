@@ -21,12 +21,8 @@ WORKLOADS = "configs/milestone_5_1/workloads.yaml"
 PROTOCOL = "configs/milestone_5_1/protocol.yaml"
 SCHEDULE = "configs/milestone_5_1/pilot_schedule.yaml"
 
-pytestmark = pytest.mark.research_artifacts(
-    "results/milestone_5/live_fusion_pilot_20261115_stage_b_approved/session.json",
-    "results/milestone_5_1/live_batching_pilot_stage_b/session.json",
-)
 
-
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_frozen_stage_b_is_reconciled_without_calls() -> None:
     audit = baseline_audit()
     assert audit["stage_b_decisions"] == 1230
@@ -47,6 +43,7 @@ def test_fresh_datasets_validate_and_have_frozen_partitions() -> None:
         }
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_pilot_counts_and_budget_are_exact() -> None:
     counts = pilot_request_counts(load_yaml(SCHEDULE))
     assert counts == {
@@ -66,6 +63,7 @@ def test_pilot_counts_and_budget_are_exact() -> None:
     )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_authorization_fails_closed_before_provider_import(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
@@ -106,6 +104,7 @@ def test_authorization_fails_closed_before_provider_import(
         )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_stage_b_diagnostics_reproduce_negative_result() -> None:
     report = diagnose_stage_b(
         "results/milestone_5/live_fusion_pilot_20261115_stage_b_approved",

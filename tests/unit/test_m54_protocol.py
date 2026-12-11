@@ -46,6 +46,7 @@ def test_wilson_upper_bound() -> None:
     assert wilson_upper(3, 1200) == pytest.approx(0.0073, abs=2e-4)
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_sample_size_is_derived_not_assumed() -> None:
     result = sample_size_assessment()
     assert result["unit_of_analysis"].startswith("record")
@@ -58,6 +59,7 @@ def test_sample_size_is_derived_not_assumed() -> None:
     assert any(not row["planned_design_sufficient"] for row in result["grid"])
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_planning_evidence_is_pinned(monkeypatch) -> None:
     monkeypatch.setattr(m54_protocol, "STAGE_D_AGREEMENT_SHA256", "0" * 64)
     with pytest.raises(EvidencePinError):
@@ -108,6 +110,7 @@ def records():
     return output
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_action_plan_covers_every_counterfactual_and_excludes_calibration(records) -> None:
     universe, plan = build_action_plan(
         records, (COHORT_REPRESENTATIVE, COHORT_STRESS), experiment_id="test"
@@ -126,6 +129,7 @@ def test_action_plan_covers_every_counterfactual_and_excludes_calibration(record
     assert set(batch_first.values()) == {True, False}
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_changed_cohort_recomputes_actions(records) -> None:
     _, full = build_action_plan(records, (COHORT_REPRESENTATIVE,), experiment_id="test")
     _, fewer = build_action_plan(records[1:], (COHORT_REPRESENTATIVE,), experiment_id="test")
@@ -134,6 +138,7 @@ def test_changed_cohort_recomputes_actions(records) -> None:
     assert not {row["action_id"] for row in pilot} & {row["action_id"] for row in full}
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_budget_sums_actions(records) -> None:
     _, plan = build_action_plan(records, (COHORT_REPRESENTATIVE,), experiment_id="test")
     budget = budget_forecast({"plan": plan}, records)

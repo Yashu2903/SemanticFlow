@@ -13,6 +13,7 @@ from semanticflow.optimizer.m533_analysis import generate
 from semanticflow.optimizer.m533_stability import SESSION, load_replay_trials, split_manifest
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_real_repeatability_evidence_reconstructs_and_generates_deterministically(
     tmp_path: Path,
 ) -> None:
@@ -96,6 +97,7 @@ def test_real_repeatability_evidence_reconstructs_and_generates_deterministicall
     }
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_custom_session_identity_is_isolated_and_v1_is_immutable(tmp_path: Path) -> None:
     copied_session = tmp_path / "isolated-session"
     shutil.copytree(SESSION, copied_session)

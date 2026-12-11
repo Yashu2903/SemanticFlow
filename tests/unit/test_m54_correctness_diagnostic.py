@@ -61,6 +61,7 @@ def prepared(tmp_path_factory: pytest.TempPathFactory) -> tuple[Path, dict, str]
     return output, result, before
 
 
+@pytest.mark.controlled_evidence("m54_calibration_adjudication", "m532_replay")
 def test_input_validation_and_blinding(prepared: tuple[Path, dict, str]) -> None:
     output, result, before = prepared
     _, validation = validate_adjudication(ROOT / DEFAULT_INPUT)
@@ -91,6 +92,7 @@ def test_input_validation_and_blinding(prepared: tuple[Path, dict, str]) -> None
     assert sum(len(row["predicates"]) for row in blinded["records"]) == 160
 
 
+@pytest.mark.controlled_evidence("m54_calibration_adjudication", "m532_replay")
 def test_plan_uses_frozen_identity_and_has_hard_caps(prepared: tuple[Path, dict, str]) -> None:
     output, result, _ = prepared
     config = json.loads((output / "frozen_configuration_manifest.json").read_text("utf-8"))
@@ -132,6 +134,7 @@ def mock_scored(prepared: tuple[Path, dict, str]) -> Iterator[Path]:
     yield output
 
 
+@pytest.mark.controlled_evidence("m54_calibration_adjudication", "m532_replay")
 def test_mock_end_to_end_keeps_short_circuit_and_scoring_auditable(
     mock_scored: Path,
 ) -> None:

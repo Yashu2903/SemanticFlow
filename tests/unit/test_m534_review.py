@@ -28,11 +28,19 @@ from semanticflow.optimizer.m534_review import (
     validate_review_item,
     validate_submissions,
 )
+from tests.committed_evidence import frozen_v3_historical_review_items
 
 
 @cache
 def _item():
-    return build_historical_review_items()[0][0]
+    # First item of the committed, manifest-pinned M5.3.4 v3 historical review sheet; identical to
+    # build_historical_review_items()[0][0] (see test_historical_review_items_match_committed_v3).
+    return frozen_v3_historical_review_items()[0]
+
+
+@pytest.mark.controlled_evidence("m532_replay")
+def test_historical_review_items_match_committed_v3() -> None:
+    assert tuple(build_historical_review_items()[0]) == frozen_v3_historical_review_items()
 
 
 def _submission(item, reviewer: str = "reviewer-a", judgment: str = "TRUE") -> dict:
@@ -120,7 +128,7 @@ def test_forged_content_hash_and_refingerprinted_text_still_fail_source_check() 
 
 
 def test_correct_content_from_another_dataset_cannot_change_source_identity() -> None:
-    items = build_historical_review_items()[0]
+    items = frozen_v3_historical_review_items()
     original = _item()
     other = next(item for item in items if item.dataset != original.dataset)
     hybrid = replace(

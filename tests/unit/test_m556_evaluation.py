@@ -151,6 +151,7 @@ def test_repeatability_measures_flips_per_record_predicate() -> None:
         evaluation.repeatability(trials[:2], rows)
 
 
+@pytest.mark.controlled_evidence("m5_historical_results")
 def test_m5_fusion_pilot_reconstructs_the_session_ledger() -> None:
     fusion = evaluation.m5_fusion_pilot()
     assert fusion["requests_reconstructed"] == fusion["http_attempts_recorded"] == 1230

@@ -38,6 +38,7 @@ def repeatability() -> tuple[dict, tuple, object, list[dict]]:
     return build_repeatability_experiment()
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_exact_disagreement_reconstruction(disagreements: list[dict[str, object]]) -> None:
     assert len(disagreements) == 8
     assert sum(bool(row["complete_query_disagreement"]) for row in disagreements) == 2
@@ -47,6 +48,7 @@ def test_exact_disagreement_reconstruction(disagreements: list[dict[str, object]
     )
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_predicate_and_query_aggregation_are_reconstructed(
     disagreements: list[dict[str, object]],
 ) -> None:
@@ -60,6 +62,7 @@ def test_predicate_and_query_aggregation_are_reconstructed(
         assert changed == row["disagreeing_predicates"]
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_all_disagreements_are_small_threshold_crossings(
     disagreements: list[dict[str, object]],
 ) -> None:
@@ -68,6 +71,7 @@ def test_all_disagreements_are_small_threshold_crossings(
     assert all(row["all_disagreements_within_0_10_of_threshold"] for row in rows)
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_review_packages_are_complete_and_blind(
     disagreements: list[dict[str, object]],
 ) -> None:
@@ -88,6 +92,7 @@ def test_incomplete_completed_review_is_rejected() -> None:
         HumanReviewDecision(record_id="x", review_status="REVIEWED")
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_review_rejects_unknown_record(disagreements: list[dict[str, object]]) -> None:
     with pytest.raises(ValueError, match="outside"):
         import_human_reviews(
@@ -96,6 +101,7 @@ def test_review_rejects_unknown_record(disagreements: list[dict[str, object]]) -
         )
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_ambiguous_human_judgment_is_not_forced_to_operator_error(
     disagreements: list[dict[str, object]],
 ) -> None:
@@ -115,6 +121,7 @@ def test_ambiguous_human_judgment_is_not_forced_to_operator_error(
     assert derived[0]["derived_classification"] == "both_acceptable_rubric_ambiguous"
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_human_classification_uses_judgment_not_separate_as_truth(
     disagreements: list[dict[str, object]],
 ) -> None:
@@ -138,6 +145,7 @@ def test_human_classification_uses_judgment_not_separate_as_truth(
     assert derived[0]["derived_classification"] == "separate_correct_batch_incorrect"
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_repeatability_sample_is_unique_and_stratified() -> None:
     sample = select_repeatability_sample()
     assert len(sample) == len({row.record_id for row in sample}) == 32
@@ -149,6 +157,7 @@ def test_repeatability_sample_is_unique_and_stratified() -> None:
     }
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_repeatability_plan_counts_and_exact_operator_pairing(repeatability: tuple) -> None:
     config, sample, universe, plan = repeatability
     assert len(sample) == 32
@@ -164,6 +173,7 @@ def test_repeatability_plan_counts_and_exact_operator_pairing(repeatability: tup
     )
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_execution_order_is_counterbalanced(repeatability: tuple) -> None:
     _, _, _, plan = repeatability
     first_roles = defaultdict(set)
@@ -173,6 +183,7 @@ def test_execution_order_is_counterbalanced(repeatability: tuple) -> None:
     assert all(roles == {"repeat_batch", "repeat_separate"} for roles in first_roles.values())
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_repeatability_fingerprints_are_deterministic(repeatability: tuple) -> None:
     config, _, universe, _ = repeatability
     second = build_repeatability_experiment()
@@ -180,12 +191,14 @@ def test_repeatability_fingerprints_are_deterministic(repeatability: tuple) -> N
     assert universe.universe_fingerprint == second[2].universe_fingerprint
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_cost_forecast_and_reservations_fit_hard_cap(repeatability: tuple) -> None:
     config, _, _, plan = repeatability
     assert config["forecast_token_priced_cost_usd"] < config["default_hard_cost_usd"]
     assert sum(row["maximum_reserved_cost_usd"] for row in plan) <= config["default_hard_cost_usd"]
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_dry_run_never_constructs_provider(tmp_path: Path) -> None:
     called = False
 
@@ -205,6 +218,7 @@ def test_dry_run_never_constructs_provider(tmp_path: Path) -> None:
     assert not (tmp_path / "execution_events.jsonl").exists()
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_paid_scope_mismatch_fails_before_provider_initialization(tmp_path: Path) -> None:
     config, _, _, _ = build_repeatability_experiment()
     called = False
@@ -238,6 +252,7 @@ def test_paid_scope_mismatch_fails_before_provider_initialization(tmp_path: Path
     assert not called
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_historical_false_negatives_are_unique_and_compatible() -> None:
     rows = historical_false_negatives()
     assert len(rows) == len({row["record_id"] for row in rows}) == 2
@@ -251,6 +266,7 @@ def test_risk_score_uses_only_visible_screen_and_cost() -> None:
     assert risk_score(0.5, 0.001) > risk_score(0.5, 0.002)
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_risk_policy_comparison_is_reproducible() -> None:
     first = compare_false_negative_policies()
     second = compare_false_negative_policies()
@@ -278,6 +294,7 @@ def test_independent_candidates_exclude_all_m531_identities() -> None:
     }
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_targeted_validation_scope_is_frozen_and_separates_tracks() -> None:
     config, universe, plan = build_targeted_validation_experiment()
     assert config["selected_records"] == 300
@@ -300,6 +317,7 @@ def test_zero_event_interval_does_not_claim_zero_risk() -> None:
     assert 0.01 < high < 0.02
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_dry_run_artifact_manifest_is_consistent(tmp_path: Path) -> None:
     result = prepare_repeatability_dry_run(tmp_path)
     manifest = json.loads((tmp_path / "artifact_integrity_manifest.json").read_text("utf-8"))
@@ -307,6 +325,7 @@ def test_dry_run_artifact_manifest_is_consistent(tmp_path: Path) -> None:
     assert "request_plan.csv" in manifest["artifacts"]
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_offline_generation_preserves_historical_evidence(tmp_path: Path) -> None:
     source = M531_SESSION / "execution_events.jsonl"
     before = file_hash(source)

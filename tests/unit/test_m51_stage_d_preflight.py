@@ -29,12 +29,6 @@ from semanticflow.optimizer.m51_stage_d_preflight import (
     validate_stage_d_launch,
 )
 
-pytestmark = pytest.mark.research_artifacts(
-    "results/milestone_5_1/selection_stage_results/frozen_strategy_selections.json",
-    "results/milestone_5_1/selection_stage_results/stage_d_execution_schedule.json",
-    "results/milestone_5_1/selection_stage_results/stage_d_authorization_manifest.json",
-)
-
 
 @pytest.fixture(scope="module")
 def evidence() -> dict:
@@ -57,6 +51,7 @@ def _authorized_manifest(
     return {**scope, "scope_fingerprint": canonical_hash(scope), "paid_calls_authorized": True}
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_all_nine_frozen_selections_and_primary_batch(evidence) -> None:
     validation, mapping = validate_frozen_plans(
         evidence["catalog"], evidence["selections"], evidence["config"]
@@ -71,6 +66,7 @@ def test_all_nine_frozen_selections_and_primary_batch(evidence) -> None:
     assert len(primary["question_names"][0]) == 3
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_plan_hash_changes_with_relevant_execution_configuration(evidence) -> None:
     plan = next(row for row in evidence["catalog"] if row["plan_id"] == PRIMARY_PLAN_ID)
     broken = copy.deepcopy(plan)
@@ -81,6 +77,7 @@ def test_plan_hash_changes_with_relevant_execution_configuration(evidence) -> No
     assert canonical_hash(_plan_execution_payload(broken)) != PRIMARY_PLAN_FINGERPRINT
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_actual_schedule_is_6000_singles_and_4800_batches(evidence) -> None:
     reconciliation, purpose, coverage, primary = reconcile_schedule(
         evidence["schedule"],
@@ -101,6 +98,7 @@ def test_actual_schedule_is_6000_singles_and_4800_batches(evidence) -> None:
     assert len(primary) == 4
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_all_scheduled_operator_arms_rebuild_against_frozen_contract(evidence) -> None:
     operators = {}
     for row in evidence["schedule"]["physical_requests"]:
@@ -117,6 +115,7 @@ def test_all_scheduled_operator_arms_rebuild_against_frozen_contract(evidence) -
         _validate_operator(row, operator)
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_strategy_aliases_are_not_duplicate_paid_requests(evidence) -> None:
     reconciliation, _, _, _ = reconcile_schedule(
         evidence["schedule"],
@@ -130,6 +129,7 @@ def test_strategy_aliases_are_not_duplicate_paid_requests(evidence) -> None:
     assert reconciliation["strategy_aliases_maximum"] == 49600
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_reduced_primary_option_is_separate_and_complete(evidence) -> None:
     _, _, _, primary = reconcile_schedule(
         evidence["schedule"],
@@ -148,6 +148,7 @@ def test_reduced_primary_option_is_separate_and_complete(evidence) -> None:
     assert reduced_schedule["schedule_fingerprint"] != evidence["schedule"]["schedule_fingerprint"]
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_evaluation_partition_metadata_is_disjoint_without_outcomes(evidence) -> None:
     report = validate_partition_integrity(evidence["config"], evidence["schedule"])
     assert report["valid"], report["errors"]
@@ -157,6 +158,7 @@ def test_evaluation_partition_metadata_is_disjoint_without_outcomes(evidence) ->
     assert report["held_out_inference_outcomes_accessed"] is False
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_full_budget_reconciles_exactly(evidence) -> None:
     budget = build_budget(evidence["schedule"], evidence["config"])
     assert budget["unique_physical_requests"] == 10800
@@ -176,6 +178,7 @@ def test_full_budget_reconciles_exactly(evidence) -> None:
     )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_launch_gate_accepts_only_countersigned_exact_scope(evidence, tmp_path) -> None:
     output = tmp_path / "stage_d"
     manifest = _authorized_manifest(evidence, str(output))
@@ -191,6 +194,7 @@ def test_launch_gate_accepts_only_countersigned_exact_scope(evidence, tmp_path) 
     assert sys.modules.get("semanticflow.providers.jev") is provider_module_before
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 @pytest.mark.parametrize("authorization", [None, "wrong authorization"])
 def test_launch_gate_rejects_missing_or_wrong_authorization(
     evidence, tmp_path, authorization
@@ -208,6 +212,7 @@ def test_launch_gate_rejects_missing_or_wrong_authorization(
         )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_launch_gate_rejects_unsigned_manifest(evidence, tmp_path) -> None:
     output = tmp_path / "stage_d"
     manifest = _authorized_manifest(evidence, str(output))
@@ -223,6 +228,7 @@ def test_launch_gate_rejects_unsigned_manifest(evidence, tmp_path) -> None:
         )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_launch_gate_rejects_changed_schedule_prompt_and_attempt_budget(evidence, tmp_path) -> None:
     output = tmp_path / "stage_d"
     manifest = _authorized_manifest(evidence, str(output))
@@ -250,6 +256,7 @@ def test_launch_gate_rejects_changed_schedule_prompt_and_attempt_budget(evidence
         )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_launch_gate_rejects_changed_plan_and_dataset_fingerprint(evidence, tmp_path) -> None:
     output = tmp_path / "stage_d"
     manifest = _authorized_manifest(evidence, str(output))
@@ -286,6 +293,7 @@ def test_launch_gate_rejects_changed_plan_and_dataset_fingerprint(evidence, tmp_
         )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_launch_gate_rejects_alias_conflict_and_existing_output(evidence, tmp_path) -> None:
     output = tmp_path / "stage_d"
     manifest = _authorized_manifest(evidence, str(output))
@@ -317,6 +325,7 @@ def test_launch_gate_rejects_alias_conflict_and_existing_output(evidence, tmp_pa
         )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_smoke_requests_are_frozen_members_for_all_batch_sizes(evidence) -> None:
     smoke = _smoke_request_ids(evidence["schedule"])
     scheduled = {row["request_id"] for row in evidence["schedule"]["physical_requests"]}

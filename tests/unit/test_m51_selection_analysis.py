@@ -12,11 +12,8 @@ from semanticflow.optimizer.m51_selection_analysis import (
     replay_plan,
 )
 
-pytestmark = pytest.mark.research_artifacts(
-    "results/milestone_5_1/selection_stage_results/live_session_manifest.json",
-)
 
-
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_live_evidence_reconciles_exactly() -> None:
     evidence = load_evidence()
     rows = evidence["normalized"]
@@ -64,6 +61,7 @@ def test_quality_gate_passes_supported_perfect_candidate() -> None:
     assert quality_status(metrics, gate)["eligible"]
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_every_catalog_plan_is_replayable() -> None:
     evidence = load_evidence()
     records = sorted(
@@ -78,6 +76,7 @@ def test_every_catalog_plan_is_replayable() -> None:
     assert all(replay_plan(plan, records, evidence["lookup"])["requests"] > 0 for plan in plans)
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_complete_analysis_is_nonoverwriting_and_stage_d_offline(tmp_path) -> None:
     output = tmp_path / "selection"
     result = analyze(output)

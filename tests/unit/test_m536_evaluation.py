@@ -30,6 +30,7 @@ from semanticflow.optimizer.m536_evaluation import (
     run_analysis,
     scenario_review,
 )
+from tests.committed_evidence import committed_m536_headline
 
 UNRESOLVED_RECORD = "banking77_queries:b9fd85c3074e70e2db58e0ac"
 
@@ -49,6 +50,7 @@ def evidence(analysis):
     return analysis["evidence"]
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_scenarios_exclude_approved_labels_until_approvals_exist(analysis) -> None:
     ids = [e["scenario"].scenario_id for e in analysis["evaluations"]]
     assert ids == [
@@ -69,11 +71,13 @@ def test_scenarios_exclude_approved_labels_until_approvals_exist(analysis) -> No
         assert all(judgments[item] == value for item in changed)
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_provisional_labels_cannot_enter_the_approved_scenario(analysis) -> None:
     with pytest.raises(TypeError, match="TrustedGoldLabels"):
         approved_judgments({"record": {"predicate": "TRUE"}}, analysis["intake"].labels)
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_combined_query_truth_coverage_is_recomputed(analysis) -> None:
     coverage = analysis["by_id"]["combined_provisional"]["coverage"]
     full = coverage["record_level"]["m532_full_cohort"]
@@ -88,6 +92,7 @@ def test_combined_query_truth_coverage_is_recomputed(analysis) -> None:
     assert (predicate["binary_items"], predicate["non_binary_items"]) == (35, 5)
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_ambiguous_is_never_silently_false(analysis) -> None:
     truths = analysis["by_id"]["combined_provisional"]["truths"]
     assert truths[UNRESOLVED_RECORD] == QueryTruth.UNRESOLVED
@@ -96,6 +101,7 @@ def test_ambiguous_is_never_silently_false(analysis) -> None:
     assert unresolved and not any(o.scorable for o in unresolved)
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_unlabelled_items_leave_queries_unresolved_unless_false(intake, evidence) -> None:
     combined = {
         label.review_item_id: label.selected_final_judgment
@@ -119,6 +125,7 @@ def test_unlabelled_items_leave_queries_unresolved_unless_false(intake, evidence
     assert result["coverage"]["predicate_level"]["unlabelled_items"] == 1
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_card_interpretation_changes_predicates_but_not_query_truth(analysis) -> None:
     combined = analysis["by_id"]["combined_provisional"]
     for scenario_id in ("card_broad_reading_true", "card_rubric_ambiguity"):
@@ -132,12 +139,14 @@ def test_card_interpretation_changes_predicates_but_not_query_truth(analysis) ->
     )
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_reviewer_1_scenario_reproduces_frozen_m535(analysis) -> None:
     assert analysis["m535"]["status"] == "REPRODUCED"
     assert analysis["m535"]["discrepancies"] == []
     assert reconcile_with_m535(analysis["by_id"]["reviewer_1"])["comparisons"] > 200
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_cohorts_are_never_mixed_in_paired_comparisons(analysis) -> None:
     for evaluation in analysis["evaluations"]:
         for row in evaluation["paired_comparisons"]:
@@ -151,6 +160,7 @@ def test_cohorts_are_never_mixed_in_paired_comparisons(analysis) -> None:
                 assert row["paired_independent_records"] <= 10
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_incorrect_policy_joins_are_rejected(intake, evidence) -> None:
     review = intake.reviewer_1.as_review("TEST")
     rows = list(evidence.m533_rows)
@@ -164,6 +174,7 @@ def test_incorrect_policy_joins_are_rejected(intake, evidence) -> None:
         join_m533_rows([rows[0], *rows], evidence.trials, review)
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_inconsistent_repetitions_are_rejected(intake, evidence) -> None:
     review = intake.reviewer_1.as_review("TEST")
     rows = list(evidence.m533_rows)
@@ -231,6 +242,7 @@ def test_record_intervals_need_enough_independent_records() -> None:
     assert result["interval_status"].startswith("NOT_REPORTED")
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_single_decision_sensitivity_covers_every_disputed_item(analysis) -> None:
     rows = analysis["single"]
     assert {row["review_item_id"] for row in rows} == {
@@ -240,6 +252,7 @@ def test_single_decision_sensitivity_covers_every_disputed_item(analysis) -> Non
     assert all(row["scenario_judgment"] != row["selected_judgment"] for row in rows)
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_completion_bounds_enumerate_every_binary_completion(analysis, intake, evidence) -> None:
     combined = next(b for b in analysis["bounds"] if b["scenario"] == "combined_provisional")
     uncertain = sorted(
@@ -261,6 +274,7 @@ def test_completion_bounds_enumerate_every_binary_completion(analysis, intake, e
     assert small["completions_enumerated"] == 4
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_conclusions_change_with_reviewer_choice_and_are_reported(analysis) -> None:
     robustness = analysis["robustness"]
     assert "m532_separate_vs_batch_net" in robustness["non_robust_conclusions"]
@@ -272,8 +286,16 @@ def test_conclusions_change_with_reviewer_choice_and_are_reported(analysis) -> N
     assert reversals["m532_separate_vs_batch_net"]["minimum_reversals"] == 2
 
 
-def test_robustness_logic_on_synthetic_headlines(analysis) -> None:
-    base = analysis["by_id"]["combined_provisional"]["headline"]
+@pytest.mark.controlled_evidence("m532_replay")
+def test_committed_headline_matches_live_analysis(analysis) -> None:
+    live = analysis["by_id"]["combined_provisional"]["headline"]
+    assert committed_m536_headline("combined_provisional") == live
+
+
+def test_robustness_logic_on_synthetic_headlines() -> None:
+    # Committed M5.3.6 headline (manifest-verified); equal to the live analysis headline per
+    # test_committed_headline_matches_live_analysis in the controlled workflow.
+    base = committed_m536_headline("combined_provisional")
     same = [
         {"scenario": LabelScenario(name, "T", "t", "", {}), "headline": base}
         for name in ("reviewer_1", "reviewer_2", "combined_provisional")
@@ -289,6 +311,7 @@ def test_robustness_logic_on_synthetic_headlines(analysis) -> None:
     assert conclusions(flipped)["m532_separate_vs_batch_net"] == "NEGATIVE"
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_scenario_review_never_marks_labels_approved(analysis, intake) -> None:
     for evaluation in analysis["evaluations"]:
         review = scenario_review(intake, evaluation["scenario"])

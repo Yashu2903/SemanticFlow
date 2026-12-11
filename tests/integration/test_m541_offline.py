@@ -88,6 +88,7 @@ def _without_scope_count(document: dict) -> tuple[dict, int]:
     return document, count
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_generation_reproduces_committed_v2_byte_for_byte(generated) -> None:
     output, result = generated
     assert result["status"] == "COMPLETE"
@@ -122,6 +123,7 @@ def test_generation_reproduces_committed_v2_byte_for_byte(generated) -> None:
         assert old_manifest == new_manifest
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_v1_is_preserved_and_reused_by_pinned_hash(generated) -> None:
     output, _ = generated
     assert (
@@ -139,6 +141,7 @@ def test_v1_is_preserved_and_reused_by_pinned_hash(generated) -> None:
     assert integrity["independence_qualifications"]["frozen"] is False
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_statistical_conclusions_are_not_overstated(generated) -> None:
     output, _ = generated
     analysis = _json(output, "paired_noninferiority_power_analysis.json")
@@ -162,6 +165,7 @@ def test_statistical_conclusions_are_not_overstated(generated) -> None:
     assert protocol["status"] == "DRAFT_NOT_FROZEN_NOT_AUTHORIZED"
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_artifacts_contain_no_holdout_text(generated) -> None:
     output, _ = generated
     records = read_holdout_snapshot(ROOT / V1_SNAPSHOT)
@@ -181,6 +185,7 @@ def test_generation_refuses_the_v1_location(offline) -> None:
         generate_v2(V1_OUTPUT)
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_verify_only_reports_an_incomplete_copy(tmp_path: Path) -> None:
     copy = tmp_path / "v2_copy"
     shutil.copytree(ROOT / DEFAULT_OUTPUT, copy)
@@ -191,6 +196,7 @@ def test_verify_only_reports_an_incomplete_copy(tmp_path: Path) -> None:
     assert verify_v2(copy)["status"] == "INCOMPLETE"
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_runner_verify_only(capsys) -> None:
     from experiments.milestone_5_4.run_m541_validation import main
 

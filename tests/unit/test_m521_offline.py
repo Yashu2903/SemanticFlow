@@ -24,12 +24,6 @@ from semanticflow.optimizer.m521_controller import M521ControllerConfig, M521Opt
 from semanticflow.optimizer.m521_error_budget import legacy_requirements
 from semanticflow.optimizer.m521_offline import generate
 
-pytestmark = pytest.mark.research_artifacts(
-    "results/milestone_5_1/selection_stage_results/frozen_strategy_selections.json",
-    "results/milestone_5_1/stage_d_live/session.json",
-    "results/milestone_5_2/offline_development/artifact_integrity_manifest.json",
-)
-
 
 def tree_hash(root: Path) -> str:
     digest = hashlib.sha256()
@@ -39,6 +33,7 @@ def tree_hash(root: Path) -> str:
     return digest.hexdigest()
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_offline_generation_is_idempotent_and_provider_free(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
@@ -60,6 +55,7 @@ def test_offline_generation_is_idempotent_and_provider_free(
     assert manifest["historical_integrity"]["historical_measurements_modified"] is False
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_required_outputs_are_present(tmp_path: Path) -> None:
     output = tmp_path / "results"
     docs = tmp_path / "docs"
@@ -71,6 +67,7 @@ def test_required_outputs_are_present(tmp_path: Path) -> None:
     assert banking["feasibility_decision"] == "fallback_before_spend"
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_feasibility_controller_stops_before_first_acquisition() -> None:
     matrix = HistoricalReplayMatrix.selection()
     normalized = load_evidence()["normalized"]
@@ -132,6 +129,7 @@ def test_feasibility_controller_stops_before_first_acquisition() -> None:
     assert matrix.visibility.acquired_measurement_ids == set()
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_horizons_are_matched_and_quality_inadmissible_savings_excluded(
     tmp_path: Path,
 ) -> None:

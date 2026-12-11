@@ -35,6 +35,7 @@ def test_representative_selection_is_disjoint_from_targeted_ranking() -> None:
     assert all(row["selection_score"] == 0 for row in rows if row["record_id"] in representative)
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_frozen_draft_retains_scope_but_reports_registry_blocker() -> None:
     config, universe, plan, selected, overlap = build_draft_experiment()
     assert len(selected) == 300
@@ -446,6 +447,7 @@ def test_snapshot_restore_rejects_inconsistent_aggregates_and_migrates_v2() -> N
     assert restored.attempts == 2
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_reviewer_distribution_excludes_restricted_provenance(tmp_path) -> None:
     item = build_historical_review_items()[0][0]
     write_blinded_review_artifacts(

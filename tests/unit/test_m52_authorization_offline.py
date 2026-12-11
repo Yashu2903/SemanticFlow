@@ -90,10 +90,7 @@ def tree_hash(root: Path) -> str:
     return digest.hexdigest()
 
 
-@pytest.mark.research_artifacts(
-    "results/milestone_5_1/selection_stage_results/frozen_strategy_selections.json",
-    "results/milestone_5_1/stage_d_live/session.json",
-)
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_offline_generation_is_idempotent_and_provider_free(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:

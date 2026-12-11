@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import pytest
+
 from semanticflow.optimizer.m533_stability import (
     ActionObservation,
     DevelopmentProfile,
@@ -157,6 +159,7 @@ def test_directional_correctness_cells_and_structural_bound() -> None:
     )
 
 
+@pytest.mark.controlled_evidence("m532_replay")
 def test_frozen_replay_on_historical_evidence_reproduces_pins() -> None:
     from semanticflow.optimizer.m541_evidence import policy_disagreement_evidence
 

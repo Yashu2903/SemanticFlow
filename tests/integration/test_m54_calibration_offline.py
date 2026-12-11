@@ -89,6 +89,7 @@ def _workbooks(root: Path) -> dict[tuple[str, str], bytes]:
     }
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_generation_reproduces_committed_output_byte_for_byte(generated) -> None:
     output, result = generated
     assert result["status"] == "COMPLETE"
@@ -116,6 +117,7 @@ def test_generation_reproduces_committed_output_byte_for_byte(generated) -> None
         assert old_manifest == new_manifest
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_closed_outputs_and_history_are_verified_and_unchanged(generated) -> None:
     output, _ = generated
     assert verify_v2(V2_OUTPUT)["status"] == "PASS"
@@ -130,6 +132,7 @@ def test_closed_outputs_and_history_are_verified_and_unchanged(generated) -> Non
     assert manifest["rubric_frozen"] is False and manifest["option_selected"] is None
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_workbooks_hold_only_calibration_records_and_are_blinded(generated, holdout) -> None:
     output, _ = generated
     provenance = _json(output, "calibration_provenance_manifest.json")["variants"]
@@ -161,6 +164,7 @@ def _windows(records) -> dict[str, str]:
     return output
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_no_representative_pilot_or_stress_text_is_disclosed(generated, holdout) -> None:
     output, _ = generated
     windows = _windows([r for r in holdout if r.cohort != COHORT_CALIBRATION])
@@ -187,6 +191,7 @@ def test_no_representative_pilot_or_stress_text_is_disclosed(generated, holdout)
             assert not hits, relative
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_revised_candidate_replaces_only_overlapping_records(generated, holdout) -> None:
     output, _ = generated
     variant = _json(output, "calibration_provenance_manifest.json")["variants"][
@@ -211,6 +216,7 @@ def test_revised_candidate_replaces_only_overlapping_records(generated, holdout)
         assert all(workload["sampler_reproduction_checks"].values())
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_variant_a_reproduces_the_v1_calibration_items(generated) -> None:
     output, _ = generated
     import csv
@@ -256,6 +262,7 @@ def _fill(blank: bytes, judgment: str, reviewer: str) -> bytes:
     return output.getvalue()
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_intake_runner_round_trip_on_published_blanks(tmp_path: Path, capsys) -> None:
     from experiments.milestone_5_4.run_m542_calibration_intake import main
 
@@ -309,6 +316,7 @@ def test_intake_runner_round_trip_on_published_blanks(tmp_path: Path, capsys) ->
     assert _tree(COMMITTED) == before
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_regeneration_keeps_identical_output_and_refuses_different_content(offline) -> None:
     before = _tree(COMMITTED)
     # Identical content is kept; content that differs (for example because the repository's
@@ -336,6 +344,7 @@ def test_regeneration_keeps_identical_output_and_refuses_different_content(offli
     assert not staging.exists() or not any(staging.iterdir())
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_runner_verify_only(capsys) -> None:
     from experiments.milestone_5_4.run_m542_preparation import main
 

@@ -25,11 +25,6 @@ from semanticflow.optimizer.m51_stage_c_analysis import (
 
 ROOT = Path("results/milestone_5_1/live_batching_pilot_stage_b")
 
-pytestmark = pytest.mark.research_artifacts(
-    "results/milestone_5_1/stage_a_preflight/stage_b_authorization_proposal_final.json",
-    "results/milestone_5_1/live_batching_pilot_stage_b/session.json",
-)
-
 
 @pytest.fixture(scope="module")
 def evidence() -> dict[str, object]:
@@ -55,6 +50,7 @@ def evidence() -> dict[str, object]:
     }
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_complete_request_and_named_question_reconciliation(evidence: dict[str, object]) -> None:
     rows = evidence["rows"]
     assert isinstance(rows, list)
@@ -64,6 +60,7 @@ def test_complete_request_and_named_question_reconciliation(evidence: dict[str, 
     assert len({row["request_id"] for row in rows}) == 810
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_token_cost_arithmetic_and_categories(evidence: dict[str, object]) -> None:
     rows = evidence["rows"]
     assert isinstance(rows, list)
@@ -97,6 +94,7 @@ def test_token_cost_arithmetic_and_categories(evidence: dict[str, object]) -> No
     }
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_paired_alignment_and_sample_distinction(evidence: dict[str, object]) -> None:
     comparisons, _, _, _ = evidence["comparisons"]
     assert len(comparisons) == 15
@@ -111,6 +109,7 @@ def test_paired_alignment_and_sample_distinction(evidence: dict[str, object]) ->
     )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_early_reject_replay_and_batch_size_grouping(evidence: dict[str, object]) -> None:
     comparisons, _, _, _ = evidence["comparisons"]
     multi = [row for row in comparisons if row["execution_mode"] == "multi_decision"]
@@ -126,6 +125,7 @@ def test_early_reject_replay_and_batch_size_grouping(evidence: dict[str, object]
     assert all(row["batch_requests"] == 90 for row in representative)
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_missing_reference_is_not_zero_disagreement(evidence: dict[str, object]) -> None:
     rows = copy.deepcopy(evidence["rows"])
     assert isinstance(rows, list)
@@ -171,6 +171,7 @@ def test_zero_positive_metrics_and_false_error_counts() -> None:
     assert "undefined_recall" in decision["reasons"]
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_query_metrics_and_quality_gate_fail_closed(evidence: dict[str, object]) -> None:
     _, _, _, query = evidence["comparisons"]
     assert query
@@ -189,6 +190,7 @@ def test_query_metrics_and_quality_gate_fail_closed(evidence: dict[str, object])
     assert not quality["summary"]["batching_or_hybrid_candidate_qualified"]
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_hybrid_replay_missing_plans_and_prediction_regret(evidence: dict[str, object]) -> None:
     plans, summary, predictions = evidence["plans"]
     assert plans
@@ -203,6 +205,7 @@ def test_hybrid_replay_missing_plans_and_prediction_regret(evidence: dict[str, o
     )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_profiling_accounting_break_even_and_no_double_charge(evidence: dict[str, object]) -> None:
     _, summary, _ = evidence["plans"]
     rows, accounting = build_profiling_economics(
@@ -223,6 +226,7 @@ def test_profiling_accounting_break_even_and_no_double_charge(evidence: dict[str
     assert all(row["break_even_reuse_count"] is not None for row in positive)
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_integrity_fingerprints_and_held_out_guard(evidence: dict[str, object]) -> None:
     audit = build_integrity_audit(
         root=ROOT,
@@ -246,6 +250,7 @@ def test_integrity_fingerprints_and_held_out_guard(evidence: dict[str, object]) 
     assert audit["physical_plan_integrity"]["status"] == "not_available"
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_readiness_requires_selection_not_stage_d(evidence: dict[str, object]) -> None:
     _, _, _, query = evidence["comparisons"]
     plans, _, _ = evidence["plans"]
@@ -268,6 +273,7 @@ def test_readiness_requires_selection_not_stage_d(evidence: dict[str, object]) -
     assert not readiness["experimental_validity"]["leakage_free_adaptive_trajectory_available"]
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_analysis_never_imports_provider(evidence: dict[str, object]) -> None:
     analysis_source = Path(
         "src/semanticflow/optimizer/m51_stage_c_analysis.py"
@@ -278,6 +284,7 @@ def test_analysis_never_imports_provider(evidence: dict[str, object]) -> None:
     assert math.isclose(token_cost(1_000_000), 0.042)
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_non_overwriting_artifact_generation(tmp_path: Path) -> None:
     output = tmp_path / "analysis"
     report = tmp_path / "report.md"

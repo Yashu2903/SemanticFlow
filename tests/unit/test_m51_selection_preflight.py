@@ -24,11 +24,6 @@ from semanticflow.optimizer.m51_selection_preflight import (
     validate_selection_launch,
 )
 
-pytestmark = pytest.mark.research_artifacts(
-    "results/milestone_5_1/live_batching_pilot_stage_b/session.json",
-    "results/milestone_5_1/stage_c_detailed_analysis/plan_ranking_analysis.json",
-)
-
 
 @pytest.fixture(scope="module")
 def config():
@@ -43,6 +38,7 @@ def matrix(config):
     return schedule, catalog, requirements
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_all_nine_workloads_and_eighteen_predicates(config) -> None:
     inventory = build_inventory(config)
     assert len(inventory) == 9
@@ -127,6 +123,7 @@ def test_missing_group_is_unsupported(matrix) -> None:
     assert any(row["evidence_status"] == "unsupported" for row in requirements)
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_quality_feasibility_preserves_sparse_and_missing_support(config) -> None:
     result = quality_feasibility(config)
     assert result["quality_gate"]["minimum_records"] == 40
@@ -148,6 +145,7 @@ def test_canonical_hash_ignores_mapping_order() -> None:
     assert canonical_hash({"a": 1, "b": 2}) == canonical_hash({"b": 2, "a": 1})
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_launch_gate_rejects_no_authorization(config, matrix, tmp_path) -> None:
     schedule, _, _ = matrix
     manifest = {
@@ -165,6 +163,7 @@ def test_launch_gate_rejects_no_authorization(config, matrix, tmp_path) -> None:
         )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_launch_gate_rejects_fingerprint_mismatch(config, matrix, tmp_path) -> None:
     schedule, _, _ = matrix
     manifest = {
@@ -182,6 +181,7 @@ def test_launch_gate_rejects_fingerprint_mismatch(config, matrix, tmp_path) -> N
         )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_launch_gate_rejects_output_conflict(config, matrix, tmp_path) -> None:
     schedule, _, _ = matrix
     output = tmp_path / "live"
@@ -201,6 +201,7 @@ def test_launch_gate_rejects_output_conflict(config, matrix, tmp_path) -> None:
         )
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_generate_is_non_overwriting_and_offline(tmp_path) -> None:
     output = tmp_path / "preflight"
     summary = generate(output)

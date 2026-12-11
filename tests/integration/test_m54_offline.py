@@ -80,6 +80,7 @@ def _csv(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(handle))
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_generation_is_offline_and_draft(generated) -> None:
     output, result = generated
     assert result["status"] == "COMPLETE"
@@ -106,6 +107,7 @@ def _lf(data: bytes) -> bytes:
     return data.replace(bytes((13, 10)), bytes((10,)))
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_regeneration_is_byte_identical_and_matches_committed(generated, tmp_path) -> None:
     output, _ = generated
     second = tmp_path / "second"
@@ -136,6 +138,7 @@ def test_regeneration_is_byte_identical_and_matches_committed(generated, tmp_pat
     assert new_audit["files_scanned"] >= old_audit["files_scanned"]
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_regeneration_cannot_replace_the_frozen_v1_directory(offline) -> None:
     committed = ROOT / DEFAULT_OUTPUT
     before = _tree(committed)
@@ -149,6 +152,7 @@ def test_regeneration_cannot_replace_the_frozen_v1_directory(offline) -> None:
     assert not (committed.parent / ".staging").exists()
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_existing_300_are_not_reclassified_as_independent(generated) -> None:
     output, result = generated
     rows = _csv(output / "existing_cohort_independence.csv")
@@ -162,6 +166,7 @@ def test_existing_300_are_not_reclassified_as_independent(generated) -> None:
     assert stage_b and all(row["qualification"] == "CONFIRMED_EXPOSED" for row in stage_b)
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_holdout_is_disjoint_from_history_and_cohorts_are_separate(generated) -> None:
     output, _ = generated
     holdout = _csv(output / "candidate_holdout_manifest.csv")
@@ -187,6 +192,7 @@ def test_holdout_is_disjoint_from_history_and_cohorts_are_separate(generated) ->
     assert not any("model" in column or "probability" in column for column in sheet[0])
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_exposure_scan_is_complete(generated) -> None:
     output, _ = generated
     audit = json.loads((output / "historical_exposure_audit.json").read_text("utf-8"))
@@ -195,6 +201,7 @@ def test_exposure_scan_is_complete(generated) -> None:
     assert audit["files_scanned"] > 1000
 
 
+@pytest.mark.controlled_evidence("complete_corpus")
 def test_holdout_snapshot_cannot_be_silently_replaced(offline, tmp_path) -> None:
     prep = run_preparation()
     records = prep["records"][:5]

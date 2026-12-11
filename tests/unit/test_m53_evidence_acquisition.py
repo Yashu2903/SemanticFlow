@@ -25,12 +25,6 @@ from semanticflow.optimizer.m53_policies import (
 )
 from semanticflow.optimizer.m53_replay import replay_conditional, replay_end_to_end
 
-pytestmark = pytest.mark.research_artifacts(
-    "results/milestone_5_1/final_research_audit/per_request_expenditure.csv",
-    "results/milestone_5_1/stage_d_live_v3/session.json",
-    "results/milestone_5_2_3/live_pilot_a_repaired_session_01/representative_measurements.csv",
-)
-
 
 def _record(
     record_id: str,
@@ -77,6 +71,7 @@ def _tree_hash(root: Path) -> str:
     return digest.hexdigest()
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_real_evidence_loading_and_exact_group_compatibility() -> None:
     records = load_stage_d_evidence()
     assert len(records) == 1200
@@ -93,6 +88,7 @@ def test_real_evidence_loading_and_exact_group_compatibility() -> None:
     assert sum(record.full_usage.requests for record in records) == 4400
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_coverage_keeps_development_representative_and_discovery_isolated() -> None:
     development = selection_stage_coverage()
     representative = coverage_rows(load_m523_representative_evidence())
@@ -176,6 +172,7 @@ def test_sparse_zero_event_interval_does_not_prove_zero() -> None:
     assert high > 0.05
 
 
+@pytest.mark.controlled_evidence("m51_historical_results", "m5_historical_results")
 def test_offline_generation_is_deterministic_and_provider_free(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:

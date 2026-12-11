@@ -59,3 +59,17 @@ The M5.3.3 v2 artifact manifest separately records LF-byte hashes for the three 
 files used during execution. Exact `text eol=lf` rules cover those paths so the downstream
 `replay_implementation_matches_v2_executed_source` check is stable on Windows. Their LF candidates
 were required to match the recorded executed-source hashes before applying the migration.
+
+## M5.4 dependency-source checkout contract
+
+The frozen M5.4 v1/v2 manifests also pin LF-byte representations of one implementation file,
+the M5.1 annotation template, nine M5.3.2 CSV inputs, and two M5.3.1 evidence inputs. Exact
+`text eol=lf` rules cover only those paths. Each LF candidate was required to match its recorded
+SHA-256 before the checkout rule was added; the historical manifests and evidence values were not
+rewritten.
+
+The M5.3.6 provisional manifest pins `m536_evaluation.py` in its executed CRLF representation,
+and the later M5.4.2 preparation manifest pins the then-current `m536_adjudication.py` in CRLF.
+Those two implementation paths are therefore retained as `-text`. The M5.3.6 provisional output
+still reports `m536_adjudication.py` and `run_adjudication.py` as later approval-workflow drift;
+their older historical hashes are not rewritten or presented as matching.

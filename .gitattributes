@@ -27,3 +27,23 @@ experiments/milestone_5_3_6/source_package/** -text whitespace=cr-at-eol
 experiments/milestone_5_3_6/evidence/** -text
 experiments/milestone_5_3_6/approvals/*.jsonl -text
 results/milestone_5_3_6/** -text whitespace=cr-at-eol
+# M5.4 v1/v2 source manifests pin these historical CSVs as LF bytes. The Git
+# blobs are unchanged; this makes Windows checkouts reproduce the pinned hashes.
+src/semanticflow/optimizer/m53_evidence.py text eol=lf
+data/milestone_5_1/human_annotation_template.csv text eol=lf
+results/milestone_5_3_2/offline_analysis/disagreement_characteristics.csv text eol=lf
+results/milestone_5_3_2/offline_analysis/false_negative_acquisition_policy_comparison.csv text eol=lf
+results/milestone_5_3_2/offline_analysis/false_negative_policy_seed_results.csv text eol=lf
+results/milestone_5_3_2/offline_analysis/frozen_repeatability_request_plan.csv text eol=lf
+results/milestone_5_3_2/offline_analysis/frozen_targeted_validation_request_plan.csv text eol=lf
+results/milestone_5_3_2/offline_analysis/independent_candidate_selection_manifest.csv text eol=lf
+results/milestone_5_3_2/offline_analysis/repeatability_sample_manifest.csv text eol=lf
+results/milestone_5_3_2/repeatability_preflight/repeatability_sample_manifest.csv text eol=lf
+results/milestone_5_3_2/repeatability_preflight/request_plan.csv text eol=lf
+# M5.3.2 source verification pins these two M5.3.1 evidence files as LF.
+results/milestone_5_3_1/live_validation_session_01/analysis/human_disagreement_review.csv text eol=lf
+results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl text eol=lf
+# Frozen M5.3.6/M5.4.2 manifests pin these implementation snapshots in their
+# CRLF representations; retain those bytes instead of normalizing the blobs.
+src/semanticflow/optimizer/m536_adjudication.py -text whitespace=cr-at-eol
+src/semanticflow/optimizer/m536_evaluation.py -text whitespace=cr-at-eol

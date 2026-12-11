@@ -1,0 +1,1408 @@
+{
+  "manifest_sha256": "373c2c6765cc97e37167facd22674e1cbf0293b6e34c5be7c39381a5ac43def5",
+  "records": [
+    {
+      "content_sha256": "c0f89ab5533d3eb060d3fa494512e04c44e1c8b648f637172855c84e342c4841",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_e2190bc7c38cfaa046674f37",
+      "original_content": "My best friend just got married, and I saw these and IMMEDIATELY had to get them for the wedding! She LOVED them (and she’s not usually this kind of cheesy person, but these were the PERFECT level of cheesy). We actually ended up using the scrunchies for bridesmaid hair, which worked excellently. They’re small scrunchies, a little smaller than I usually like, but they worked great. The sunglasses were SO cute for pictures.<br /><br />I’m so thrilled I got these!!",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_27ccb9c6a8209841145904a3",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_104120beb432954edc563190",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "4274bc367d25f686fe78566db0b714bdf0ead6d89a0988784fa2eeba06923c7d",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_f920a912181b9d5857c550a2",
+      "original_content": "I was charged a fee after using my card and I shouldn't have been.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_c88cb4663c72ae5a38f5427a",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_6d1549515e92ab86485141a0",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_c4b5fb78a20924b6cf459cd8",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "64641a6b27462be57f166f34183e768406f246d9b46217ca5d96874c537d21b4",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_a2f9e4b321044f9214ac158b",
+      "original_content": "I used this when I'm too lazy to spend a long time in the shower washing my hair and conditioning it, and my hair always comes out amazing when using it... though it's very painful if you're rinsing it out and get some in your eye... so don't do that and you'll be fine. Good shampoo though, love it!",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_1ac3febb9fc35cb8986d5cf5",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_ab816251ad37a6b517fcfee0",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "b5d85774b2ecb2d6b3b3c6663dc6d2712e9869782789e1f4eff5a0233497bc4e",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_b4d6bd500eacba590c6af1d0",
+      "original_content": "Dear,regret i cudnt pick call.drove down frm ctla now at cochin home.left mobile in car..ente style ishtamayoo?happy bakrid!",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_adc05ed59d8b85b752461656",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_6a9cad9caca512a6ff1eddd3",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_5c2b1b01541efda960802fb6",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "5c8693163b5eefaf6bd75dce936d18826b961417a544ae83121a8f0aeb9f4156",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_37e8db7c2aabe632337b8796",
+      "original_content": "You have 1 new message. Please call 08718738034.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_f50f7468c404d7715c03c512",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_df0c3ea3a56604309554df92",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_bbfa15496d84afc649fcf3b1",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "5918ffcf66c16c10b45249610669eb520d6ef8dcc9fa2e3532d5c06bb0da251d",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_73012910e1c4eca85cba2ac5",
+      "original_content": "URGENT! Your mobile No 07xxxxxxxxx won a £2,000 bonus caller prize on 02/06/03! this is the 2nd attempt to reach YOU! call 09066362231 ASAP! BOX97N7QP, 150PPM",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_bdc551684c51d1e17797068f",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_4d7a2499de59e2d0ec693771",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_2748bdf9f293cd1b4a0dfe24",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "ff761b4ec8af9673b9698a4c5489867dcaead3b75862dc4da7efa3ffb9221e72",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_02940ee32bd389ac61ebaa3b",
+      "original_content": "I think my top up may have been reverted, what do I do?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_537f30cd43239506f856d58e",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_3bf5d4b6f87ab58bcb280ad9",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_b37353b888d896e93e501b5b",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "0214ffbb198a7ccdb27ff5cd42803fe5acb0750d51c5e0a29910f439637b2807",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_553acd1157db770a17e2aca3",
+      "original_content": "My Aunt looooooves this, it small and convenient to carry around, she has been looking for something like this for a while now...I am very please this this item",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_816fedd4eff82b7c299ce2b9",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_9f420c1f41b7774588f324b5",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "fd29cfdd3cf4133b7e93dfaabd1e81c8dfff803776ae6e10b5be00a636b2a194",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_dc5e4423c4ee03efb61bee23",
+      "original_content": "Cute and nice quality!",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_eee48617fa1f1fda49e569b1",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_d80fac7bedd346570b3bb028",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "87089fc66e9599e2c67a42accd6c6a532de96db292ae45834332d1b187b057d0",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_f27bd62608d090fbb51e47e6",
+      "original_content": "I hate this ATM, it charged me an extra fee, Why did it charge?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_3b153ece83d59459d75ebb62",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_fbe656fd70611ffbbe47c2c4",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_4f64d42c36d294ebec2d064c",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "93fb9e7fb012f6c612fb22ccc437813632f149fc59652cf521b154ed66c68068",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_c68b1f114ee9fcf7cdaf2ecc",
+      "original_content": "URGENT This is our 2nd attempt to contact U. Your £900 prize from YESTERDAY is still awaiting collection. To claim CALL NOW 09061702893",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_4e7825ced666480b8ea6dda9",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_4c59ab628a5bccdf51548446",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_c46931b1a708d895571df53a",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "528a5a85ec69e74d4e9abdc7b1d0474a8f0d7d978491bb1ea4f86c071d9ea297",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_1a040291e6de7bcf1d5c3f18",
+      "original_content": "URGENT We are trying to contact you Last weekends draw shows u have won a £1000 prize GUARANTEED Call 09064017295 Claim code K52 Valid 12hrs 150p pm",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_76725bff03fcd0c5e316772f",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_6659f3f1312ed9f332c44408",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_c6bb07e1ab167e361a4dde86",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "fdce83f4e7c9514cd7625a015ed343a50bd4d982e2420509a86212c956a13800",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_8ef6d08235470cc37b277448",
+      "original_content": "Exchange rate for my card payment is wrong",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_d0b47f4aa1f84c8d49808811",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_3731493ebd6f796d4c1c195c",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_5a498606cd55fd024d150d3d",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "e8ea2be731d5ad04dce2e941cfe96f32885b688780b5aaf7dc411b83991f8c2f",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_546793b9cc8a6fb48347ee94",
+      "original_content": "Great NEW Offer - DOUBLE Mins & DOUBLE Txt on best Orange tariffs AND get latest camera phones 4 FREE! Call MobileUpd8 free on 08000839402 NOW! or 2stoptxt T&Cs",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_9cd832e08b10721d40684602",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_c79e9199fc140ff163271d98",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_65a8383424571b6b96ae106b",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "68c4dec1e1dd732835c7ce5529b1181268184cb831695c8f08dc96e6f4e35761",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_63fa6258fcc851f063f8c840",
+      "original_content": "Would be great if they were bigger. If towels are too small for my little tuft of fine hair, I can't imagine how small they'd be forl girls with thick hair.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_706dcc0027fd53fa86fe0446",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_4219f008c36bb27f3fa169dc",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "773b42b13b4f0246670430d0c2886acce183c67868f650a89aae8ec558e5db82",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_6f2c59562148314f23bc384b",
+      "original_content": "So this is AWESOME! I wanted to try this SO badly because of the benefits!<br /><br />The skinny on this Tamanu oil: It's in a big bottle! 4oz is a LOT! It is a strange green color but that doesn't show up on your skin at all. It smells BAD :/ At least to me. It has a pungent odor kind of like animal fat. It moisturizes my skin VERY well without breaking me out...and I have very sensitive combination skin.<br /><br />  I know Dr. Oz recommends it and I adore him and trust a lot of what he says. He has his facts straight. I also see that it works for Sciatica which can get pretty awful and I have... I will be using it on my leg the next time my sciatica acts up and I will see if it helps! It does help with my face and eye creases though.<br /><br /> Why is Tamanu oil beneficial and good for skin?:<br /><br />&#34;Common Name: Tamanu<br />Botanical Name: Calophyllum inophyllum Tamanu<br />Calophyllum inophyllum<br /><br />The Dr. Oz Show demonstrating the benefits of Tamanu Oil. Dr. Mehmet Oz is an informed and supportive advocate of the safe use of effective botanical remedies. He allows ample time for the health benefits of these botanicals to be presented in a clear and positive way.<br /><br />The exotic isles of the South Pacific are home to a long-used traditional ingredient which is just now working its way into the US and European topical and cosmetic industries. Since the 1920’s Oil of Tamanu (Calophyllum inophyllum) has been studied in hospitals and by researchers in Europe, Asia and the Pacific islands. The results of this research are impressive. In 1999 and 2000, I travelled to the South Pacific to study the tamanu tree, and the processing of its oil, and delved into its science in earnest. This is what I learned.<br /><br />Tamanu’s Healing Powers<br /><br />Tamanu oil possesses a unique capacity to promote the formation of new tissue, thereby accelerating wound healing and the growth of healthy skin. This process is known as cicatrization. For this reason, it is a widely used traditional topical aid. In Pacific island folk medicine, tamanu oil is applied liberally to cuts, scrapes, burns, insect bites and stings, abrasions, acne and acne scars, psoriasis, diabetic sores, anal fissures, sunburn, dry or scaly skin, blisters, eczema, herpes sores, and to reduce foot and body odor. Tamanu oil is also massaged into the skin to relieve neuralgia, rheumatism and sciatica. Tamanu oil is employed by Polynesian women for promoting healthy, clear, blemish-free skin, and is also used on babies to prevent diaper rash and skin eruptions.<br /><br />Tamanu and Its Dispersal<br /><br />Calophyllum inophyllum is indigenous to Southeast Asia, but is profuse in Polynesia. The tree grows up to 25 or even 30 meters in height, with long, spreading limbs. The tree trunk is typically thick with dark, cracked bark. The tamanu branches are covered with shiny, dark green oval leaves, and small white flowers with yellow centres. The blossoms give off a delightful, sweet perfume. The fruit of the tree, about the size of an apricot, has a thin flesh and a large nut hull inside.<br /><br />Yet the tamanu nut is a botanical oddity. When the fruits of the tree are collected and cracked open, the blond nut kernel inside contains no apparent oil. But when the kernel dries on a rack for a month or so, it turns a deep, chocolate brown, and becomes sticky with a rich, pleasant-smelling oil. Using a simple screw press, the oil is squeezed from the dark kernels. The resulting oil of tamanu is dark green and luxurious. Though oil of tamanu is thick and rich, once it is applied to skin it is readily and completely absorbed, leaving no oily residue.<br /><br />“Tamanu oil possesses a unique capacity to promote the formation of new tissue, thereby accelerating wound healing and the growth of healthy skin. This process<br />is known as cicatrization.” - Chris Kilham<br />Anti-Neuralgic and Skin Healing Activity<br /><br />Traditionally oil of tamanu has enjoyed topical use in Fiji for relieving the pain of sciatica, shingles, neuralgia, rheumatism and leprous neuritis, for which it is effective. In 1918, researchers associated with the French Pharmacopoeia began research into tamanu for topical and subcutaneous use. The French researchers quickly became impressed by tamanu’s cicatrizing properties. In the French medical literature on tamanu oil, several instances of its successful use in cases of severe skin conditions have been reported. In one remarkable instance, a woman was admitted to the St. Louis Hospital in Paris with a large gangrenous ulcer on her leg which would not heal. Though doctors were sure that amputation was inevitable, she was given regular dressings of tamanu oil. The wound healed completely, leaving a smooth, flat scar. In other cases, tamanu oil has been employed successfully to heal severe burns caused by boiling water, chemicals and X-rays.<br /><br />Novel Constituents in Tamanu Oil<br /><br />Oil of tamanu contains three basic classes of lipids, neutral lipids, glycolipids, and phospholipids. The oil also contains a unique fatty acid called calophyllic acid, and a novel antibiotic lactone and non-steroidal anti-inflammatory agent called calophyllolide. These and other components of tamanu oil, including anti-inflammatory coumarins, account for some of the oil’s beneficial activity.<br /><br />Based on the known activity of known constituents, it is clear that oil of tamanu possesses antibacterial and anti-inflammatory activities. The unique cicatrizing properties of tamanu oil are not yet explained in existing scientific literature, though this activity is established and accepted. The same is true for tamanu’s anti-neuralgic properties. Tamanu oil is well documented for its relief of neuritis, but the constituents responsible and their modes of activity are not yet known.<br />Product Applications<br /><br />Oil of tamanu is suitable for general skin and cosmetic purposes. The oil’s unusual absorption, its mild and pleasant aroma, and its luxurious feel make it ideal for use in lotions, creams, ointments and other cosmetic products. Considering that tamanu is a potent healing agent with proven benefits, it is only a matter of time before tamanu breaks through to more widespread use, and assumes a position among other successful topical and cosmetic ingredients.&#34;<br /><br /> This information is from Medicinehunter. (Awesome website)<br /><br /> You should definitely try it for any skin ailments! I love it!! Thank you for allowing me to review this honestly in exchange for a discount.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_6c15b54492dd465368c986c7",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_e0e63d804b45585a90ca79c1",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "d58886ccd51b8458945db95bb833d3fd0e566eebedada7a2f30d4674e65346b3",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_86d2238dab808e4e241bdaa4",
+      "original_content": "I made a purchase a few weeks ago but wasn't happy with it so recently requested a refund from the supplier.  Can you check where the money is?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_a3d26ece277de3164ec64f89",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_8b3d522ba17a07c3bdc80b78",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_00175f740956d989dfd8c2fa",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "56a6de01e0c1c7abdb0785d0b1711a21bed8f23aa3d450b9fa2dc6cbc9d172cd",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_2c9b8c68d9939c283c93bcd9",
+      "original_content": "How long do bank transfers usually take?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_e6342e4b0da15092e3acea89",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_87751e0284de0124652ab7f7",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_180fb433d25b25d9718e2a83",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "b8782c8a3c577ddc2863ba0a53acbf4c2996024e7564a9970d0bbe0142f60437",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_7c32da0e34381d9e55aeadfc",
+      "original_content": "Why was I charged a fee for debit or credit card payment?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_ad4b5685ac81fc16f1b84475",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_e300203454035602653254b0",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_ae92fa65178e86dbeeb817b9",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "fd8bc2dc80465d058ae2b82b217681b2c1353304d80ae81b37ed7e419271c985",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_bd00ad0a961dba319827fcef",
+      "original_content": "I jus hope its true that  missin me cos i'm really missin him! You haven't done anything to feel guilty about, yet.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_b8e318b8274ee5a86ff4cb4f",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_083694132a5780007a6fdf70",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_d17504624e5604b64902755a",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "f0894e81707051aa5a6c24c6420c878c725e7846244c8f9e4f8875fc88b13a17",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_d4c28cb875707a61f509e765",
+      "original_content": "So I really wanted to get a back scrubber for the hard to reach areas on the back. This set is really great! It is a very satisfying feeling to exfoliate that area and it feels oh so good! The loofah back scrubber itself seems like it's well made. I used to have a back scrubber, but the handle broke off after several uses. With this one, I don't think that will happen but I will give an update if it does. I kind of do wish that there was more &#34;loofah&#34; on it--there just seems to be a think loofah layer on the scrubber, but I wish it was thicker. Also, the suction cup hooks were completely useless and they did not work. They seem like they will hold really well, but that was not the case. But most suction cups don't really work anyways. Because of the thinness of the loofah and the suction cups not working and falling off all the time, this is why I give the product four stars instead of five. I haven't tried the pads yet, but they are bigger than the ones I'm used to seeing. Overall though, I think these loofahs are great and that they really do the job. Definitely recommend these!",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_4745a9566e74b1fa9a1ce0a4",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_86bd1848c226b95ee8772945",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "fb7ded86d0a138a6dbd0735cf8d565758f416db610716f8181d7f9539626a220",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_eb240530c0ddc5cdd02f69a4",
+      "original_content": "I reach home safe n sound liao...",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_2d69bbe55e2c34203962d3ed",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_11105de9b15f53cfda92df8c",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_b61f8a1697d4ee29232d2ab9",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "926b950e1aaef748e253e61fc8ee0bdcdc8a432fbc56970e06f53133ad43619a",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_831bb115fb0e2bd1fe852e7d",
+      "original_content": "You are a £1000 winner or Guaranteed Caller Prize, this is our Final attempt to contact you! To Claim Call 09071517866 Now! 150ppmPOBox10183BhamB64XE",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_7355d9584a871ccab59aa123",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_ef0fb2e0c40df7931decc7f3",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_df20a078cc826d918f272e0a",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "f3da09e8aca54c7c0335aa2f6cda1351b8402a3c2fcf33c329232d9859c038c1",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_00ba4efac2773c24158fcaa5",
+      "original_content": "Can I space out how often money is transferred along my travels?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_2eb0dac554c0e952df0aa8b9",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_2a81e599077c1c964bd388e5",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_a4d9c6e8ffbf4dada0dc2853",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "9b0b8103a06d9b1033ef441bc00a6e805d07a424c4fcbe80489f215e1e02a9ab",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_ead9b34ed70bb839506c5868",
+      "original_content": "What is the limit on Auto top?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_0abc7449525474719314460f",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_978f3879fa7ad3ce61ec9a60",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_70970926efdafc71ab7122b5",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "ab8e882a4140416963286f232a2b1a83b10ba4d3912f7dfa7718f3176f2a7d42",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_4e39ec4b03d3268d17a97b09",
+      "original_content": "I haven't forgotten you, i might have a couple bucks to send you tomorrow, k? I love ya too",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_54868a91160741a1edb957a3",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_99028d1a9eaa4b647686c628",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_2d9ed061c8c0e7c0e3a4f9be",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "f2bb4cd01d6569ad7e3bc71c21ebedfb874bbff9d107b19b4cbb7b94d520152d",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_e56e9a53cdee9e7901a29cd4",
+      "original_content": "Product as described",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_16b2e9f4b128f52b7fb21a91",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_5dbd858c41f430231b8c540f",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "9b699672799276073fd41c3b51ff7f776d53cf912e97fca0de9aa9657a0051a8",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_c5582e9a06663a1fb1669542",
+      "original_content": "i made a payment with my card and was charged a fee, why would you do that",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_a516a405556df5dbf155291f",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_244b33ada8c581fb1785ce0e",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_7b8bfa640b0e975fdcf989b6",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "28dae8ad4e95ce69d03dc45715eb2d860a8c90b3ff8a565afc129ba13fa4d825",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_d14b8c904fe14ee23fcdf683",
+      "original_content": "Want a new Video Phone? 750 anytime any network mins? Half price line rental free text for 3 months? Reply or call 08000930705 for free delivery",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_4c7a845f910eac3c5eac3c42",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_63474520ba4c7cc122039d2e",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_28c98cba3272df0c276bce07",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "f19d7fce52f01b1b69aa73519aefa315aadad4bbda015b1e7e0670ddcf54476f",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_495862a6e370a1d3460ab307",
+      "original_content": "I think my top up has been reverted",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_89fa63bc8e29a50e4093fb66",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_33e9311a26b893c3de3fd14e",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_0866c73733502d60606aed2e",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "eb2c0406d45e60e7ad1d1dba4385562eadab6b456e60461bb59d3f37bd08f31a",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_15f77db90506dcd45571ea4b",
+      "original_content": "Is there a fee associated with using foreign exchange ATMs?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_42c44ea97d5db58df86e4bf3",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_76b8e8896d1c54e8393aa658",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_ed3edea33dafdf380b4360c0",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "c7384d804356bcdbc7935535c884cc5ea3ea26eafdfbad5ed55bc3a002efa967",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_8aad320b27909cdfb1cd89b8",
+      "original_content": "URGENT! We are trying to contact U. Todays draw shows that you have won a £800 prize GUARANTEED. Call 09050001295 from land line. Claim A21. Valid 12hrs only",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_6ead252a1780e73ac92d01ee",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_54b45bc2e0e83a0b7aaf0d3e",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_adb54044d7e449b327b70686",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "e267fd9c6ba5b00c85ac54b16bc051a1ed427be3ca86f33e91d9be24bd242417",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_84c5af66f59ccb23cdebd0de",
+      "original_content": "Mine came broken.  It’s still usable, but a big chip of the plastic was broken off on the bottom.  Also, this is smaller than I expected.  If you have headbands that have bows or flowers on them, you can expect to only fit maybe 5 or 6 on here without crumpling the decorative part of the headband.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_60e22dbc5b703191f2285018",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_90fa952786c387fd004e81b0",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "46d0ba102248880225ae26c12a69bf30ecdc8746c2248d384058d6ecfc2a1d1e",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_eac9a4836d922dd7c6963a2a",
+      "original_content": "URGENT! We are trying to contact you. Last weekends draw shows that you have won a £900 prize GUARANTEED. Call 09061701939. Claim code S89. Valid 12hrs only",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_aec36ba841cdee868e674d12",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_90dbedde3621f24f54a0c42f",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_ddb1a88830bf89510dfbed0f",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "26a707c5fb73c2b9c3ad37a6eaab6c77fc6cba40af5e349fbf412cc36c505f18",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_56516cc74cafe1c52c8e4312",
+      "original_content": "I wash my hands often, especially since Covid 19 appeared on the scene, and this dries out my skin and causes the fingertips to develop cracks that are as painful as paper cuts.  I have tried every kind of hand cream I could find to remedy the situation, from those purporting to prevent such cracks to those advertised as ultra-dry skin salves to petroleum jelly.  Nothing works.  Then I decided to give Dr. Naylor's a try and bingo!  I've used it for about 2 weeks, and everything has healed.  Even my hand doctor--this is the absolute truth--noticed the difference!  So I love Dr. Naylor's Udder Balm and am a convert for life.<br /><br />However, the reason I didn't assign 5 stars to this product is that it's the messiest stuff I've ever used.  It's like an ointment, but it comes in a can, and the can arrived leaking the stuff, even though the can was sealed.  It's both sticky and gloppy.  You need only a little bit to put on your hands (or feet) in order to get full coverage, so I imagine that the tin I bought will take years to use up.  I have actually set it inside a small cardboard box to absorb the mess that exudes from the can.  If you can accept this fact about the product, you will appreciate its benefits.  If not, Bag Balm is less messy (but I can't stand the smell).  The scent of Dr. Naylor's is, unlike Bag Balm, not heavily camphorated and not overly medicinal.  The smell also evaporates as soon as the cream is absorbed.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_57b0751ac6e6acfbb6a7d36e",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_93b62237af1c1789eeb831b7",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "02ebbe19198108486f77cf99f9fac5eaea6d4bcc41807f0f2c1cfda842596b62",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_2d011c0d91291f19acc912e0",
+      "original_content": "How do I get my card out of the ATM?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_5089633d8f1e83df46f42992",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_6f931cbdd280038dcdf394f0",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_370d45f698c91f9a793be91c",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "dde3321429af5b0295d7bf88760a2da06a9a7bad57e0721c140d127d44416603",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_1d5e41168d0bf67e7bc30280",
+      "original_content": "This was the easiest gel to apply, it came with everything you need, the only reason why I did not give it 5 stars ⭐️ is because there’s not enough product in the tubes, If you like very long nails. You will run out. You will probably have enough in each tube for one application.  It’s will definitely last longer for short nails extensions.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_b6b89c8aa3feb76979bf607f",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_4f6e62ddf684f3b3303b9d68",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "d34ef36a67bc25f5af94bc5f783da1987f034dadabef237f51f13b34f467c46f",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_a16e626c0cf421a5c3eaa5a3",
+      "original_content": "URGENT! We are trying to contact U. Todays draw shows that you have won a £800 prize GUARANTEED. Call 09050003091 from land line. Claim C52. Valid12hrs only",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_989f2d7fa2120e64db1f1c62",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_e5a45cb4d9c46aa9469093ad",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_b00d536822f6ed67c0e2348a",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "3d35c8ba1f8b7c0d7ed10193dc78a3694d48ff2c53a2b6ccf989a83d093973f9",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_d0104a14bbbf34d37f1a3dcc",
+      "original_content": "my package came with a broken eyeliner applicator. i couldn’t even try the lashes because i couldn’t fix the eyeliner brush.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_15c1e608a64e0600ae4b4af4",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_9d847add13b69bc6601fa1e3",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "50c207f53ff1a5a4104477516da6a000ddd06b788bc1c16b25324fa89f69bda8",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_872ccff2acae7cd85b42ae54",
+      "original_content": "I have been charged with a fee for paying with my card.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_b67b9a943f72e3942f914029",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_ef87b1cc36a3573aa0cbb5fb",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_0b08d45812aec0fae106eccf",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "55e308d2bdde9628c9369795230356e5017c91f138d30bd5d654bbb199d7c6a6",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_a36f1c8b7a051c66d2801182",
+      "original_content": "When you came to hostel.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_de8aa20a595f9a4c2db65d0c",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_eb154bba2f035dc53eab7f96",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_fe8e61230bae43ab2953b028",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "55e1d274a381c29b9295538e80b066c1c8bea37ff88719347b9971e056643419",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_78e71adabc2895678513f00f",
+      "original_content": "Urgent Urgent! We have 800 FREE flights to Europe to give away, call B4 10th Sept & take a friend 4 FREE. Call now to claim on 09050000555. BA128NNFWFLY150ppm",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_01f7737778bd1b75b88be095",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_d55c04da00068f96c9645e08",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_cad7b6fd63d0b7507c8ef4a0",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "57ec60e88fcdf5488bf586aacf27019c74c2aee323f707beb131d4e4159ff606",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_4d41aa9d5099d7fc821170f1",
+      "original_content": "I want to get some cash from the ATM using my card but I dont want to be charged any fees. Ive taken some money out before with no fees, but recently Ive been getting charged. Why?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_f594794444b4325acfa3a4bf",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_73f829661061aa90011357a8",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_45dab97099759a325f4234b8",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "99748de40a220b2ec18d2b2c38a71c3226c58ea82b5237de6b424731cbd6c575",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_e85de1bf6e2dd37ba6b5b8f5",
+      "original_content": "It's nice, but there's absolutely no scent and I'd like at least a little.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_0c32500f5e54829509694c81",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_eded2992d9ad9095928660ea",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "36674c04ee2618ac4a9a6bd0c425fdce38a8335dddd1569a9d24672c2d66071d",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_581f78759a69e2c848db948c",
+      "original_content": "The brushes are really nice but, the smell was not nice. The whole brush set and case had foul smell still waiting for the smell to be gone. At least they were nice enough to give me a credit for the smell.  Otherwise it's a great product. Just make sure they don't smell. Thank you.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_487b1d261e15a4e3d917e67f",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_b95b782b6aadb8969b176851",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "9597d89093a9237cb718105815d8bd204ca1cbaafaf7ca44aa2a1e05c0338eda",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_48a27a7f88890d2274a2e5f9",
+      "original_content": "Free any day but i finish at 6 on mon n thurs...",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_276521f943b1db15dd2713a8",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_08423d1dc6041324ce9fc8a7",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_e12df2e40ec481a27b49bb41",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "5d2085d9417430c62e19069c83d90f108f5da481db5d2d6c2d65f602e423c016",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_10a7a7afb66a804abc626237",
+      "original_content": "So, you need to steer clear of this unit. The only way it works is to take the white lid off and use jut the outer shell. It then splashes water everywhere. With the white cover in place, nothing comes out,, no smell no nothing. Truly a real piece of crap.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_c524c71dd71c9a6db321c7c3",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_2a8e132ab856b059c92fe906",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "f040aa41b170b27aeaaf56ec809195c32446076bc97ae730b988fa939c33e1d9",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_deefb89c2e7feada42639f9c",
+      "original_content": "This matte lipstick too dry for my lips. Doesn't apply well.  I have good experience w/ Jordana brand, just this particular lipstick doesn't do it for me.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_91ae7bff0ba1f8a9d7847054",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_86d6e0109d2e07c88bf88642",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "a44bd6eeacf2bcb2e704c4f428fb5d16f2747c799e956246f44cde34855de667",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_22cdbfe4dad0afdc6fbef6ad",
+      "original_content": "I like that it’s fragrance-free and doesn’t foam when I apply with water, but it doesn’t stick well for me. I have pretty thick eyebrow hair so it just hardens my brows together but then peels right off my face in that hardened position...",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_d62a0b01dbad609d7bd6fb79",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_0e11fc94038bb98f8c447c81",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "0d52cd53698092b19c27a032dea7f7a0714fdfaa30cbeb3401bae00e35ec8428",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_d81584a898a2419464ea841b",
+      "original_content": "This is the 2nd time we have tried 2 contact u. U have won the 750 Pound prize. 2 claim is easy, call 08712101358 NOW! Only 10p per min. BT-national-rate",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_3b9562ff19b0729208741e33",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_bd15968173c90f8532f432aa",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_ed0153603fdef2ecfc2e2f76",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "25e2b97a575ed822388344fdf933fb82314857c73d0a22e9879c8e561a9030e5",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_aea07c9788f26553b2702dc6",
+      "original_content": "What is the extra fee I was charged when using an ATM?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_25fc706a1ef9293e4163a824",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_a3d36c277691c3ab5284540a",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_72e2d48e2c25b1b4672ef0d0",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "69f3aca3889388418898b35b2024ca691a6eb82d33f7e2984903e154f2e08900",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_86e137814b74bb625e162aa7",
+      "original_content": "I don't think it really works. Any changes since two weeks.",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_e91085ca8010fcf38477e394",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_9ca0d469ee25161ad2bce9ad",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "a54ee912dd0e1f20a90788c1eff3949c1bc15d5b07f0f284574dd5a358d49e4e",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_85b4e8c892ccf80fd9c1aeaa",
+      "original_content": "I am late. I will be there at",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_241348212e7f4f1868cb6de8",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_9bdd832e7e888cbf251a09d6",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_5df83a9dabb104e260a6da81",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "ee687276ccddc760d8c955219d3844b6ff46a49b695f03d202224ffb118f1ad5",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_aa72a18b74558b11e4344d6c",
+      "original_content": "What is the Top up rate charge for using a card in the US?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_f00eca06b99c5cb842387db1",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_f52c689ededbda2b82fd6406",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_4383b5da3590ec110e398578",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "832bb161718babd87920b89281d8768e0b201e167fff6a3e21799f36bb30eed4",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_ccb43e91ec99089b2c6e9ab9",
+      "original_content": "Why have I been charged a fee for card payment?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_dc8de86cf490ba8a2aff891c",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_f2824038cf0d4562049dfdcc",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_1219c27abada26666914ac6d",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "e28cfdfd32397b10fa2c5dd61b1c01ec598c922823d809c57f9b6c733af4c1de",
+      "dataset": "sms_spam",
+      "evaluation_id": "m54eval_475f84c2d7b4e2a68321ee5a",
+      "original_content": "You have WON a guaranteed £1000 cash or a £2000 prize. To claim yr prize call our customer service representative on 08714712394 between 10am-7pm",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_0de91a0c0acd5f8446fb3798",
+          "predicate_id": "sms_prize_or_reward",
+          "predicate_instruction": "Does the message claim that the recipient won, was selected for, or can claim a prize, reward, voucher, or gift?"
+        },
+        {
+          "calibration_item_id": "m54cal_6fcbf224722dbb474d8b1bfe",
+          "predicate_id": "sms_urgency_pressure",
+          "predicate_instruction": "Does the message use urgency, a deadline, scarcity, or pressure to make the recipient act immediately?"
+        },
+        {
+          "calibration_item_id": "m54cal_274fad0945acad7d7a562d8d",
+          "predicate_id": "sms_contact_action",
+          "predicate_instruction": "Does the message instruct the recipient to call, text, click, visit, or otherwise contact a specified destination?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_sms_prize_urgency_contact"
+    },
+    {
+      "content_sha256": "279de008c9b5a034714287161243e5cb06920ee2a3265ae35fd2d3565e24146d",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_0fef7f9c8653f77314c428ff",
+      "original_content": "What do I do if my Google pay top up isn't working?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_5344b5f89869ea3173c35cad",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_cb84def713d0a17f1c604cb3",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_1e4340230073cae24bb68ea8",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "c5cc893ef61bc0dc65e7fe5f69a76f2e2c232801bde7cd75230849b7e4535e03",
+      "dataset": "banking77_queries",
+      "evaluation_id": "m54eval_4e8cb92f941d48fd22b94223",
+      "original_content": "Why was I charged a fee for withdrawing money off my card?",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_11874f21588375aa095bcf0a",
+          "predicate_id": "banking_card_related",
+          "predicate_instruction": "Is the customer's issue specifically about a physical or virtual payment card, including delivery, activation, PIN, contactless use, card payment, loss, or theft?"
+        },
+        {
+          "calibration_item_id": "m54cal_fd9c9a5cb3760455a960d4ad",
+          "predicate_id": "banking_unauthorized_activity",
+          "predicate_instruction": "Does the customer report or ask about a transaction, withdrawal, payment, transfer, account action, or card use that they did not authorize or do not recognize?"
+        },
+        {
+          "calibration_item_id": "m54cal_7f3d883fc4fc50ce0c6d88f3",
+          "predicate_id": "banking_refund_or_reversal",
+          "predicate_instruction": "Is the customer asking about a refund, chargeback, cancellation, reversal, returned money, or why money from a reversed or refunded transaction has not arrived?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_banking_card_unauthorized_refund"
+    },
+    {
+      "content_sha256": "b8502adfb4899f25d8ddd28eaa7046f66cccea858097e1ea033a83512ba5aad8",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_221fb8c5bc935927ca58855f",
+      "original_content": "I was REALLY happy with these!<br /><br />I was concerned that they might be too light and thin and not show well on my fair skin, but they glide on like silk, are nice a glittery, and are very pretty on!<br /><br />although there are five pretty colors, I have been sticking with the two lightest colors, which I feel flatter my skin and eyes the most. I love the green, but it really isn't my color so I don't use it at the moment.<br /><br />Nice quality, and have not broken off or melted or gotten sticky. Easily twists out for use, and so far I have plenty left even though I use them a lot!<br /><br />* Provided for my opinion and review",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_766168c97091fc6942183c1d",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_b9c6d2e3b778b57eefa28eba",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    },
+    {
+      "content_sha256": "8e9c9e7ecc6156ade368e3a592aafa17a82dd4b8466188a595c5eae5afea86d1",
+      "dataset": "amazon_all_beauty",
+      "evaluation_id": "m54eval_aedcda604f734ac4f71879dc",
+      "original_content": "So convenient! I use the mascara wands for applying castor oil to my lashes at night and I use the lipstick applicators for applying lip mask/gloss at night. Have made my routine much easier! Also would be great for makeup application. Very happy with this purchase!",
+      "predicates": [
+        {
+          "calibration_item_id": "m54cal_c190b54c83c661cf9d130bd8",
+          "predicate_id": "beauty_malfunction",
+          "predicate_instruction": "Does the reviewer report that the product failed, broke, leaked, stopped working, or did not perform its intended function? Judge only what the review states."
+        },
+        {
+          "calibration_item_id": "m54cal_ae15cc805452023f9a5d07f9",
+          "predicate_id": "beauty_hard_to_use",
+          "predicate_instruction": "Does the reviewer describe substantial difficulty applying, operating, assembling, or understanding how to use the product, rather than a minor preference?"
+        }
+      ],
+      "query_semantics": "AND",
+      "workload_id": "m51_beauty_failure_usability"
+    }
+  ],
+  "schema_version": "m5.4-post-calibration-correctness-diagnostic-v1-blinded-input-v1",
+  "scope": "reviewer_calibration_exploratory_diagnostic_only",
+  "source_input_sha256": "f61dc00e4a30da3bb416eb02118e673355a62f29e99684414b549632801876b7"
+}

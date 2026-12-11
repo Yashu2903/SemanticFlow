@@ -1,0 +1,77 @@
+{
+  "ambiguous_target_actions_not_reused": [],
+  "eligible_count": 0,
+  "eligible_reusable_actions": [],
+  "exact_matches": [],
+  "finding": "No exact reusable observations were found.",
+  "match_contract": {
+    "required": [
+      "original text content_sha256",
+      "exact predicate IDs, instructions, and order",
+      "prompt identity components",
+      "physical operator type",
+      "requested and resolved model",
+      "threshold and question type",
+      "durable raw response and validated receipt"
+    ],
+    "similar_records_or_aggregate_tables_are_ineligible": true
+  },
+  "schema_version": "m5.4-post-calibration-correctness-diagnostic-v1-reuse-match-v1",
+  "sources_scanned": [
+    {
+      "content_hashes": 1696,
+      "kind": "m5.1_and_m5.2.3_historical_provider_registry",
+      "matching_content_hashes": [],
+      "provenance_files": 194,
+      "record_ids": 1696
+    },
+    {
+      "actions": 280,
+      "event_log": null,
+      "kind": "authorized_action_universe",
+      "matching_content_hashes": [],
+      "path": "results/milestone_5_2_2/pilot_a_preflight/authorized_action_universe.json",
+      "sha256": "af82b275fb21f1e6f50fee57018a7970dd6189972ce9a6c4426ad1588a8d33c6"
+    },
+    {
+      "actions": 280,
+      "event_log": null,
+      "kind": "authorized_action_universe",
+      "matching_content_hashes": [],
+      "path": "results/milestone_5_2_3/pilot_a_preflight/authorized_action_universe.json",
+      "sha256": "8337b7f4d3cc3976090bbeb8431ec504d28fec88ccfef240f4842ca11c6cf90e"
+    },
+    {
+      "actions": 1100,
+      "event_log": "results/milestone_5_3_1/live_validation_session_01/execution_events.jsonl",
+      "kind": "authorized_action_universe",
+      "matching_content_hashes": [],
+      "path": "results/milestone_5_3_1/live_validation_session_01/authorized_action_universe.json",
+      "sha256": "5d968bb4c6124edacc87543eba66b846f3d4c2a458b46efd564a0899b7eb785d"
+    },
+    {
+      "actions": 1100,
+      "event_log": null,
+      "kind": "authorized_action_universe",
+      "matching_content_hashes": [],
+      "path": "results/milestone_5_3_1/preflight/authorized_action_universe.json",
+      "sha256": "5d968bb4c6124edacc87543eba66b846f3d4c2a458b46efd564a0899b7eb785d"
+    },
+    {
+      "actions": 357,
+      "event_log": null,
+      "kind": "authorized_action_universe",
+      "matching_content_hashes": [],
+      "path": "results/milestone_5_3_2/repeatability_preflight/authorized_action_universe.json",
+      "sha256": "f3255b2cd57fd4c9d43af433f71ce68b16af90020ed966cca006e0ace0d1bce1"
+    },
+    {
+      "actions": 357,
+      "event_log": "results/milestone_5_3_2/repeatability_session_01/execution_events.jsonl",
+      "kind": "authorized_action_universe",
+      "matching_content_hashes": [],
+      "path": "results/milestone_5_3_2/repeatability_session_01/authorized_action_universe.json",
+      "sha256": "f3255b2cd57fd4c9d43af433f71ce68b16af90020ed966cca006e0ace0d1bce1"
+    }
+  ]
+}

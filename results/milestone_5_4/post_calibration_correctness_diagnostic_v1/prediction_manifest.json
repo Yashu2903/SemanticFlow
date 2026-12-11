@@ -1,0 +1,14 @@
+{
+  "configuration_fingerprint": "2550ceea1b83aed096e6e04607a8a59ab0dcb26990d55bad0dc4881493379dfd",
+  "files": {
+    "final_query_predictions.csv": "dc5f4e2239706f97ec4b6613827123b99b65b652b5123108902adb665ab800ac",
+    "policy_replay_and_short_circuit_ledger.json": "b556209affe601508007189fc93b8444f088e562730ecb8037bb6d997c6e63e1",
+    "predicate_predictions.csv": "12afaee57884b8571d079720535e0b33a17408e46e5f5e0604bed856a823ed16",
+    "raw_observations.csv": "cf55c07573cb49c5cf94ce27da39bd5a699717b3ba351a98afd3fe847f1044e2"
+  },
+  "join_to_human_labels_performed": false,
+  "labels_opened": false,
+  "manifest_fingerprint": "b8994fff914dd9c466369e523178fecf6d8c6d57d8d00c03e7e0cb04e1f3c3ac",
+  "schema_version": "m5.4-post-calibration-correctness-diagnostic-v1-prediction-manifest-v1",
+  "source_event_log_sha256": "cf7b88f94c6ea84657ed20cd2b627a7263c09ac81df08bcca7aa2b8dae410ed2"
+}

@@ -1,0 +1,17 @@
+{
+  "completed_physical_requests": 220,
+  "configuration_fingerprint": "2550ceea1b83aed096e6e04607a8a59ab0dcb26990d55bad0dc4881493379dfd",
+  "event_log_head": "34e23b37ab224f9d147ba7f971d418354cddaffb4d25a5d637a9a24ddf9b5ea8",
+  "event_log_sha256": "cf7b88f94c6ea84657ed20cd2b627a7263c09ac81df08bcca7aa2b8dae410ed2",
+  "failed_or_ambiguous_actions": [],
+  "http_attempts": 220,
+  "input_tokens": 81824,
+  "missing_physical_requests": 0,
+  "output_tokens": 9120,
+  "planned_physical_requests": 220,
+  "replacement_records_used": 0,
+  "schema_version": "m5.4-post-calibration-correctness-diagnostic-v1-execution-summary-v1",
+  "status": "COMPLETE",
+  "summed_latency_seconds": 17.103252799919574,
+  "token_priced_cost_usd": 0.003436607999999997
+}

@@ -1,0 +1,28 @@
+{
+  "artifact_sha256": {
+    "FINDINGS.md": "320756ba7852ec86858a303d786ddae693a33f60a78a6ca4169d822b7ee654a6",
+    "PRE_EXECUTION_FINDINGS.md": "9abc4d9270abde1bd70176057c7023a014c9758dec15d6845bdcc96ee78bf2b5",
+    "authorized_action_universe.json": "260f70b3f75ef025fbb9e8b647a703dfa18cb0b038e5acf9aa3785f8db4a89f1",
+    "blinded_input_hashes.json": "62e964d838e0a39f5a83b2221e5306a03a14aabd4618b3873e1441d0c46c0cbd",
+    "blinded_input_manifest.json": "76881638b5e62cbd3b2b555cc3d7cf2c7197fa82ca4249b29a9a26adc6aa1127",
+    "execution_events.jsonl": "cf7b88f94c6ea84657ed20cd2b627a7263c09ac81df08bcca7aa2b8dae410ed2",
+    "execution_summary.json": "e49358c6bd3bfc514c158e16d7be5898f7b819a6c65b1238eca438febfb9c10c",
+    "failures_and_retries.json": "6afce93831fc257c229c8bf95949a44af30ec1adaa4ca34af21aa114ea04b0da",
+    "final_query_predictions.csv": "dc5f4e2239706f97ec4b6613827123b99b65b652b5123108902adb665ab800ac",
+    "frozen_configuration_manifest.json": "7637ec2574341606599adb41ee7a75b754fae175e87ca866e49f0a69d3953008",
+    "input_validation.json": "a7fb2e5ab39d628f0005129b872637336ab03e244796efa23423d3e8f083c26c",
+    "per_request_execution_records.csv": "a13ebeaa586aa8321340ade705e77486b25c951986f6d3f7bca6fe2ac2f60150",
+    "policy_replay_and_short_circuit_ledger.json": "b556209affe601508007189fc93b8444f088e562730ecb8037bb6d997c6e63e1",
+    "predicate_predictions.csv": "12afaee57884b8571d079720535e0b33a17408e46e5f5e0604bed856a823ed16",
+    "prediction_manifest.json": "3794eb6e24c314446f406799845d92ca0fd9443d48e9e1682063e029b6b8959d",
+    "raw_observations.csv": "cf55c07573cb49c5cf94ce27da39bd5a699717b3ba351a98afd3fe847f1044e2",
+    "request_plan.csv": "20c3b7b6253f0b6fc921ce89b6759350954b1b4fbf49465d3db4b3e29111e49b",
+    "reusable_observation_report.json": "9d6b1b6e105ba3dffcda1e3e399d27dc7c50381222742dfabda18346b9eefb09",
+    "scored_predicate_comparisons.csv": "6bb12d2540938d825a2698cda5dd31ccab61de57ad07e44659e30e0299c0aaea",
+    "scored_query_comparisons.csv": "86e8a0b45296360cd421dcd894a1340f09241bb78b1bdada8610ae9be1a0dd93",
+    "scored_summary.json": "823a79e32306da586ad84239c9fd30f65429f5b3c5bb711ade7e22766946147c"
+  },
+  "manifest_fingerprint": "defc5daee8ac6b127624262ed3c8244d1087dfb746d250fe1b34e0919fbddf45",
+  "provider_requests_made_during_preparation": 0,
+  "schema_version": "m5.4-post-calibration-correctness-diagnostic-v1-artifact-integrity-v1"
+}

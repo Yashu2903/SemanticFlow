@@ -1,0 +1,77 @@
+{
+  "checks": {
+    "all_model_predicate_instructions_match_frozen_workloads": true,
+    "all_original_content_sha256_values_verify": true,
+    "all_records_contain_complete_query_predicate_sets": true,
+    "calibration_item_ids_distinct_160": true,
+    "evaluation_ids_distinct_60": true,
+    "freeze_keeps_rubric_content_unchanged": true,
+    "freeze_source_fingerprint_matches_submitted_rubric": true,
+    "freeze_status_records_coverage_limitations": true,
+    "items_160": true,
+    "matches_project_variant_b_item_set": true,
+    "matches_project_variant_b_package": true,
+    "package_id_matches_item_set": true,
+    "predicate_label_counts_52_true_108_false": true,
+    "query_evaluation_ids_distinct_60": true,
+    "query_label_counts_10_true_50_false": true,
+    "query_labels_equal_and_over_predicate_labels": true,
+    "query_predicate_order_matches_frozen_workload_order": true,
+    "query_rows_60": true,
+    "record_text_is_identical_across_predicate_items": true,
+    "recorded_rubric_snapshot_hash_verifies": true,
+    "review_order_unique_and_complete": true,
+    "schema_recognized": true,
+    "snapshot_hash_contract_is_documented": true,
+    "submitted_item_set_fingerprint_verifies": true,
+    "submitted_rubric_fingerprint_matches_project_v4": true,
+    "uploaded_file_unchanged_during_validation": true
+  },
+  "claim_boundary": "Exploratory calibration diagnostic only; not representative, confirmatory, pilot, or stress evidence and not proof of correctness preservation.",
+  "counts": {
+    "distinct_calibration_item_ids": 160,
+    "distinct_evaluation_ids": 60,
+    "items": 160,
+    "predicate_labels": {
+      "FALSE": 108,
+      "TRUE": 52
+    },
+    "query_labels": {
+      "FALSE": 50,
+      "TRUE": 10
+    }
+  },
+  "freeze_assessment": {
+    "existing_project_manifest_human_approvals_recorded": 0,
+    "existing_project_manifest_rubric_frozen": false,
+    "interpretation": "The uploaded decision is usable as the explicit methodological freeze supplied for this calibration diagnostic. It is not rewritten as a project-native approval, and no frozen project artifact is changed.",
+    "project_native_fields_missing": [
+      "actor_id",
+      "adjudication_fingerprint",
+      "agreement_report_fingerprint",
+      "attestation",
+      "decided_at_utc",
+      "decision",
+      "rubric_fingerprint"
+    ],
+    "project_native_freeze_validator_status": "NOT_A_PROJECT_NATIVE_EVENT",
+    "uploaded_decision_contract": "VALID_USER_SUPPLIED_METHODOLOGICAL_DECISION"
+  },
+  "hashes": {
+    "item_set_computed": "20353c7a21f69088e88f88034aea0a521b0a9d7a4603ae1fa874271c4f2840be",
+    "rubric_fingerprint_verified": "47b314484a9e3631cafd492e30aa299c46e95b2942b290e06a532dd14c9205df",
+    "snapshot_sha256_computed": "9d214c7c09da0387453369b7e250a96acb6072befee238cc1b08817f37592b87"
+  },
+  "input_path": "SemanticFlow_Calibration_Adjudication.json",
+  "input_sha256": "f61dc00e4a30da3bb416eb02118e673355a62f29e99684414b549632801876b7",
+  "mismatches": {
+    "content": [],
+    "instructions": [],
+    "query_sets": [],
+    "query_truth": [],
+    "record_text": [],
+    "workloads": []
+  },
+  "schema_version": "m5.4-post-calibration-correctness-diagnostic-v1-input-validation",
+  "status": "PASS"
+}

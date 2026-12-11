@@ -1,0 +1,82 @@
+{
+  "actions": {
+    "all_batch_actions": 60,
+    "all_singleton_actions": 160,
+    "maximum_http_attempts": 660,
+    "planned_logical_actions": 220,
+    "planned_new_physical_requests": 220,
+    "reused_exact_actions": 0,
+    "singleton_calls_after_a_short_circuit": "diagnostic-only; identified from observed singleton predictions after execution",
+    "universe_fingerprint": "881f5967195672782238a438a694fd0e0ee763861bf72acc1bcbddf493735eff"
+  },
+  "authorization": {
+    "paid_provider_requests_authorized": false,
+    "required": "explicit --authorize-paid after approval of this concrete plan"
+  },
+  "claim_limit": "Not representative or confirmatory; equal observed accuracy is not proof of non-inferiority or correctness preservation.",
+  "configuration_fingerprint": "2550ceea1b83aed096e6e04607a8a59ab0dcb26990d55bad0dc4881493379dfd",
+  "cost": {
+    "forecast_token_priced_cost_usd": 0.0032263223999999956,
+    "maximum_reserved_cost_usd": 0.005429886000000002,
+    "pricing_basis": "$0.042 per million provider-reported input tokens; the existing project contract assigns no output-token tariff, but output tokens remain reported",
+    "proposed_hard_spending_cap_usd": 0.00543,
+    "uncertainty": "Forecasts use historical same-model/workload/operator mean input tokens; the cap uses 1.15 times historical maximum per action. Actual text length, retries, provider-side tokenization, and future pricing can differ."
+  },
+  "experiment_id": "semanticflow-m5.4-calibration-correctness-diagnostic-v1",
+  "input": {
+    "adjudication_sha256": "f61dc00e4a30da3bb416eb02118e673355a62f29e99684414b549632801876b7",
+    "blinded_manifest_sha256": "373c2c6765cc97e37167facd22674e1cbf0293b6e34c5be7c39381a5ac43def5",
+    "predicate_items": 160,
+    "records": 60
+  },
+  "policy": {
+    "development_profile_fingerprint": "904d4e1ee673af710019f4f9b2c9671e20b247ca41274f7487b3d26e22a57a9a",
+    "implementation": "unchanged M5.3.3 replay (m533_stability.replay_policies) over observed batch and separate actions; development profile frozen from M5.3.3 and never refit",
+    "name": "cost_risk_aware",
+    "policy_specification_fingerprint": "5b12ad879100ee895c97d059ccfe0e1ff83f1fa4436fba5604cf8bcb4eb46b6b",
+    "reconciliation": "trust_verified_separate",
+    "recorded_development_profile_fingerprint": "904d4e1ee673af710019f4f9b2c9671e20b247ca41274f7487b3d26e22a57a9a",
+    "refit_on_calibration_labels": false,
+    "role": "adaptive_primary",
+    "specification": {
+      "margin": 0.1,
+      "max_verifications": 2,
+      "minimum_ordinal_score": 0.6,
+      "mode": "selective",
+      "name": "cost_risk_aware",
+      "use_cost": true,
+      "use_query_impact": true,
+      "use_stability": true,
+      "use_uncertainty": true,
+      "verify_complete_query": false
+    }
+  },
+  "provider": {
+    "cache": false,
+    "execution_concurrency": 1,
+    "maximum_attempts_per_action": 3,
+    "maximum_retries_per_action": 2,
+    "model": "jev-1.14.0",
+    "name": "jev",
+    "prompt_template_version": "m5-conjunction-v1",
+    "question_type": "noul",
+    "threshold": 0.5
+  },
+  "schema_version": "m5.4-post-calibration-correctness-diagnostic-v1-frozen-configuration-v1",
+  "scope": "reviewer_calibration_exploratory_diagnostic_only",
+  "source_pins": {
+    "configs/milestone_5_1/workloads.yaml": "548852e317048aece4e9139113c62ea99ded1eae2b2960e3078b132d16e330f9",
+    "experiments/milestone_5_4/run_post_calibration_correctness_diagnostic.py": "227b177e92a8b7c7e8476c00c7811962b78d36c8ad6e98dc5f8ff2c796945eb0",
+    "results/milestone_5_3_3/offline_analysis_v2/frozen_experiment_config.json": "83596306621ecd5ad47360defb763a3ef0d9b715f351774723f5521575e123e5",
+    "results/milestone_5_4/calibration_preparation_v1/artifact_integrity_manifest.json": "a057fb381838864b936732bd640633f4da4d7043212abe7f5efa78cb0d913535",
+    "results/milestone_5_4/calibration_preparation_v1/calibration_provenance_manifest.json": "5bdfaa76b88c0410466a102078a62e64645d5062bf1825a257b07730adffd42c",
+    "results/milestone_5_4/offline_preparation_v1/prospective_evaluation_protocol.json": "d23def3f288f5ce31799e87fa565cf8b3f02562b0104bd26c588339665338e56",
+    "results/milestone_5_4/offline_preparation_v1/rubric/rubric_v4_draft.json": "2260706150a2b25e6a194701719c7b142a928895b95b78f9a7571ea6e9da2694",
+    "results/milestone_5_4/offline_preparation_v2/revised_prospective_protocol_draft.json": "2b9a2a7f39808542e2c3fd83dbdc805c34f47416cf30dd5e9b1a0bb31526865b",
+    "src/semanticflow/optimizer/m522_live_acquisition.py": "48086d022294d208fb52bcf8b4ad34d2dfeabbed8130090999cd9fe7b5d1e648",
+    "src/semanticflow/optimizer/m522_session.py": "a25bd7c3839d73476e23f6130164d498505e86b8e3a4ab824e17647f8a46e1ad",
+    "src/semanticflow/optimizer/m533_stability.py": "e73b80eb1aaf2b908d52136c86c2cc391b3696f0372a8dac03d8576faf276a77",
+    "src/semanticflow/optimizer/m54_correctness_diagnostic.py": "65b3f712f525d4f2a7acd2144b6ce6a7f3a77f6f70233bfff7db892aee94bba8",
+    "src/semanticflow/providers/jev.py": "1a23d2d1ed9a8f2a64b68b363a92e2a9b33927694df35e20e109761835382b50"
+  }
+}
